@@ -28,7 +28,23 @@ model Card {
   meaningLove    String  @db.Text
   meaningCareer  String  @db.Text
   createdAt     DateTime @default(now())
+  translations   CardTranslation[]
 
   @@unique([deck, slug])
   @@index([deck, number])
+}
+
+model CardTranslation {
+  id             Int      @id @default(autoincrement())
+  cardId         Int
+  lang           String
+  name           String
+  keywords       String[]
+  meaningGeneral String   @db.Text
+  meaningLove    String   @db.Text
+  meaningCareer  String   @db.Text
+
+  card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+
+  @@unique([cardId, lang])
 }

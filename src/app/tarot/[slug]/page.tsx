@@ -28,7 +28,7 @@ export default async function SpreadPage({ params }: Props) {
   const cards = await prisma.card.findMany({
     where: { deck: "TAROT" },
     orderBy: { number: "asc" },
-    select: { id: true, name: true, keywords: true },
+    select: { id: true, name: true, keywords: true, imageUrl: true },
   });
 
   return (

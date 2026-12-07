@@ -8,6 +8,7 @@ export type TableCard = {
   id: number;
   name: string;
   keywords: string[];
+  imageUrl: string | null;
 };
 
 type Picked = {
@@ -21,7 +22,7 @@ function cardWidthFor(count: number) {
   if (count <= 1) return 34;
   if (count <= 3) return 22;
   if (count <= 7) return 16;
-  return 14;
+  return 12;
 }
 
 const backStyle = {
@@ -46,7 +47,7 @@ export default function SpreadTable({
 
   const needed = spread.positions.length;
   const enough = cards.length >= needed;
-  const width = cardWidthFor(needed);
+  const width = spread.cardWidth ?? cardWidthFor(needed);
 
   const picking = deck !== null && picked.length < needed;
   const allPicked = picked.length === needed;
@@ -114,10 +115,11 @@ export default function SpreadTable({
 
       {/* MASA */}
       <div
-        className={`relative mx-auto w-full rounded-xl border border-bronze-400/50 bg-parchment-200/40 ${
-          needed <= 1 ? "max-w-sm" : "max-w-4xl"
-        }`}
-        style={{ aspectRatio: spread.aspect }}
+        className="relative mx-auto w-full rounded-xl border border-bronze-400/50 bg-parchment-200/40"
+        style={{
+          aspectRatio: spread.aspect,
+          maxWidth: spread.tableWidth ?? (needed <= 1 ? 384 : 896),
+        }}
       >
         {spread.positions.map((pos, i) => {
           const item = picked[i];
@@ -142,48 +144,33 @@ export default function SpreadTable({
                   type="button"
                   onClick={() => flip(i)}
                   aria-label={`${pos.label}: kartı çevir`}
-                  className="relative block h-full w-full cursor-pointer"
-                  style={{ perspective: "800px" }}
+                  className="absolute inset-0 flex cursor-pointer items-center justify-center overflow-hidden rounded-md border-2 border-bronze-500 p-1 text-center shadow-lg"
+                  style={
+                    item.revealed && item.card.imageUrl
+                      ? {
+                          backgroundImage: `url(${item.card.imageUrl})`,
+                          backgroundSize: "cover",
+                          backgroundPosition: "center",
+                        }
+                      : item.revealed
+                        ? { backgroundColor: "#faf3e6" }
+                        : backStyle
+                  }
                 >
-                  <div
-                    className="relative h-full w-full transition-transform duration-700"
-                    style={{
-                      transformStyle: "preserve-3d",
-                      transform: item.revealed
-                        ? "rotateY(180deg)"
-                        : "rotateY(0deg)",
-                    }}
-                  >
-                    <div
-                      className="absolute inset-0 rounded-md shadow-lg"
-                      style={{ ...backStyle, backfaceVisibility: "hidden" }}
-                    />
-                    <div
-                      className="absolute inset-0 flex flex-col items-center justify-center gap-1 rounded-md border-2 border-bronze-500 bg-parchment-50 p-1 text-center shadow-lg"
-                      style={{
-                        backfaceVisibility: "hidden",
-                        transform: "rotateY(180deg)",
-                      }}
-                    >
-                      <span className="text-[0.65rem] font-semibold leading-tight text-ink sm:text-base">
-                        {item.card.name}
-                      </span>
-                      <span className="hidden text-xs leading-tight text-sepia sm:block">
-                        {item.card.keywords[0]}
-                      </span>
-                    </div>
-                  </div>
+                  {item.revealed && !item.card.imageUrl && (
+                    <span className="text-[0.65rem] font-semibold leading-tight text-ink sm:text-base">
+                      {item.card.name}
+                    </span>
+                  )}
                 </button>
               ) : (
                 <div
-                  className={`flex h-full w-full items-center justify-center rounded-md border-2 border-dashed p-1 text-center text-[0.6rem] leading-tight sm:text-sm ${
-                    isNext
-                      ? "border-bronze-600 bg-parchment-50/70 text-bronze-700"
-                      : "border-bronze-400/50 text-sepia/70"
+                  title={pos.label}
+                  className={`absolute inset-0 rounded-md shadow-md transition-opacity ${
+                    isNext ? "opacity-100 ring-2 ring-bronze-600" : "opacity-45"
                   }`}
-                >
-                  {pos.label}
-                </div>
+                  style={backStyle}
+                />
               )}
             </div>
           );

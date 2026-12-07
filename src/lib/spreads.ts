@@ -5,7 +5,7 @@ export type SpreadPosition = {
   x: number;
   /** Dikey konum: masa yüksekliğinin yüzdesi (kartın merkezi) */
   y: number;
-  /** Sabit dönüş açısı (derece). Kesişen kartlar için 90 gibi */
+  /** Sabit dönüş açısı (derece). Eksi değer sola yatırır */
   rotate?: number;
   /** Üst üste binen kartlarda katman sırası */
   z?: number;
@@ -17,8 +17,40 @@ export type Spread = {
   description: string;
   /** Masa alanının en/boy oranı (genişlik / yükseklik) */
   aspect: number;
+  /** Kart genişliği (masa genişliğinin yüzdesi). Verilmezse kart sayısına göre seçilir */
+    /** Kart genişliği (masa genişliğinin yüzdesi). Verilmezse kart sayısına göre seçilir */
+  cardWidth?: number;
+  /** Masanın en geniş hali (piksel). Verilmezse 896 */
+  tableWidth?: number;
+  /** Dizi sırası = kullanıcının kart seçme sırası */
   positions: SpreadPosition[];
 };
+
+/**
+ * Bir sıra kartı x1 ile x2 arasına eşit aralıkla dizer.
+ * wob: her karta verilen küçük dikey kayma (masadaki organik görünüm için)
+ */
+function row(
+  labels: string[],
+  y: number,
+  x1: number,
+  x2: number,
+  wob: number[] = [],
+  z = 1,
+): SpreadPosition[] {
+  const n = labels.length;
+  return labels.map((label, i) => ({
+    label,
+    x: n === 1 ? (x1 + x2) / 2 : x1 + ((x2 - x1) * i) / (n - 1),
+    y: y + (wob[i] ?? 0),
+    z,
+  }));
+}
+
+/** İki sıranın ortasında, hafif yatık duran ve komşu kartların üstüne binen ana kart */
+function middle(label: string, rotate = -28): SpreadPosition {
+  return { label, x: 50, y: 50, rotate, z: 5 };
+}
 
 export const spreads: Spread[] = [
   {
@@ -32,18 +64,180 @@ export const spreads: Spread[] = [
     slug: "uc-kart",
     name: "3 Kartlık Açılım",
     description: "Geçmiş, şimdi ve geleceği gösteren klasik açılım.",
-    aspect: 1.6,
+    aspect: 1.93,
+    cardWidth: 23.3,
+    tableWidth: 494,
+    positions: row(
+      ["Geçmiş", "Şimdi", "Gelecek"],
+      50, 19.7, 80.3, [1, -1, 1],
+    ),
+  },
+  {
+    slug: "dort-kart",
+    name: "4 Kartlık Açılım",
+    description: "Durumu, engeli, tavsiyeyi ve sonucu gösteren pratik açılım.",
+    aspect: 2.51,
+    cardWidth: 17.9,
+    tableWidth: 644,
+    positions: row(
+      ["Durum", "Engel", "Tavsiye", "Sonuç"],
+      50, 15.2, 84.8, [-1, 1, -1, 1],
+    ),
+  },
+  {
+    slug: "bes-kart",
+    name: "5 Kartlık Açılım",
+    description: "Geçmişten sonuca beş kartı yan yana okuyan açılım.",
+    aspect: 3.09,
+    cardWidth: 14.5,
+    tableWidth: 793,
+    positions: row(
+      ["Geçmiş", "Şimdi", "Engel", "Tavsiye", "Sonuç"],
+      50, 12.3, 87.7, [-1, 1, -1, 1, -1],
+    ),
+  },
+  {
+    slug: "alti-kart",
+    name: "6 Kartlık Açılım",
+    description: "Geçmişten sonuca iki sıralı, dengeli bir bakış.",
+    aspect: 0.99,
+    cardWidth: 23.3,
+    tableWidth: 494,
     positions: [
-      { label: "Geçmiş", x: 20, y: 52 },
-      { label: "Şimdi", x: 50, y: 48 },
-      { label: "Gelecek", x: 80, y: 52 },
+      ...row(["Geçmiş", "Şimdi", "Yakın Gelecek"], 25.8, 19.7, 80.3, [-0.8, 1, -0.8]),
+      ...row(["Engel", "Çevre Etkisi", "Sonuç"], 74.2, 19.7, 80.3, [0.8, -1, 0.8]),
+    ],
+  },
+  {
+    slug: "yedi-kart",
+    name: "7 Kartlık Yıldız Açılımı",
+    description: "Ortadaki ana kartın etrafında altı etkiyi gösteren açılım.",
+    aspect: 0.86,
+    cardWidth: 23.3,
+    tableWidth: 494,
+    positions: [
+      middle("Ana Konu"),
+      ...row(["Geçmiş", "Şimdi", "Gelecek"], 22.4, 19.7, 80.3, [-0.8, 1, -0.8]),
+      ...row(["Engel", "Tavsiye", "Sonuç"], 77.6, 19.7, 80.3, [0.8, -1, 0.8]),
+    ],
+  },
+  {
+    slug: "sekiz-kart",
+    name: "8 Kartlık Açılım",
+    description: "Geçmişten sonuca iki sıralı, ayrıntılı bir yol haritası.",
+    aspect: 1.3,
+    cardWidth: 17.9,
+    tableWidth: 644,
+    positions: [
+      ...row(
+        ["Geçmiş", "Şimdi", "Yakın Gelecek", "Uzak Gelecek"],
+        25.8, 15.2, 84.8, [-0.8, 1, -1, 0.8],
+      ),
+      ...row(
+        ["Engel", "Çevre Etkisi", "Umutlar ve Korkular", "Sonuç"],
+        74.2, 15.2, 84.8, [0.8, -1, 1, -0.8],
+      ),
+    ],
+  },
+  {
+    slug: "dokuz-kart",
+    name: "9 Kartlık Açılım",
+    description: "Ortadaki ana konuyu çevresindeki etkilerle birlikte okuyan açılım.",
+    aspect: 1.13,
+    cardWidth: 17.9,
+    tableWidth: 644,
+    positions: [
+      middle("Ana Konu"),
+      ...row(
+        ["Geçmiş", "Bilinçli Düşünce", "Bilinçaltı", "Gelecek"],
+        22.4, 15.2, 84.8, [-0.8, 1, -1, 0.8],
+      ),
+      ...row(
+        ["Engel", "Destek", "Çevre", "Sonuç"],
+        77.6, 15.2, 84.8, [0.8, -1, 1, -0.8],
+      ),
+    ],
+  },
+  {
+    slug: "on-kart",
+    name: "10 Kartlık Açılım",
+    description: "Hayatın farklı yönlerini iki sırada inceleyen kapsamlı açılım.",
+    aspect: 1.6,
+    cardWidth: 14.5,
+    tableWidth: 793,
+    positions: [
+      ...row(
+        ["Geçmiş", "Şimdi", "Yakın Gelecek", "Çevre", "Engel"],
+        25.8, 12.3, 87.7, [-0.8, 1, -0.8, 1, -0.8],
+      ),
+      ...row(
+        ["Umutlar", "Korkular", "Tavsiye", "Beklenmedik Etki", "Sonuç"],
+        74.2, 12.3, 87.7, [0.8, -1, 0.8, -1, 0.8],
+      ),
+    ],
+  },
+  {
+    slug: "on-bir-kart",
+    name: "11 Kartlık Açılım",
+    description: "Ortadaki üç kartla ana konuyu geçmiş ve gelecek arasında okuyan açılım.",
+    aspect: 1.05,
+    cardWidth: 17.9,
+    tableWidth: 644,
+    positions: [
+      ...row(
+        ["Geçmiş", "Şimdi", "Yakın Gelecek", "Uzak Gelecek"],
+        21, 15.2, 84.8, [-1, 1.4, -1.4, 1],
+      ),
+      ...row(
+        ["Bilinçaltı", "Ana Konu", "Bilinçli Düşünce"],
+        50, 26.8, 73.2, [1.2, -1, 1.2], 2,
+      ),
+      ...row(
+        ["Engel", "Çevre", "Tavsiye", "Sonuç"],
+        79, 15.2, 84.8, [1, -1.4, 1.4, -1], 1,
+      ),
+    ],
+  },
+  {
+    slug: "on-iki-kart",
+    name: "12 Kartlık Yıl Açılımı",
+    description: "Önümüzdeki on iki ayın yol haritasını ay ay gösteren açılım.",
+    aspect: 1.35,
+    cardWidth: 13,
+    positions: [
+      ...row(
+        ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran"],
+        27, 10, 90, [-1, 1.5, -1, 1, -1.5, 1],
+      ),
+      ...row(
+        ["Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
+        73, 10, 90, [1, -1.5, 1, -1, 1.5, -1],
+      ),
+    ],
+  },
+  {
+    slug: "on-uc-kart",
+    name: "13 Kartlık Açılım",
+    description: "Hayatın tüm yönlerini ortadaki ana konu etrafında inceleyen kapsamlı açılım.",
+    aspect: 1.5,
+    cardWidth: 12,
+    positions: [
+      middle("Ana Konu", -25),
+      ...row(
+        ["Geçmiş", "Yakın Geçmiş", "Şimdi", "Yakın Gelecek", "Uzak Gelecek", "Bilinçaltı"],
+        25, 10, 90, [-1, 1.5, -1, 1, -1.5, 1],
+      ),
+      ...row(
+        ["Bilinçli Düşünce", "Engel", "Çevre", "Tavsiye", "Beklenmedik Etki", "Sonuç"],
+        75, 10, 90, [1, -1.5, 1, -1, 1.5, -1],
+      ),
     ],
   },
   {
     slug: "kelt-haci",
     name: "Kelt Haçı",
     description: "Bir durumu tüm yönleriyle inceleyen 10 kartlık derin açılım.",
-    aspect: 1.25,
+    aspect: 1.05,
     positions: [
       { label: "Mevcut Durum", x: 30, y: 50, z: 1 },
       { label: "Engel / Meydan Okuma", x: 30, y: 50, rotate: 90, z: 2 },
@@ -57,58 +251,33 @@ export const spreads: Spread[] = [
       { label: "Sonuç", x: 80, y: 14 },
     ],
   },
-    {
-    slug: "dort-kart",
-    name: "4 Kartlık Açılım",
-    description: "Durumu, engeli, tavsiyeyi ve sonucu gösteren pratik açılım.",
-    aspect: 1.8,
+  {
+    slug: "at-nali",
+    name: "At Nalı Açılımı",
+    description: "Bir duruma yay şeklinde bakan, yedi kartlık klasik at nalı açılımı.",
+    aspect: 1.3,
     positions: [
-      { label: "Durum", x: 14, y: 52 },
-      { label: "Engel", x: 38, y: 47 },
-      { label: "Tavsiye", x: 62, y: 53 },
-      { label: "Sonuç", x: 86, y: 48 },
+      { label: "Geçmiş", x: 12, y: 20, z: 1 },
+      { label: "Şimdi", x: 20, y: 46, z: 2 },
+      { label: "Gizli Etkiler", x: 34, y: 68, z: 3 },
+      { label: "Sen ve Engeller", x: 50, y: 77, z: 4 },
+      { label: "Çevrenin Etkisi", x: 66, y: 68, z: 3 },
+      { label: "Tavsiye", x: 80, y: 46, z: 2 },
+      { label: "Sonuç", x: 88, y: 20, z: 1 },
     ],
   },
   {
-    slug: "bes-kart",
-    name: "5 Kartlık Haç Açılımı",
-    description: "Merkezdeki durumu dört yönden değerlendiren haç dizilimi.",
-    aspect: 1.25,
+    slug: "joker",
+    name: "Joker Açılımı",
+    description: "Bir joker kartı ve yan yana dizilen on üç kartla yapılan açılım.",
+    aspect: 3.6,
+    cardWidth: 6.2,
     positions: [
-      { label: "Mevcut Durum", x: 50, y: 50, z: 2 },
-      { label: "Geçmiş", x: 22, y: 50 },
-      { label: "Gelecek", x: 78, y: 50 },
-      { label: "Hedef", x: 50, y: 17 },
-      { label: "Temel", x: 50, y: 83 },
-    ],
-  },
-  {
-    slug: "alti-kart",
-    name: "6 Kartlık Açılım",
-    description: "Geçmişten sonuca iki sıralı, dengeli bir bakış.",
-    aspect: 1.5,
-    positions: [
-      { label: "Geçmiş", x: 22, y: 26 },
-      { label: "Şimdi", x: 50, y: 24 },
-      { label: "Yakın Gelecek", x: 78, y: 26 },
-      { label: "Engel", x: 22, y: 74 },
-      { label: "Çevre Etkisi", x: 50, y: 76 },
-      { label: "Sonuç", x: 78, y: 74 },
-    ],
-  },
-  {
-    slug: "yedi-kart",
-    name: "7 Kartlık Yıldız Açılımı",
-    description: "Ortadaki ana kartın etrafında altı etkiyi gösteren açılım.",
-    aspect: 1.25,
-    positions: [
-      { label: "Ana Konu", x: 50, y: 50, z: 3 },
-      { label: "Geçmiş", x: 24, y: 28, z: 1 },
-      { label: "Şimdi", x: 50, y: 28, z: 2 },
-      { label: "Gelecek", x: 76, y: 28, z: 1 },
-      { label: "Engel", x: 24, y: 72, z: 1 },
-      { label: "Tavsiye", x: 50, y: 72, z: 2 },
-      { label: "Sonuç", x: 76, y: 72, z: 1 },
+      ...row(["Joker Kartı"], 27, 50, 50),
+      ...row(
+        Array.from({ length: 13 }, (_, i) => `${i + 1}. Kart`),
+        73, 5, 95,
+      ),
     ],
   },
 ];

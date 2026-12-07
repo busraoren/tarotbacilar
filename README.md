@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tarotbacılar: proje notları
 
-## Getting Started
+Kullanıcıyla Türkçe konuş. Bütçe 0 TL: Netlify ücretsiz katman, Neon ücretsiz katman.
 
-First, run the development server:
+## Amaç
+SEO odaklı, AdSense onayına hazır, Türkçe ve ileride İngilizce (EN butonu) bir Tarot, Melek ve Katina kartı sitesi.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Teknoloji
+- Next.js 16 (App Router, TypeScript, ağırlıklı SSG), Tailwind CSS 4 (renkler `src/app/globals.css` içindeki `@theme` bloğunda)
+- Neon PostgreSQL, Prisma **7.10** (Prisma 8 / `prisma orm init` KULLANMA, bir kez karışıklık çıkardı)
+- Prisma istemcisi `src/generated/prisma` içinde, `src/lib/prisma.ts` Neon adapter ile kullanıyor
+- `@/*` takma adı `./src/*` yolunu gösterir (tsconfig.json). `app` klasörü `src/app` içinde
+- Yapay zeka: Vercel AI SDK, Gemini veya DeepSeek (henüz eklenmedi)
+- Hosting: Netlify
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tasarım
+Açık, sıcak parşömen teması (bej, bronz, kahve). Yazı tipi Cormorant Garamond. Marka adı: TAROTBACILAR.
+Kart arkası: `public/cards/back.svg`. Kart ön yüzleri: `public/cards/tarot/` (78 Rider-Waite jpg, dosya adları `00-TheFool.jpg`, `Cups01.jpg`, `Wands14.jpg` gibi, adlara DOKUNMA, Netlify büyük/küçük harfe duyarlı).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Veri modeli
+`Card` (deck: TAROT | ANGEL | KATINA, slug, name, number, suit, imageUrl, keywords, meaningGeneral, meaningLove, meaningCareer) ve `CardTranslation` (lang bazlı çeviri).
+Kart verisi `scripts/data/*.ts` içinde, `scripts/seeds.ts` ile yüklenir: `npx tsx scripts/seeds.ts`.
+Numaralandırma: Büyük Arkana 0-21, Değnek 22-35, Kupa 36-49, Kılıç 50-63, Tılsım 64-77.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Açılımlar
+`src/lib/spreads.ts` tüm dizilimleri tutar (yüzde konumlar, rotasyon, z-index). `src/components/SpreadTable.tsx` masayı çizer. Sayfa: `src/app/tarot/[slug]/page.tsx` (`generateStaticParams`).
+Kurallar: kartlar `crypto.getRandomValues` ile karışır (`src/lib/shuffle.ts`), kullanıcı kartları KENDİ seçer, kartlar masada organik durur (hafif eğim, ortadaki kartlar komşularına biner). Yalnızca DÜZ okuma, ters kart yok. Boş yuvalar kart arkası olarak görünür, üzerinde yazı olmaz.
+Dizilimler: tek kart, 3 - 13 kart, Kelt Haçı, At Nalı, Joker (1 joker + 13 kart yan yana).
 
-## Learn More
+## İş modeli ve plan
+1. Kart anlamları ayrı statik sayfalarda (Tarot 78 kart + genel liste; Melek ve Katina daha kısa). Seçim sayfası sade kalır.
+2. "Aysel/Zehra/Caner'e Yorumlat" butonu kullanıcıyı AYRI bir yorum sayfasına götürür. Ödüllü reklam (AdSense Rewarded) sonrası AI yorumu streaming ile yazılır. Günlük limit yok.
+3. 3 persona: Aysel (samimi), Zehra (derin/mistik), Caner (psikolojik/akademik). Çizimli SVG portreler, yorum "masadaki kişinin sözleri" gibi görünür. Yorumda yalnızca düz kart okuması kullanılır.
+4. Sesli dinleme: tarayıcının Web Speech API'si (token harcamaz), metin cümle cümle okutulur.
+5. EN dil desteği: `/en/...` adresleri, hreflang, `CardTranslation`.
+6. AdSense için: Gizlilik, İletişim, Hakkımızda sayfaları ve yeterli uzunlukta içerik gerekecek.
 
-To learn more about Next.js, take a look at the following resources:
+## Durum
+- Bitti: kurulum, Neon bağlantısı, tema, Header, ana sayfa iskeleti, açılım verileri ve masa, kart arkası, 22 Büyük Arkana + Kupa verisi (seed durumunu kontrol et), GitHub deposu (busraoren/tarotbacilar).
+- Sıradaki: `package.json`'a `"postinstall": "prisma generate"` ekle (Netlify için), menüyü var olan sayfalara bağla, GitHub'a gönder, Netlify'da bağla ve `DATABASE_URL` ortam değişkenini ekle. Sonra Kılıç, Tılsım, Değnek verileri, kart sayfaları, persona sayfası, AI ve reklam.
+- Kullanıcı yeni başlayan biri: her değişiklikten sonra ne yaptığını kısaca anlat, büyük değişikliklerden önce commit öner.
+- `.env` dosyasını asla commit etme, içeriğini gösterme.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
