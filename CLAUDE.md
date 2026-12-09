@@ -1,5 +1,12 @@
 @AGENTS.md
 
+# İLKELER
+
+- Site tamamen statik ve hafif olacak. Çalışma anında veritabanı yok. Kullanıcı hesabı, giriş, geçmiş açılım kaydı, takip yok. Tarayıcıda da (localStorage, çerez) kullanıcının açılımlarını saklama.
+- Tek sunucu gerektiren parça yorumcu yorumu (yapay zekâ). Bu stateless olacak: istek gelir, yanıt akar, hiçbir şey kaydedilmez.
+- Amaç: Google'da üst sıralara çıkmak (SEO), hızlı açılış, telefonda rahat kullanım.
+- Kart verisi `src/data/` altındaki tipli dosyalardadır (`Card` tipi). Sayfalar buradan `generateStaticParams` ile statik üretilir. Prisma, Neon ve DATABASE_URL bağımlılığı geri getirilmez.
+
 # PERSONALAR
 
 - **Aysel**: 50 yaşında, kahve falı bakan, örgü öreren komşu abla. Sıcak, "gel kızım otur" diyen biri.

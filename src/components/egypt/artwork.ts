@@ -83,7 +83,7 @@ export const CUP = `<path class="steam" d="M34 16q-6-6 0-12M46 16q-6-6 0-12" str
 export const ANKH = `<circle cx="15" cy="11" r="8" fill="none" stroke="url(#gold)" stroke-width="4"/><path d="M15 19V50M4 30H26" stroke="url(#gold)" stroke-width="4"/>`;
 
 /** Açık Güneş kartı (yüz). Tüm viewBox 0 0 100 170. */
-export const SUN_CARD = `<rect x="1" y="1" width="98" height="168" rx="6" fill="#f3e2b8" stroke="#b9822e" stroke-width="2"/><rect x="7" y="7" width="86" height="156" rx="3" fill="#7fb6c9" stroke="#7a4c16"/><rect x="7" y="110" width="86" height="53" fill="#d9a85a"/><circle cx="50" cy="62" r="22" fill="#ffd05a"/><g stroke="#f0a020" stroke-width="3"><path d="M50 26V14M50 110V98M14 62H26M74 62H86M24 36l8 8M76 88l-8-8M76 36l-8 8M24 88l8-8"/></g><circle cx="44" cy="58" r="2" fill="#7a3b1d"/><circle cx="56" cy="58" r="2" fill="#7a3b1d"/><path d="M42 68q8 7 16 0" stroke="#7a3b1d" fill="none" stroke-width="2"/><path d="M16 110Q30 100 40 112M60 112Q72 100 86 110" stroke="#7a4c16" fill="none" stroke-width="2"/><path d="M14 150h72" stroke="#7a4c16"/><text x="50" y="158" text-anchor="middle" font-family="serif" font-size="8" fill="#4a2a12">GÜNEŞ</text>`;
+export const SUN_CARD = `<rect x="1" y="1" width="98" height="168" rx="6" fill="#f3e2b8" stroke="#b9822e" stroke-width="2"/><rect x="7" y="7" width="86" height="156" rx="3" fill="#7fb6c9" stroke="#7a4c16"/><rect x="7" y="110" width="86" height="53" fill="#d9a85a"/><circle cx="50" cy="62" r="22" fill="#ffd05a"/><g stroke="#f0a020" stroke-width="3"><path d="M50 26V14M50 110V98M14 62H26M74 62H86M24 36l8 8M76 88l-8-8M76 36l-8 8M24 88l8-8"/></g><circle cx="44" cy="58" r="2" fill="#7a3b1d"/><circle cx="56" cy="58" r="2" fill="#7a3b1d"/><path d="M42 68q8 7 16 0" stroke="#7a3b1d" fill="none" stroke-width="2"/><path d="M16 110Q30 100 40 112M60 112Q72 100 86 110" stroke="#7a4c16" fill="none" stroke-width="2"/><path d="M14 150h72" stroke="#7a4c16"/><text x="50" y="159" text-anchor="middle" font-family="serif" font-weight="700" font-size="10" fill="#3a2010">GÜNEŞ</text>`;
 
 export const ANGEL_CARD = `<rect x="1" y="1" width="98" height="168" rx="6" fill="#1d2a3a" stroke="#e8b85a" stroke-width="2"/><rect x="7" y="7" width="86" height="156" rx="3" fill="none" stroke="#b9822e"/><path d="M50 70Q20 40 8 70Q24 66 36 82Q44 90 50 90Q56 90 64 82Q76 66 92 70Q80 40 50 70Z" fill="url(#gold)"/><circle cx="50" cy="104" r="11" fill="#f3e2b8"/><path d="M40 118Q50 150 60 118Z" fill="#f3e2b8"/><ellipse cx="50" cy="90" rx="14" ry="4" fill="none" stroke="#fbe19a" stroke-width="2"/>`;
 
@@ -136,3 +136,28 @@ export const PORTRAIT_FRANCESCO = `<path d="M10 250V100Q10 6 105 6T200 100V250Z"
 <path d="M66 124Q68 160 92 168Q105 172 118 168Q142 160 144 124Q138 148 105 154Q72 148 66 124Z" fill="#2a1408" opacity=".38"/>
 <circle cx="72" cy="132" r="7" fill="#e8908a" opacity=".4"/><circle cx="138" cy="132" r="7" fill="#e8908a" opacity=".4"/>
 <g fill="#e8b85a"><circle cx="40" cy="60" r="2"/><circle cx="170" cy="78" r="2.4"/><circle cx="30" cy="150" r="2"/><path d="M178 150l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>`;
+
+/** Telefon hero sahnesi (390x600): ay, üç piramit, palmiye ve meşale. */
+export const HERO_SCENE_MOBILE = `
+<rect width="390" height="600" fill="url(#sky)"/>
+<g fill="#ffe9b8"><circle class="tw" cx="40" cy="30" r="1.5"/><circle class="tw" cx="110" cy="70" r="1.2"/><circle class="tw" cx="330" cy="40" r="1.6"/><circle class="tw" cx="360" cy="120" r="1.2"/><circle class="tw" cx="70" cy="150" r="1"/><circle class="tw" cx="290" cy="170" r="1"/></g>
+<circle cx="195" cy="150" r="170" fill="url(#halo)"/>
+<circle cx="195" cy="150" r="82" fill="url(#moon)"/>
+<g fill="#b9692a" opacity=".38"><circle cx="172" cy="128" r="12"/><circle cx="220" cy="172" r="16"/><circle cx="184" cy="188" r="7"/></g>
+<path d="M0 250Q100 220 200 244T390 232V330H0Z" fill="#4a2410"/>
+<polygon points="20,330 80,262 140,330" fill="url(#shade)"/><polygon points="80,262 140,330 80,330" fill="url(#lit)" opacity=".7"/><polygon points="20,330 80,262 140,330" fill="url(#stone)"/>
+<polygon points="110,330 200,218 290,330" fill="url(#shade)"/><polygon points="200,218 290,330 200,330" fill="url(#lit)"/><polygon points="110,330 200,218 290,330" fill="url(#stone)"/>
+<polygon points="260,330 320,270 380,330" fill="url(#shade)"/><polygon points="320,270 260,330 320,330" fill="url(#lit)" opacity=".7"/><polygon points="260,330 320,270 380,330" fill="url(#stone)"/>
+<path d="M0 330Q120 306 230 326T390 318V600H0Z" fill="#241309"/>
+<g stroke="#0d0805" fill="none" stroke-linecap="round"><g transform="translate(352 340)"><path d="M0 0Q-5-34 4-68" stroke-width="5"/><path d="M4-68Q-18-80-32-66M4-68Q-12-90-30-90M4-68Q12-92 30-88M4-68Q26-80 36-64" stroke-width="3"/></g></g>
+<g transform="translate(26 270)"><rect x="-3" y="0" width="6" height="64" fill="#3a2010"/><path d="M-11 0H11L7-14H-7Z" fill="url(#goldv)"/><circle cx="0" cy="-14" r="30" fill="url(#glowf)"/><g transform="translate(0 -12) scale(.6)" class="flame"><use href="#flameG"/></g></g>
+`;
+
+/** Alt sekme çubuğu simgeleri (24x24, stroke) */
+export const TAB_ICONS = {
+  home: "M3 11L12 3L21 11V21H3Z",
+  tarot: "M7 3H17V21H7Z M12 8V16",
+  angel: "M12 6Q4 2 2 10Q8 8 12 14Q16 8 22 10Q20 2 12 6Z",
+  katina: "M12 4C6 2 3 9 12 20C21 9 18 2 12 4Z",
+  comment: "M4 4H20V16H12L7 21V16H4Z",
+};

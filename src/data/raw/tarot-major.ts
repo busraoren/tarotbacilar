@@ -1,14 +1,7 @@
-export type CardData = {
-  number: number;
-  slug: string;
-  name: string;
-  keywords: string[];
-  meaningGeneral: string;
-  meaningLove: string;
-  meaningCareer: string;
-};
+import type { NamedCardContent } from "../types";
 
-export const majorArcana: CardData[] = [
+/** 22 Büyük Arkana kartı. Sıra = kart numarası (0-21). */
+export const majorArcana: (NamedCardContent & { number: number })[] = [
   {
     number: 0,
     slug: "deli",

@@ -41,7 +41,6 @@
   /* --- Fontlar --- */
   --font-display: var(--font-cinzel), serif;
   --font-serif: var(--font-cormorant), serif;
-  --font-mono: var(--font-geist-mono);
 
   /* --- Animasyonlar --- */
   --animate-flame: flame 0.2s infinite alternate;
@@ -70,6 +69,7 @@
 
 html {
   background: var(--color-night-950);
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -79,7 +79,6 @@ body {
   background-image:
     radial-gradient(ellipse at 50% 0%, rgba(122, 60, 20, 0.35), transparent 60%),
     radial-gradient(ellipse at 50% 100%, rgba(74, 42, 18, 0.35), transparent 60%);
-  background-attachment: fixed;
 }
 
 ::selection {
@@ -87,13 +86,16 @@ body {
   color: var(--color-sand-100);
 }
 
-a {
-  color: var(--color-gold-500);
-  text-decoration: none;
-}
+/* Katman içinde: Tailwind utility sınıfları (text-*) bu varsayılanı ezebilsin */
+@layer base {
+  a {
+    color: var(--color-gold-500);
+    text-decoration: none;
+  }
 
-a:hover {
-  color: var(--color-gold-300);
+  a:hover {
+    color: var(--color-gold-300);
+  }
 }
 
 /* --- Sahne yardımcıları (SVG içindeki elemanlar için) --- */

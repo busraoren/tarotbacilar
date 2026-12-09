@@ -158,7 +158,7 @@ export default function SpreadTable({
                   }
                 >
                   {item.revealed && !item.card.imageUrl && (
-                    <span className="text-[0.65rem] font-semibold leading-tight text-ink sm:text-base">
+                    <span className="break-words text-[13px] font-semibold leading-tight text-papyrus-ink sm:text-base">
                       {item.card.name}
                     </span>
                   )}
