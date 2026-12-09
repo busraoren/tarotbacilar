@@ -1,12 +1,20 @@
 import type { Metadata } from "next";
-import { Geist_Mono, Cormorant_Garamond } from "next/font/google";
+import { Geist_Mono, Cormorant_Garamond, Cinzel } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
+import EgyptDefs from "@/components/egypt/EgyptDefs";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin", "latin-ext"],
   weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+});
+
+const cinzel = Cinzel({
+  variable: "--font-cinzel",
+  subsets: ["latin", "latin-ext"],
+  weight: ["500", "700"],
 });
 
 const geistMono = Geist_Mono({
@@ -27,10 +35,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="tr"
-      className={`${cormorant.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${cormorant.variable} ${cinzel.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-[family-name:var(--font-cormorant)] text-lg">
-            <Header />
+      <body className="min-h-full flex flex-col font-serif text-lg">
+        <EgyptDefs />
+        <Header />
         {children}
       </body>
     </html>

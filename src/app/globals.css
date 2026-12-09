@@ -1,55 +1,128 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Parşömen paleti (fotoğraftaki tasarımdan) */
-  --color-parchment-50: #faf3e6;
-  --color-parchment-100: #f3e7d3;
-  --color-parchment-200: #ead9bb;
-  --color-parchment-300: #dcc499;
-  --color-bronze-400: #c9a26a;
-  --color-bronze-500: #b8894a;
-  --color-bronze-600: #8f6736;
-  --color-bronze-700: #7a5230;
-  --color-ink: #4a3422;
-  --color-sepia: #8a6a4a;
+  /* --- Alaturka Mısır paleti --- */
+  --color-night-950: #0d0805;
+  --color-night-900: #140a05;
+  --color-night-800: #1a0f07;
+  --color-umber-800: #2a170b;
+  --color-umber-700: #3a2010;
+  --color-umber-600: #4a2a12;
+  --color-gold-300: #fbe19a;
+  --color-gold-400: #f3d489;
+  --color-gold-500: #e8b85a;
+  --color-gold-600: #d9a03e;
+  --color-gold-700: #b9822e;
+  --color-gold-800: #8a5a22;
+  --color-sand-100: #f3e2b8;
+  --color-sand-200: #e9d9b8;
+  --color-sand-300: #d9c29a;
+  --color-sand-400: #b98f55;
+  --color-papyrus-100: #ecd9aa;
+  --color-papyrus-200: #e9d8b0;
+  --color-papyrus-300: #d8bd82;
+  --color-papyrus-ink: #3a2210;
+  --color-cloth-700: #8a2a1a;
+  --color-cloth-900: #4a1008;
 
-  --font-sans: var(--font-geist-sans);
+  /* --- Eski belirteçler: SpreadTable ve tarot sayfası bunları kullanıyor,
+         adları korundu, değerleri Mısır paletine eşlendi --- */
+  --color-parchment-50: #2a1608; /* altın düğme üstündeki koyu yazı */
+  --color-parchment-100: #140a05;
+  --color-parchment-200: #2a170b;
+  --color-parchment-300: #3a2010;
+  --color-bronze-400: #b9822e;
+  --color-bronze-500: #d9a03e;
+  --color-bronze-600: #c98a32;
+  --color-bronze-700: #e8b85a;
+  --color-ink: #e9d9b8;
+  --color-sepia: #c99a52;
+
+  /* --- Fontlar --- */
+  --font-display: var(--font-cinzel), serif;
+  --font-serif: var(--font-cormorant), serif;
   --font-mono: var(--font-geist-mono);
 
-  /* Animasyonlar */
-  --animate-float: float 6s ease-in-out infinite;
-  --animate-shimmer: shimmer 3s linear infinite;
+  /* --- Animasyonlar --- */
+  --animate-flame: flame 0.2s infinite alternate;
+  --animate-twinkle: twinkle 3s infinite alternate;
+  --animate-steam: steam 4s infinite ease-in-out;
 
-  @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
+  @keyframes flame {
+    from { transform: scale(1, 1) skewX(-3deg); }
+    to { transform: scale(0.9, 1.14) skewX(4deg); }
   }
 
-  @keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
+  @keyframes twinkle {
+    from { opacity: 0.25; }
+    to { opacity: 1; }
+  }
+
+  @keyframes steam {
+    0%, 100% { opacity: 0.2; transform: translateY(2px); }
+    50% { opacity: 0.7; transform: translateY(-4px); }
   }
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 html {
-  background: var(--color-parchment-100);
+  background: var(--color-night-950);
 }
 
 body {
   min-height: 100vh;
-  color: var(--color-ink);
-  background-color: var(--color-parchment-100);
+  color: var(--color-sand-200);
+  background-color: var(--color-night-950);
   background-image:
-    radial-gradient(ellipse at 15% 10%, rgba(255, 255, 255, 0.55), transparent 55%),
-    radial-gradient(ellipse at 85% 90%, rgba(201, 162, 106, 0.25), transparent 55%);
+    radial-gradient(ellipse at 50% 0%, rgba(122, 60, 20, 0.35), transparent 60%),
+    radial-gradient(ellipse at 50% 100%, rgba(74, 42, 18, 0.35), transparent 60%);
   background-attachment: fixed;
 }
 
 ::selection {
-  background: rgba(184, 137, 74, 0.35);
-  color: var(--color-ink);
+  background: rgba(232, 184, 90, 0.35);
+  color: var(--color-sand-100);
+}
+
+a {
+  color: var(--color-gold-500);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-gold-300);
+}
+
+/* --- Sahne yardımcıları (SVG içindeki elemanlar için) --- */
+.flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: var(--animate-flame);
+}
+
+.tw {
+  animation: var(--animate-twinkle);
+}
+
+.steam {
+  animation: var(--animate-steam);
+}
+
+.cd {
+  transition: transform 0.3s;
+}
+
+.cd:hover {
+  transform: translateY(-12px) rotate(0deg) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flame,
+  .tw,
+  .steam {
+    animation: none;
+  }
 }

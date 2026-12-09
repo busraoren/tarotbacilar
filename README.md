@@ -29,8 +29,8 @@ Dizilimler: tek kart, 3 - 13 kart, Kelt Haçı, At Nalı, Joker (1 joker + 13 ka
 
 ## İş modeli ve plan
 1. Kart anlamları ayrı statik sayfalarda (Tarot 78 kart + genel liste; Melek ve Katina daha kısa). Seçim sayfası sade kalır.
-2. "Aysel/Zehra/Caner'e Yorumlat" butonu kullanıcıyı AYRI bir yorum sayfasına götürür. Ödüllü reklam (AdSense Rewarded) sonrası AI yorumu streaming ile yazılır. Günlük limit yok.
-3. 3 persona: Aysel (samimi), Zehra (derin/mistik), Caner (psikolojik/akademik). Çizimli SVG portreler, yorum "masadaki kişinin sözleri" gibi görünür. Yorumda yalnızca düz kart okuması kullanılır.
+2. "Aysel/Feride/Francesco'ya Yorumlat" butonu kullanıcıyı AYRI bir yorum sayfasına götürür. Ödüllü reklam (AdSense Rewarded) sonrası AI yorumu streaming ile yazılır. Günlük limit yok.
+3. 3 persona: Aysel (sıcak komşu abla), Feride (filtresiz ama dürüst), Francesco (neşeli, kırık Türkçe). Çizimli SVG portreler, yorum "masadaki kişinin sözleri" gibi görünür. Yorumda yalnızca düz kart okuması kullanılır.
 4. Sesli dinleme: tarayıcının Web Speech API'si (token harcamaz), metin cümle cümle okutulur.
 5. EN dil desteği: `/en/...` adresleri, hreflang, `CardTranslation`.
 6. AdSense için: Gizlilik, İletişim, Hakkımızda sayfaları ve yeterli uzunlukta içerik gerekecek.
