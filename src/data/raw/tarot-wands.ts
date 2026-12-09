@@ -5,7 +5,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["ilk kıvılcım", "yaratıcı enerji", "yeni başlangıç", "ilham"],
     meaningGeneral:
-      "Bulutların arasından uzanan bir el, filizlenen bir asa sunuyor. Bu, içinde uzun zamandır bekleyen bir ateşin tutuştuğu andır. Yeni bir fikir, bir istek ya da bir cesaret dalgası geliyor olabilir; yeter ki bu kıvılcıma sahip çık.",
+      "Bulutların arasından uzanan bir el, filizlenen bir değnek sunuyor. Bu, içinde uzun zamandır bekleyen bir ateşin tutuştuğu andır. Yeni bir fikir, bir istek ya da bir cesaret dalgası geliyor olabilir; yeter ki bu kıvılcıma sahip çık.",
     meaningLove:
       "Kalbinde taze bir heyecan uyanıyor olabilir; yeni bir tanışma ya da mevcut bağda canlanan bir arzu çağrışım yapar. Hislerini içinde saklamak yerine sıcaklıkla paylaşman iyi gelebilir.",
     meaningCareer:
@@ -41,7 +41,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["rekabet", "kıyasıya mücadele", "çeşitli fikirler", "kargaşa"],
     meaningGeneral:
-      "Beş genç, ellerindeki asalarla karışık bir kavgaya girmiş gibi görünüyor; ama aslında bir oyun mu, gerçek bir çatışma mı belli değil. Farklı görüşlerin ve rekabetin çarpıştığı bir dönemi anlatır. Bu gürültü, doğru yönetildiğinde seni geliştirebilir.",
+      "Beş genç, ellerindeki değneklerle karışık bir kavgaya girmiş gibi görünüyor; ama aslında bir oyun mu, gerçek bir çatışma mı belli değil. Farklı görüşlerin ve rekabetin çarpıştığı bir dönemi anlatır. Bu gürültü, doğru yönetildiğinde seni geliştirebilir.",
     meaningLove:
       "İlişkide küçük sürtüşmeler, fikir ayrılıkları ya da dikkat çekme yarışı olabilir. Her tartışmayı kazanmaya çalışmak yerine merakla dinlemek ortamı yumuşatabilir.",
     meaningCareer:
@@ -50,7 +50,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["zafer", "takdir", "özgüven", "halkın alkışı"],
     meaningGeneral:
-      "Zafer çelengi taşıyan asasıyla bir atlı, kalabalığın alkışları arasında ilerliyor. Çabanın görüldüğü, değerinin takdir edildiği bir an olabilir. Yine de bu yolda yalnız olmadığını ve destekçilerinin payını hatırlamak bu parlaklığı daha da güzelleştirir.",
+      "Zafer çelengi taşıyan değneğiyle bir atlı, kalabalığın alkışları arasında ilerliyor. Çabanın görüldüğü, değerinin takdir edildiği bir an olabilir. Yine de bu yolda yalnız olmadığını ve destekçilerinin payını hatırlamak bu parlaklığı daha da güzelleştirir.",
     meaningLove:
       "Kendine güvenin ilişkilerine de yansıyor olabilir; çekici ve parlak hissedebilirsin. Sevdiğin kişiyle başarılarını ve gurur anlarını paylaşmak bağı derinleştirebilir.",
     meaningCareer:
@@ -59,7 +59,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["savunma", "kararlılık", "yerini koruma", "direnç"],
     meaningGeneral:
-      "Bir tepenin zirvesinde duran figür, aşağıdan uzanan altı asaya karşı tek başına asasını tutuyor. Bir yerin, bir fikrin ya da bir hakkın için durma cesaretini gösterir. Zor da olsa, inandığın şey için ayakta kalman seni güçlendirebilir.",
+      "Bir tepenin zirvesinde duran figür, aşağıdan uzanan altı değneğe karşı tek başına değneğini tutuyor. Bir yerin, bir fikrin ya da bir hakkın için durma cesaretini gösterir. Zor da olsa, inandığın şey için ayakta kalman seni güçlendirebilir.",
     meaningLove:
       "İlişkinde ya da bir duygu konusunda sınırlarını koruman gereken bir durum olabilir. Sakin bir netlikle ne istediğini söylemek, savunmaya geçmeden seni dinletebilir.",
     meaningCareer:
@@ -68,7 +68,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["hızlı hareket", "haberler", "ivme", "dikkat"],
     meaningGeneral:
-      "Sekiz asa açık bir gökyüzünde, ok gibi hızla uçuyor. Her şeyin birden hızlandığı, haberlerin, fırsatların ve gelişmelerin üst üste geldiği bir dönemi anlatır. Hızına yetişmek için odağını korumak ve rüzgarı arkana almak iyi olabilir.",
+      "Sekiz değnek açık bir gökyüzünde, ok gibi hızla uçuyor. Her şeyin birden hızlandığı, haberlerin, fırsatların ve gelişmelerin üst üste geldiği bir dönemi anlatır. Hızına yetişmek için odağını korumak ve rüzgarı arkana almak iyi olabilir.",
     meaningLove:
       "İlişkide beklenmedik bir mesaj, bir buluşma ya da hızlı gelişen bir yakınlaşma söz konusu olabilir. Tempoyu birlikte ayarlamak, heyecanı yormadan yaşamana yardım eder.",
     meaningCareer:
@@ -77,7 +77,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["dayanıklılık", "tetikte olmak", "son direnç", "yara izleri"],
     meaningGeneral:
-      "Başında sargı olan bir figür, asasına yaslanmış, arkasında sıralı duran sekiz asaya bakıyor. Yorgunluğa ve geçmiş yaralara rağmen hâlâ ayakta. Son bir gayret kaldığını, ama kendini dinlendirmenin de gücün parçası olduğunu hatırlatır.",
+      "Başında sargı olan bir figür, değneğine yaslanmış, arkasında sıralı duran sekiz değneğe bakıyor. Yorgunluğa ve geçmiş yaralara rağmen hâlâ ayakta. Son bir gayret kaldığını, ama kendini dinlendirmenin de gücün parçası olduğunu hatırlatır.",
     meaningLove:
       "Geçmişte yaşadığın hayal kırıklıkları seni temkinli yapmış olabilir. Güvenmek için acele etme; ama duvarlarını yavaş yavaş indirmeye de izin verebilirsin.",
     meaningCareer:
@@ -86,7 +86,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["ağır yük", "sorumluluk", "çaba", "bitiş çizgisi"],
     meaningGeneral:
-      "Bir adam, kucağında on asayı güçlükle taşıyarak uzaktaki köye doğru yürüyor. Üstlendiğin sorumlulukların ağırlaştığını, belki de gereğinden fazlasını sırtladığını gösterebilir. Hedef yakın; yükünü hafifletmek ya da paylaşmak soluk almana alan açar.",
+      "Bir adam, kucağında on değneği güçlükle taşıyarak uzaktaki köye doğru yürüyor. Üstlendiğin sorumlulukların ağırlaştığını, belki de gereğinden fazlasını sırtladığını gösterebilir. Hedef yakın; yükünü hafifletmek ya da paylaşmak soluk almana alan açar.",
     meaningLove:
       "İlişkide fazla sorumluluk alıyor ya da her şeyi tek başına çekmeye çalışıyor olabilirsin. Sevdiklerinle yükü paylaşmak, aradaki yakınlığı da artırabilir.",
     meaningCareer:
@@ -95,7 +95,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["merak", "keşif", "taze haber", "coşku"],
     meaningGeneral:
-      "Çölde duran genç bir figür, asasını merakla inceliyor; sırtında renkli, ateşli bir kıyafet var. Henüz yolun başında, hevesi ve deneme isteğiyle dolu bir ruhu çağrıştırır. Yeni bir ilgi alanı, bir haber ya da cesur bir fikir seni çağırıyor olabilir.",
+      "Çölde duran genç bir figür, değneğini merakla inceliyor; sırtında renkli, ateşli bir kıyafet var. Henüz yolun başında, hevesi ve deneme isteğiyle dolu bir ruhu çağrıştırır. Yeni bir ilgi alanı, bir haber ya da cesur bir fikir seni çağırıyor olabilir.",
     meaningLove:
       "Oyunbaz, flörtöz ve meraklı bir enerji öne çıkıyor olabilir. Yeni biriyle tanışmak ya da mevcut ilişkiye taze bir heyecan getirmek için uygun bir ruh hali sezdirir.",
     meaningCareer:
@@ -113,7 +113,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["sıcak karizma", "özgüven", "bağımsızlık", "çekim gücü"],
     meaningGeneral:
-      "Tahtında oturan kraliçe, bir elinde asa, diğerinde ayçiçeği tutuyor; yanında siyah bir kedi duruyor. Sıcak, özgüvenli ve çevresine ışık yayan bir güçtür. Kendi gücüne güvenerek hem kendini hem çevreni aydınlatabileceğini hatırlatır.",
+      "Tahtında oturan kraliçe, bir elinde değnek, diğerinde ayçiçeği tutuyor; yanında siyah bir kedi duruyor. Sıcak, özgüvenli ve çevresine ışık yayan bir güçtür. Kendi gücüne güvenerek hem kendini hem çevreni aydınlatabileceğini hatırlatır.",
     meaningLove:
       "Sıcak, cömert ve tutkulu bir ilgi çağrıştırır; kendin olmaktan çekinmediğin zaman çekiciliğin artar. Sevdiğine hem alan açmak hem de kalbini açıkça göstermek ilişkiye canlılık katar.",
     meaningCareer:
@@ -122,7 +122,7 @@ export const wandsContent: CardContent[] = [
   {
     keywords: ["vizyoner liderlik", "girişimci ruh", "ilham verici", "olgun hırs"],
     meaningGeneral:
-      "Tahtında rahatça oturan kral, yaşayan asasını tutuyor; salamandırlarla süslü pelerini ona ateşin ustalığını hatırlatıyor. Vizyonu olan, kararlılıkla yönlendiren, deneyimle olgunlaşmış bir enerjidir. Hayallerini hayata geçirirken başkalarına da ilham verebilirsin.",
+      "Tahtında rahatça oturan kral, yaşayan değneğini tutuyor; salamandırlarla süslü pelerini ona ateşin ustalığını hatırlatıyor. Vizyonu olan, kararlılıkla yönlendiren, deneyimle olgunlaşmış bir enerjidir. Hayallerini hayata geçirirken başkalarına da ilham verebilirsin.",
     meaningLove:
       "Cömert, korumacı ve tutkulu bir ilişki tarzı çağrıştırır. Liderlik etmeyi sevsen de eşinin sesine kulak vermek, bağı daha sağlam kılar.",
     meaningCareer:

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import type { Card, DeckType } from "@/data";
 import { cardPath, deckPath, getNeighbors, getRelated } from "@/data";
 import Breadcrumbs from "./Breadcrumbs";
+import CardDetailBody from "./CardDetailBody";
 import CardFace from "./CardFace";
 import JsonLd from "./JsonLd";
 import { buildMetadata } from "@/lib/seo";
@@ -32,15 +33,33 @@ const DECK: Record<DeckType, { label: string; listName: string; listHref: string
   },
 };
 
+/** meaningGeneral cümlelerinden 150-160 karakterlik description üretir */
+function describe(text: string): string {
+  const sentences = text.match(/[^.!?]+[.!?]+/g) ?? [text];
+  let out = "";
+  for (const sen of sentences) {
+    out = (out + " " + sen.trim()).trim();
+    if (out.length >= 150) break;
+  }
+  if (out.length <= 160) return out;
+  const cut = out.slice(0, 159);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:s]+$/, "") + "…";
+}
+
 export function cardMetadata(card: Card): Metadata {
   const d = DECK[card.deck];
   const kw = card.keywords.slice(0, 3).join(", ");
+  const rich = Boolean(card.detail);
   return buildMetadata({
     title:
       card.deck === "TAROT"
-        ? `${card.name} Tarot Kartı Anlamı: Aşk ve Kariyer`
+        ? rich
+          ? `${card.name} Tarot Kartı Anlamı: Aşk, Kariyer, Tarihçe`
+          : `${card.name} Tarot Kartı Anlamı: Aşk ve Kariyer`
         : `${card.name} ${d.kind === "melek kartı" ? "Melek Kartı Mesajı" : "Katina Falı Anlamı"}`,
-    description: `${card.name} ${d.kind} ne anlama gelir? Genel, aşk ve kariyer yorumu. Anahtar kelimeler: ${kw}.`,
+    description: rich
+      ? describe(card.meaningGeneral)
+      : `${card.name} ${d.kind} ne anlama gelir? Genel, aşk ve kariyer yorumu. Anahtar kelimeler: ${kw}.`,
     path: cardPath(card),
     image: card.imageUrl ?? undefined,
     imageAlt: `${card.name} ${d.kind}`,
@@ -60,6 +79,7 @@ export default function CardPage({ card }: { card: Card }) {
   const related = getRelated(card);
   const h1 = d.h1(card.name);
   const url = absoluteUrl(cardPath(card));
+  const detail = card.detail;
 
   return (
     <main id="icerik" className="mx-auto w-full max-w-4xl px-5 py-8 md:px-8 md:py-12">
@@ -68,7 +88,7 @@ export default function CardPage({ card }: { card: Card }) {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: h1,
-          description: card.meaningGeneral,
+          description: detail ? describe(card.meaningGeneral) : card.meaningGeneral,
           inLanguage: "tr",
           datePublished: SITE.published,
           dateModified: SITE.published,
@@ -78,6 +98,19 @@ export default function CardPage({ card }: { card: Card }) {
           publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
         }}
       />
+      {detail && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: detail.faq.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
+          }}
+        />
+      )}
       <Breadcrumbs
         items={[
           { name: d.listName, href: d.listHref },
@@ -92,12 +125,22 @@ export default function CardPage({ card }: { card: Card }) {
 
         <div>
           <p className="font-display text-sm tracking-[0.2em] text-sand-300">
+            {detail ? `${detail.roman} · ` : ""}
             {card.suit?.toUpperCase()} · {d.label.toUpperCase()}
           </p>
           <h1 className="mt-2 font-display text-3xl font-bold leading-tight text-gold-400 md:text-4xl">
             {h1}
           </h1>
-          <p className="mt-4 text-xl leading-relaxed text-sand-200">{card.meaningGeneral}</p>
+          <p className="mt-4 text-xl leading-relaxed text-sand-200">{detail ? detail.story : card.meaningGeneral}</p>
+          {detail?.aliases && (
+            <p className="mt-3 text-base text-sand-300">Diğer adlarıyla: {detail.aliases.join(", ")}</p>
+          )}
+
+          {detail && (
+            <p className="mt-5 border-l-4 border-gold-400 bg-night-800 px-4 py-3 text-xl italic leading-relaxed text-gold-300">
+              {detail.message}
+            </p>
+          )}
 
           <ul className="mt-5 flex flex-wrap gap-2" aria-label="Anahtar kelimeler">
             {card.keywords.map((k) => (
@@ -109,6 +152,9 @@ export default function CardPage({ card }: { card: Card }) {
         </div>
       </article>
 
+      {detail ? (
+        <CardDetailBody card={card} detail={detail} />
+      ) : (
       <div className="mt-10 grid gap-5 md:grid-cols-3">
         {sections.map((s) => (
           <section
@@ -121,6 +167,7 @@ export default function CardPage({ card }: { card: Card }) {
           </section>
         ))}
       </div>
+      )}
 
       <p className="mt-6 text-base text-sand-300">
         Kart anlamları düz (ters olmayan) okuma esas alınarak yazılmıştır, eğlence ve kişisel farkındalık amaçlıdır; kesin

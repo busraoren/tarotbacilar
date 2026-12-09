@@ -1,5 +1,5 @@
-import type { Card, CardContent } from "./types";
-import { majorArcana } from "./raw/tarot-major";
+import type { Card, CardContent, CardDetail } from "./types";
+import majorJson from "./buyuk-arkana.json";
 import { cupsContent } from "./raw/tarot-cups";
 import { wandsContent } from "./raw/tarot-wands";
 import { swordsContent } from "./raw/tarot-swords";
@@ -42,13 +42,14 @@ const rankSlugs = [
 
 const minorSuits: { slug: string; name: string; file: string; content: CardContent[] }[] = [
   { slug: "kupa", name: "Kupa", file: "Cups", content: cupsContent },
-  { slug: "asa", name: "Asa", file: "Wands", content: wandsContent },
+  { slug: "degnek", name: "Değnek", file: "Wands", content: wandsContent },
   { slug: "kilic", name: "Kılıç", file: "Swords", content: swordsContent },
   { slug: "tilsim", name: "Tılsım", file: "Pentacles", content: pentaclesContent },
 ];
 
-const major: Card[] = majorArcana.map((c) => ({
+const major: Card[] = majorJson.map((c) => ({
   deck: "TAROT",
+  arcana: "major",
   slug: c.slug,
   name: c.name,
   number: c.number,
@@ -58,11 +59,27 @@ const major: Card[] = majorArcana.map((c) => ({
   meaningLove: c.meaningLove,
   meaningCareer: c.meaningCareer,
   imageUrl: `/cards/tarot/${majorImages[c.number]}`,
+  detail: {
+    roman: c.roman,
+    aliases: "aliases" in c ? (c.aliases as string[]) : undefined,
+    story: c.story,
+    message: c.message,
+    origin: c.origin,
+    symbolism: c.symbolism,
+    mythology: c.mythology,
+    esoteric: c.esoteric,
+    inReading: c.inReading,
+    pairings: c.pairings,
+    legends: c.legends as CardDetail["legends"],
+    faq: c.faq,
+    sources: c.sources,
+  },
 }));
 
 const minor: Card[] = minorSuits.flatMap((suit) =>
   suit.content.map((c, i) => ({
     deck: "TAROT" as const,
+    arcana: "minor" as const,
     slug: `${suit.slug}-${rankSlugs[i]}`,
     name: `${suit.name} ${rankNames[i]}`,
     number: i + 1,
@@ -75,5 +92,5 @@ const minor: Card[] = minorSuits.flatMap((suit) =>
   })),
 );
 
-/** 78 tarot kartı: önce 22 Büyük Arkana, sonra Kupa, Asa, Kılıç, Tılsım */
+/** 78 tarot kartı: önce 22 Büyük Arkana, sonra Kupa, Değnek, Kılıç, Tılsım */
 export const tarotCards: Card[] = [...major, ...minor];

@@ -3,7 +3,7 @@ import { tarotCards } from "./tarot";
 import { angelCards } from "./angel";
 import { katinaCards } from "./katina";
 
-export type { Card, DeckType, SpreadContent, SpreadTopic } from "./types";
+export type { Arcana, Card, CardDetail, DeckType, SpreadContent, SpreadTopic } from "./types";
 export { tarotCards, angelCards, katinaCards };
 
 const decks: Record<DeckType, Card[]> = {

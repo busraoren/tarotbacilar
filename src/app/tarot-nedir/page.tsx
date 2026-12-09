@@ -28,7 +28,7 @@ export default function Page() {
       <p>
         Deste iki bölüme ayrılır. <strong>Büyük Arkana</strong> 22 karttır: Deli’den Dünya’ya uzanan, hayatın büyük
         dönemeçlerini ve derslerini anlatan bir yolculuktur. <strong>Küçük Arkana</strong> 56 karttır ve dört takıma bölünür:
-        Kupa (duygular), Asa (tutku ve girişim), Kılıç (zihin ve kararlar), Tılsım (iş, emek ve maddi dünya). Her takımda
+        Kupa (duygular), Değnek (tutku ve girişim), Kılıç (zihin ve kararlar), Tılsım (iş, emek ve maddi dünya). Her takımda
         As’tan 10’a kadar sayı kartları ile Prens, Şövalye, Kraliçe ve Kral kartları bulunur.
       </p>
 

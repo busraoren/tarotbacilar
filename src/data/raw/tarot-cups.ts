@@ -122,7 +122,7 @@ export const cupsContent: CardContent[] = [
   {
     keywords: ["duygusal denge", "olgunluk", "diplomasi", "bilgece sakinlik"],
     meaningGeneral:
-      "Dalgalı bir denizin ortasında yüzen tahtında oturan kral, bir elinde kupa, diğerinde asa taşıyor; yanında bir balık ve kıyıda bir gemi var. Duygularını bastırmadan yönetebilen, olgun ve sakin bir ruh halini çağrıştırır. Yüreğin ile aklın birlikte çalıştığında çevrene güven verebilirsin.",
+      "Dalgalı bir denizin ortasında yüzen tahtında oturan kral, bir elinde kupa, diğerinde değnek taşıyor; yanında bir balık ve kıyıda bir gemi var. Duygularını bastırmadan yönetebilen, olgun ve sakin bir ruh halini çağrıştırır. Yüreğin ile aklın birlikte çalıştığında çevrene güven verebilirsin.",
     meaningLove:
       "Sevgiyi sakin, güvenilir ve cömert biçimde sunan bir yaklaşım öne çıkabilir. Duygularını açık ama dengeli ifade etmek bağları sağlamlaştırabilir.",
     meaningCareer:

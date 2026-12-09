@@ -10,16 +10,16 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata: Metadata = buildMetadata({
   title: "78 Tarot Kartı Anlamı: Büyük ve Küçük Arkana",
   description:
-    "78 tarot kartının tek tek anlamı: Büyük Arkana, Kupa, Asa, Kılıç ve Tılsım kartlarının genel, aşk ve kariyer yorumları. Ücretsiz ve üyeliksiz.",
+    "78 tarot kartının tek tek anlamı: Büyük Arkana, Kupa, Değnek, Kılıç ve Tılsım kartlarının genel, aşk ve kariyer yorumları. Ücretsiz ve üyeliksiz.",
   path: "/tarot/kartlar",
 });
 
-const groups = ["Büyük Arkana", "Kupa", "Asa", "Kılıç", "Tılsım"];
+const groups = ["Büyük Arkana", "Kupa", "Değnek", "Kılıç", "Tılsım"];
 const intro: Record<string, string> = {
   "Büyük Arkana":
     "22 kartlık Büyük Arkana, hayatın dönüm noktalarını ve büyük derslerini anlatır. Bir açılımda çıktığında dikkatini en çok çekmesi gereken kartlardır.",
   Kupa: "Kupalar duyguları, ilişkileri, sezgiyi ve yaratıcılığı anlatır.",
-  Asa: "Asalar tutkuyu, girişimi, enerjiyi ve yeni projeleri anlatır.",
+  Değnek: "Değnekler tutkuyu, girişimi, enerjiyi ve yeni projeleri anlatır.",
   Kılıç: "Kılıçlar zihni, iletişimi, kararları ve gerçeklerle yüzleşmeyi anlatır.",
   Tılsım: "Tılsımlar işi, emeği, parayla ilişkiyi, bedeni ve güvenliği anlatır.",
 };
@@ -68,8 +68,14 @@ export default function TarotCardsPage() {
                       sizes="(min-width: 768px) 160px, 30vw"
                     />
                     <span className="mt-2 block min-h-11 text-center text-base leading-tight text-sand-200">
+                      {c.detail && <span className="block text-sm text-sand-300">{c.detail.roman}</span>}
                       {c.name}
                     </span>
+                    {c.detail && (
+                      <span className="block text-center text-sm leading-tight text-sand-300">
+                        {c.keywords.slice(0, 3).join(" · ").toLowerCase()}
+                      </span>
+                    )}
                   </Link>
                 </li>
               ))}

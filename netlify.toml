@@ -3,3 +3,119 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Eski kart adresleri -> yeni adlar (kalıcı yönlendirme)
+[[redirects]]
+  from = "/tarot/kartlar/joker"
+  to = "/tarot/kartlar/deli"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/yuksek-rahibe"
+  to = "/tarot/kartlar/azize"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/basrahip"
+  to = "/tarot/kartlar/aziz"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/basrahibe"
+  to = "/tarot/kartlar/azize"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/olcululuk"
+  to = "/tarot/kartlar/denge"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-asi"
+  to = "/tarot/kartlar/degnek-asi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-ikilisi"
+  to = "/tarot/kartlar/degnek-ikilisi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-uclusu"
+  to = "/tarot/kartlar/degnek-uclusu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-dortlusu"
+  to = "/tarot/kartlar/degnek-dortlusu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-beslisi"
+  to = "/tarot/kartlar/degnek-beslisi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-altilisi"
+  to = "/tarot/kartlar/degnek-altilisi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-yedilisi"
+  to = "/tarot/kartlar/degnek-yedilisi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-sekizlisi"
+  to = "/tarot/kartlar/degnek-sekizlisi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-dokuzlusu"
+  to = "/tarot/kartlar/degnek-dokuzlusu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-onlusu"
+  to = "/tarot/kartlar/degnek-onlusu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-prensi"
+  to = "/tarot/kartlar/degnek-prensi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-sovalyesi"
+  to = "/tarot/kartlar/degnek-sovalyesi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-kralicesi"
+  to = "/tarot/kartlar/degnek-kralicesi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/asa-krali"
+  to = "/tarot/kartlar/degnek-krali"
+  status = 301
+  force = true
+

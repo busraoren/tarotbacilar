@@ -109,7 +109,7 @@ const readers = [
 const why = [
   { t: "Ücretsiz.", d: "Üyelik ya da kart bilgisi istemiyoruz." },
   { t: "Kartı sen seçersin.", d: "Deste her seferinde güvenli şekilde karışır." },
-  { t: "Anlamlar hemen açılır.", d: "78 kartın tek tek anlam sayfası var." },
+  { t: "Anlamlar hemen açılır.", d: "Kartların hikayesini ve gerçek anlamlarını ayrıntılı olarak inceleyebilirsin." },
 ];
 
 const grain = `<rect width="100%" height="100%" filter="url(#grain)"/>`;

@@ -1,12 +1,33 @@
 export type DeckType = "TAROT" | "ANGEL" | "KATINA";
 
+/** İçerik türü: Büyük Arkana, Küçük Arkana, Melek, Katina */
+export type Arcana = "major" | "minor" | "melek" | "katina";
+
+/** Kaynak kontrollü uzun içerik (şu an yalnızca Büyük Arkana). Alanlar buyuk-arkana.json ile birebir aynıdır. */
+export type CardDetail = {
+  roman: string;
+  aliases?: string[];
+  story: string;
+  message: string;
+  origin: string;
+  symbolism: { symbol: string; meaning: string }[];
+  mythology: string;
+  esoteric: string;
+  inReading: string;
+  pairings: string[];
+  legends: { type: "söylence" | "batıl inanç" | "tartışma"; claim: string; reality: string }[];
+  faq: { q: string; a: string }[];
+  sources: string[];
+};
+
 /** Bir kartın tüm sayfalarda kullanılan tek biçimi. */
 export type Card = {
   deck: DeckType;
+  arcana: Arcana;
   slug: string;
   name: string;
   number: number;
-  /** Büyük Arkana, Kupa, Asa, Kılıç, Tılsım; Katina için Kupa/Maça/Karo/Sinek; Melek için "Melek" */
+  /** Büyük Arkana, Kupa, Değnek, Kılıç, Tılsım; Katina için Kupa/Maça/Karo/Sinek; Melek için "Melek" */
   suit: string | null;
   keywords: string[];
   meaningGeneral: string;
@@ -14,6 +35,8 @@ export type Card = {
   meaningCareer: string;
   /** Örn. /cards/tarot/19-TheSun.jpg. Görseli olmayan kartlar için null. */
   imageUrl: string | null;
+  /** Uzun içerik; yoksa sayfa kısa düzende gösterilir */
+  detail?: CardDetail;
 };
 
 /** Ham içerik: ad, slug ve görsel yolu birleştirme aşamasında üretilir. */
