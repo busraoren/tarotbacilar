@@ -1,4 +1,3 @@
-import Image from "next/image";
 import type { Card } from "@/data";
 import Art from "./egypt/Art";
 import { ANGEL_CARD } from "./egypt/artwork";
@@ -16,21 +15,32 @@ type Props = {
   card: Card;
   /** Aşağıdaki kartlarda true: tarayıcı tembel yüklesin */
   priority?: boolean;
-  sizes?: string;
+  /** thumb: liste önizlemesi (240px WebP). full: kart sayfası (300px WebP). Varsayılan thumb */
+  variant?: "thumb" | "full";
   className?: string;
 };
 
 /** Kartın yüzü: tarot için JPG, melek ve katina için orijinal SVG çizim. */
-export default function CardFace({ card, priority = false, sizes = "(min-width: 768px) 300px, 60vw", className = "" }: Props) {
+export default function CardFace({ card, priority = false, variant = "thumb", className = "" }: Props) {
   if (card.imageUrl) {
+    // Görseller build öncesi scripts/optimize-images.mjs ile küçültülüp commit edilir; çalışma zamanında dönüşüm yok.
+    const full = variant === "full";
+    const at = (folder: string) => card.imageUrl!.replace("/cards/tarot/", `/cards/tarot/${folder}/`).replace(/\.jpg$/, ".webp");
+    const src = at(full ? "webp" : "thumb");
+    // Liste: 3-6 sütunlu ızgarada kart en fazla 160px görünür; 160w ve 240w seçenekleri
+    const srcSet = full ? undefined : `${at("thumb-160")} 160w, ${at("thumb")} 240w`;
     return (
-      <Image
-        src={card.imageUrl}
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={src}
+        srcSet={srcSet}
+        sizes={full ? undefined : "(min-width: 768px) 160px, 30vw"}
         alt={`${card.name} tarot kartı görseli`}
-        width={300}
-        height={527}
-        sizes={sizes}
-        priority={priority}
+        width={full ? 300 : 240}
+        height={full ? 527 : 421}
+        loading={priority ? "eager" : "lazy"}
+        decoding="async"
+        fetchPriority={priority ? "high" : "auto"}
         className={`h-auto w-full rounded-md border-2 border-gold-700 shadow-[0_10px_24px_#000a] ${className}`}
       />
     );

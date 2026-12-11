@@ -119,3 +119,33 @@
   status = 301
   force = true
 
+
+# Kart görselleri dosya adıyla sabittir, uzun süre önbelleğe alınır
+[[headers]]
+  for = "/cards/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[redirects]]
+  from = "/tarot/kartlar/kupa-prensi"
+  to = "/tarot/kartlar/kupa-usagi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/degnek-prensi"
+  to = "/tarot/kartlar/degnek-usagi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/kilic-prensi"
+  to = "/tarot/kartlar/kilic-usagi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tarot/kartlar/tilsim-prensi"
+  to = "/tarot/kartlar/tilsim-usagi"
+  status = 301
+  force = true

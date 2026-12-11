@@ -33,17 +33,38 @@ const DECK: Record<DeckType, { label: string; listName: string; listHref: string
   },
 };
 
-/** meaningGeneral cümlelerinden 150-160 karakterlik description üretir */
-function describe(text: string): string {
+/**
+ * 150-160 karakterlik description. meaningGeneral cümleleri eklenir; 160'ı aşarsa kelime sınırında kesilir.
+ * Kesim 150'nin altında kalırsa, tam cümlelerin sonuna anahtar kelimeler eklenerek tamamlanır.
+ */
+function describe(text: string, keywords: string[] = []): string {
   const sentences = text.match(/[^.!?]+[.!?]+/g) ?? [text];
   let out = "";
+  let prev = "";
   for (const sen of sentences) {
+    prev = out;
     out = (out + " " + sen.trim()).trim();
     if (out.length >= 150) break;
   }
-  if (out.length <= 160) return out;
+  if (out.length >= 150 && out.length <= 160) return out;
+
   const cut = out.slice(0, 159);
-  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:s]+$/, "") + "…";
+  const trimmed = cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\s]+$/, "") + "…";
+  if (trimmed.length >= 150) return trimmed;
+
+  // Cümle sınırı kısa kaldı: tam cümlelere anahtar kelimeleri ekle
+  let filled = prev || out;
+  const words = keywords.map((k) => k.toLowerCase());
+  let first = true;
+  for (const k of words) {
+    const t = filled + (first ? " Anahtar kelimeler: " : ", ") + k;
+    if (t.length + 1 > 160) break;
+    filled = t;
+    first = false;
+    if (filled.length + 1 >= 150) break;
+  }
+  const result = filled + (filled === (prev || out) ? "" : ".");
+  return result.length >= 150 ? result : cut + "…";
 }
 
 export function cardMetadata(card: Card): Metadata {
@@ -58,7 +79,7 @@ export function cardMetadata(card: Card): Metadata {
           : `${card.name} Tarot Kartı Anlamı: Aşk ve Kariyer`
         : `${card.name} ${d.kind === "melek kartı" ? "Melek Kartı Mesajı" : "Katina Falı Anlamı"}`,
     description: rich
-      ? describe(card.meaningGeneral)
+      ? describe(card.meaningGeneral, card.keywords)
       : `${card.name} ${d.kind} ne anlama gelir? Genel, aşk ve kariyer yorumu. Anahtar kelimeler: ${kw}.`,
     path: cardPath(card),
     image: card.imageUrl ?? undefined,
@@ -88,7 +109,7 @@ export default function CardPage({ card }: { card: Card }) {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: h1,
-          description: detail ? describe(card.meaningGeneral) : card.meaningGeneral,
+          description: detail ? describe(card.meaningGeneral, card.keywords) : card.meaningGeneral,
           inLanguage: "tr",
           datePublished: SITE.published,
           dateModified: SITE.published,
@@ -120,12 +141,12 @@ export default function CardPage({ card }: { card: Card }) {
 
       <article className="grid gap-8 md:grid-cols-[260px_1fr] md:gap-10">
         <div className="mx-auto w-full max-w-[220px] md:max-w-none">
-          <CardFace card={card} priority sizes="(min-width: 768px) 260px, 220px" />
+          <CardFace card={card} priority variant="full" />
         </div>
 
         <div>
           <p className="font-display text-sm tracking-[0.2em] text-sand-300">
-            {detail ? `${detail.roman} · ` : ""}
+            {detail?.roman ? `${detail.roman} · ` : ""}
             {card.suit?.toUpperCase()} · {d.label.toUpperCase()}
           </p>
           <h1 className="mt-2 font-display text-3xl font-bold leading-tight text-gold-400 md:text-4xl">

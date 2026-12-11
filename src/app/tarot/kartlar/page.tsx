@@ -61,17 +61,16 @@ export default function TarotCardsPage() {
             <ul className="mt-5 grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6 md:gap-4">
               {cards.map((c, i) => (
                 <li key={c.slug}>
-                  <Link href={cardPath(c)} className="block">
+                  <Link href={cardPath(c)} prefetch={false} className="block">
                     <CardFace
                       card={c}
                       priority={gi === 0 && i < 6}
-                      sizes="(min-width: 768px) 160px, 30vw"
                     />
                     <span className="mt-2 block min-h-11 text-center text-base leading-tight text-sand-200">
-                      {c.detail && <span className="block text-sm text-sand-300">{c.detail.roman}</span>}
+                      {c.detail?.roman && <span className="block text-sm text-sand-300">{c.detail.roman}</span>}
                       {c.name}
                     </span>
-                    {c.detail && (
+                    {c.arcana === "major" && (
                       <span className="block text-center text-sm leading-tight text-sand-300">
                         {c.keywords.slice(0, 3).join(" · ").toLowerCase()}
                       </span>

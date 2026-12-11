@@ -5,13 +5,17 @@ export type Arcana = "major" | "minor" | "melek" | "katina";
 
 /** Kaynak kontrollü uzun içerik (şu an yalnızca Büyük Arkana). Alanlar buyuk-arkana.json ile birebir aynıdır. */
 export type CardDetail = {
-  roman: string;
+  /** Yalnızca Büyük Arkana */
+  roman?: string;
   aliases?: string[];
   story: string;
   message: string;
   origin: string;
   symbolism: { symbol: string; meaning: string }[];
-  mythology: string;
+  /** Büyük Arkana'da var, Küçük Arkana'da yok */
+  mythology?: string;
+  /** Küçük Arkana: Waite kehanet anlamları */
+  waite?: { upright: string; reversed: string };
   esoteric: string;
   inReading: string;
   pairings: string[];

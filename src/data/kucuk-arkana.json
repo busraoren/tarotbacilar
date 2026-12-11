@@ -1,0 +1,3486 @@
+[
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 1,
+    "name": "Kupa Ası",
+    "slug": "kupa-asi",
+    "story": "Bulutların içinden uzanan bir el, taşkın bir kadehi tutar. Kadehten akan dört akıntı suya dökülür; üstünde ağzında ekmek hostyası taşıyan bir güvercin alçalır. Suyun yüzeyinde nilüferler açar, havada damlalar uçuşur. Kupa serisinin tohumu bu karttır: duygu, kendiliğinden gelen bir armağan olarak sunulur.",
+    "meaningGeneral": "Kupa Ası, yeni bir duygusal başlangıç, sevgiye açılma, şefkat ve ruhsal bereket kartıdır. Bu bir armağandır: çabayla kazanılan değil, kabul edilen bir şey. Yeni bir ilişki, yaratıcı bir ilham, içsel bir şifa ya da kalbin açılması anlamına gelebilir. Gölge yönü, duyguyu bastırmak, armağanı reddetmek ya da duygusal boşluktur.",
+    "meaningLove": "Yeni bir sevgi, ilişkinin yeniden canlanması ya da kendine şefkatle yaklaşmak. Kalp, yeni bir bağa açıktır. İlişkin yoksa, içsel sevgiyi beslemek ve kapıyı aralamak önerilir.",
+    "meaningCareer": "Tutkuyla yürütülecek bir iş, yaratıcı bir ilham ya da ekibe duygusal bağlılıkla başlamak. Maddi olarak bereket ve cömert bir başlangıç işaret edilir.",
+    "message": "Kadehi dolduran sen değilsin. Elini aç, armağanı kabul et.",
+    "keywords": [
+      "Yeni Sevgi",
+      "Şefkat",
+      "Bereket",
+      "Ruhsal Başlangıç",
+      "Armağan"
+    ],
+    "waite": {
+      "upright": "Gerçek kalbin evi; neşe, memnuniyet, yuva, besin, bolluk, bereket; kutsal sofra ve onun mutluluğu.",
+      "reversed": "Sahte kalbin evi; değişim, kararsızlık, devrim."
+    },
+    "symbolism": [
+      {
+        "symbol": "Bulutlardan uzanan el",
+        "meaning": "Armağanın dışarıdan geldiğini, çabayla zorlanmadığını anlatır."
+      },
+      {
+        "symbol": "Güvercin ve hostya",
+        "meaning": "Waite'in tanımında güvercin ağzında hostya taşır. Hristiyan sembolizmiyle kutsal armağan ve ruhsal beslenme (yaygın yorum)."
+      },
+      {
+        "symbol": "Akan akıntılar ve nilüferler",
+        "meaning": "Waite dört akıntıdan söz eder; bazı modern yorumcular beş duyuyu okur. Sayıya dair görüş ayrılığı vardır. Nilüfer saflık ve ruhsal açılımı çağrıştırır (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Ası kartları serinin kökü sayılır; Kupa Ası 'Suların Güçlerinin Kökü'dür. Kupa Su elementidir ve duyguyu, sezgiyi ve ilişkileri temsil eder.",
+    "inReading": "Ası'nın düz çıkması genellikle yeni bir duygusal fırsat sunar; yanındaki kartlar bunun hangi alanda (aşk, dostluk, yaratıcılık) olduğunu gösterir. Ters çıkınca Waite'in 'sahte kalp' okuması, ama modern yorumda duygusal tıkanıklık ve fırsatı reddetmek öne çıkar.",
+    "pairings": [
+      "Kupa Ası + Kupa İkilisi: Karşılıklı sevginin başlaması.",
+      "Kupa Ası + Güneş: Neşeli ve açık bir duygusal başlangıç."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kadehteki akıntı sayısı dört mü, beş mi?",
+        "reality": "Waite metni dört akıntıdan söz eder. 'Beş duyu' okuması sonraki yorumculardandır ve kesin değildir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Ası ne anlama gelir?",
+        "a": "Yeni bir duygusal başlangıç, sevgiye açılma ve ruhsal bereket. Armağan olarak gelen bir fırsattır."
+      },
+      {
+        "q": "Kupa Ası aşkta olumlu mudur?",
+        "a": "Evet, genellikle yeni bir sevgi ya da ilişkinin canlanması anlamına gelir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 2,
+    "name": "Kupa İkilisi",
+    "slug": "kupa-ikilisi",
+    "story": "Bir genç ve bir kız, kadehlerini birbirine sunarak karşılıklı söz verir. İkisinin üzerinde, kanatlı ve aslan başlı bir hermes asası (kaduseus) yükselir. Arka planda küçük bir ev ve tepeler görünür. Kart, iki tarafın eşit biçimde verdiği ve aldığı bir bağı anlatır.",
+    "meaningGeneral": "Kupa İkilisi, karşılıklı sevgi, uyum, ortaklık ve eşit alışveriş kartıdır. İki kişi arasında duygusal bir denge kurulur; bu romantik olabilir, ama dostluk ya da iş ortaklığı da olabilir. Gölge yönü, karşılıklılığın bozulması, tek taraflı sevgi ve uyumsuzluktur.",
+    "meaningLove": "Karşılıklı çekim, söz verme ve derin bir bağın başlangıcı. Karşındaki seni görüyor ve sen onu görüyorsun. İlişkin yoksa, benzer değerlere sahip biriyle tanışma ya da kendi içinde dengeyi bulma zamanı olabilir.",
+    "meaningCareer": "Güvene dayalı bir iş ortaklığı, karşılıklı anlaşma ve uyumlu bir ekip. Sözleşme ya da ortaklık için olumlu bir işarettir.",
+    "message": "Verdiğin kadar al, aldığın kadar ver. Denge sevginin zeminidir.",
+    "keywords": [
+      "Karşılıklı Sevgi",
+      "Ortaklık",
+      "Uyum",
+      "Çekim",
+      "Söz"
+    ],
+    "waite": {
+      "upright": "Aşk, tutku, dostluk, yakınlık, birlik, uyum, cinsiyetler arası ilişki.",
+      "reversed": "Waite bu kart için ters anlam vermez. Modern yorumda uyumsuzluk, kopukluk ve tek taraflı bağ okunur."
+    },
+    "symbolism": [
+      {
+        "symbol": "Karşılıklı sunulan kadehler",
+        "meaning": "Eşit alışveriş ve karşılıklı rıza."
+      },
+      {
+        "symbol": "Aslan başlı kaduseus",
+        "meaning": "Hermes asası; aslan başı tutkuyu ve gücü, asa iyileştirici dengeyi çağrıştırır. Waite bu emblemin 'ilginç sembolik anlamları' olduğunu ama o bölümde ilgilenmediğini söyler."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa İkilisi Yengeç'te Venüs'tür; unvanı 'Aşkın Efendisi'dir. Thoth destesinde adı 'Aşk'tır.",
+    "inReading": "Kartın aşk için olumlu olması şaşırtmaz, ama yalnızca romantik okumak eksiktir: dostluk ve ortaklık da kartın alanıdır. Waite ters anlam vermediği için bu kart modern okumalarda en çok tartışılan terslerden biridir.",
+    "pairings": [
+      "Kupa İkilisi + Aşıklar: Karşılıklı bilinçli seçimle derin bir bağ.",
+      "Kupa İkilisi + Kupa Ası: Yeni bir sevginin başlangıcı."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa İkilisi yalnızca romantik aşk demek midir?",
+        "reality": "Waite 'aşk, tutku, dostluk, yakınlık' sayar; yani romantizm tek anlam değildir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa İkilisi ne anlama gelir?",
+        "a": "Karşılıklı sevgi, uyum ve eşit ortaklık."
+      },
+      {
+        "q": "Kupa İkilisi ters çıkarsa ne olur?",
+        "a": "Waite ters anlam vermez. Modern yorum uyumsuzluk ve tek taraflı bağı okur."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 3,
+    "name": "Kupa Üçlüsü",
+    "slug": "kupa-uclusu",
+    "story": "Üç genç kadın, çiçek ve meyve dolu bir bahçede kadehlerini birlikte kaldırır. Toplanmanın, kutlamanın ve dayanışmanın sahnesidir.",
+    "meaningGeneral": "Kupa Üçlüsü, kutlama, dostluk, topluluk ve paylaşılan neşe kartıdır. Bir başarıyı ya da iyi bir haberi birlikte kutlarsın. Waite'e göre bir işin bolluk ve neşeyle sonuçlanmasıdır. Gölge yönü, aşırılık, dedikodu ya da topluluğa bağımlılıktır.",
+    "meaningLove": "Arkadaş çevresinde neşe, kutlama, bir düğün ya da nişan. İlişkide mutlu ve paylaşılan bir dönem. İlişkin yoksa, sosyal çevrende yeni bağlar kurulabilir.",
+    "meaningCareer": "Ekipçe elde edilen başarı, iş yerinde kutlama ve iş birliği. Takım çalışması öne çıkar.",
+    "message": "Sevincini paylaş; kutlama yalnız yapılınca azalır, birlikte yapılınca çoğalır.",
+    "keywords": [
+      "Kutlama",
+      "Dostluk",
+      "Topluluk",
+      "Neşe",
+      "İş Birliği"
+    ],
+    "waite": {
+      "upright": "Bir işin bolluk, kusursuzluk ve neşeyle sonuçlanması; mutlu sonuç, zafer, tamamlanma, teselli, şifa.",
+      "reversed": "Acele, sevk, başarı, son; fiziksel zevklerde ve duyuların hazlarında aşırılık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Birlikte kaldırılan üç kadeh",
+        "meaning": "Paylaşılan neşe ve dayanışma."
+      },
+      {
+        "symbol": "Çiçek ve meyveler",
+        "meaning": "Bolluk, hasat ve bereket (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Üçlüsü Yengeç'te Merkür'dür; unvanı 'Bolluğun Efendisi'dir. Thoth'ta adı 'Bolluk'tur.",
+    "inReading": "Kart topluluğun gücünü vurgular, ama ters konumda Waite'in belirttiği aşırılık uyarısı unutulmamalıdır.",
+    "pairings": [
+      "Kupa Üçlüsü + Güneş: Neşeli ve açık bir kutlama.",
+      "Kupa Üçlüsü + Kılıç Üçlüsü: Neşe ile acı yan yana; topluluk şifa verir."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Üçlüsü sadece bir kadın kartı mıdır?",
+        "reality": "Waite üç kadını betimler, ama kartın anlamı cinsiyetle sınırlı değildir; dayanışma ve paylaşılan neşe temasıdır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Üçlüsü ne anlama gelir?",
+        "a": "Kutlama, dostluk ve paylaşılan neşe."
+      },
+      {
+        "q": "Kupa Üçlüsü ters çıkarsa?",
+        "a": "Waite aşırılığı ve duyusal hazlarda taşkınlığı belirtir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 4,
+    "name": "Kupa Dörtlüsü",
+    "slug": "kupa-dortlusu",
+    "story": "Genç bir adam bir ağacın altında kollarını kavuşturmuş oturur, önündeki üç kadehe bakar. Bulutlardan uzanan bir el ona dördüncü bir kadeh sunar, ama o ilgisizdir. Kartın sorusu, önünde duran armağanı görüp görmediğindir.",
+    "meaningGeneral": "Kupa Dörtlüsü, can sıkıntısı, memnuniyetsizlik, içe dönüş ve fırsatı fark etmeme kartıdır. Elinde olanlar sana yetmiyor, önüne gelen yeni teklifi de görmüyorsun. Gölge yönü, duygusal durgunluk ve nankörlüktür; olumlu yönü, içe dönüp gerçekten ne istediğini sormaktır.",
+    "meaningLove": "İlişkide doyumsuzluk, monotonluk ya da yeni bir teklifi görmezden gelme. İlişkin yoksa, sürekli daha iyisini beklemek şu anki fırsatları kaçırtabilir.",
+    "meaningCareer": "İşte tükenmişlik, ilgisizlik ve sunulan yeni bir fırsatı fark etmeme. Önündeki teklifi tarttıktan sonra karar vermek önerilir.",
+    "message": "Gözün hep daha iyisinde; önündeki armağanı görmek için bir an dur.",
+    "keywords": [
+      "Can Sıkıntısı",
+      "Memnuniyetsizlik",
+      "İçe Dönüş",
+      "Kaçırılan Fırsat",
+      "Durgunluk"
+    ],
+    "waite": {
+      "upright": "Yorgunluk, tiksinti, nefret, hayali sıkıntılar; dünyanın şarabı yalnızca doygunluk vermiş gibi; fantezi gibi sunulan başka bir şarap, ama o bunda teselli görmez.",
+      "reversed": "Yenilik, belirti, yeni öğreti, yeni ilişkiler."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kollar kavuşturulmuş genç",
+        "meaning": "Kapalılık, içe çekilme ve ilgisizlik."
+      },
+      {
+        "symbol": "Bulutlardan uzanan el ve dördüncü kadeh",
+        "meaning": "Beklenmedik bir fırsat ya da ruhsal bir çağrı; genç bunu görmez."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Dörtlüsü Yengeç'te Ay'dır; unvanı 'Karışık Hazzın Efendisi'dir. Thoth'ta adı 'Lüks'tür.",
+    "inReading": "Kartı 'tembellik' diye yargılamak eksiktir: içe dönüş bazen gerekli bir duraklamadır. Ters konumda Waite yeni ilişkiler ve yeni öğreti okur.",
+    "pairings": [
+      "Kupa Dörtlüsü + Kupa Ası: Reddedilen duygusal fırsat.",
+      "Kupa Dörtlüsü + Asılan Adam: Bakış değiştirme gereken bir duraklama."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Dördüncü kadeh ruhsal bir çağrı mı, sıradan bir fırsat mı?",
+        "reality": "Waite 'bir armağan gibi sunulan başka şarap' der; yorum açıktır. Kartın okuması bağlama bırakılır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Dörtlüsü ne anlama gelir?",
+        "a": "Can sıkıntısı, memnuniyetsizlik ve önündeki fırsatı fark etmeme."
+      },
+      {
+        "q": "Kupa Dörtlüsü kötü müdür?",
+        "a": "Hayır. İçe dönüp ne istediğini sormak için bir duraklamadır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 5,
+    "name": "Kupa Beşlisi",
+    "slug": "kupa-beslisi",
+    "story": "Siyah pelerinli bir figür, başı eğik, devrilmiş üç kadehe bakar. Kadehlerden kırmızı ve koyu bir sıvı dökülmüştür. Arkasında dik duran iki kadeh vardır; ileride bir nehir ve üzerinde bir köprü, uzaktaki küçük bir kaleye uzanır. Figür yalnızca dökülenleri görür.",
+    "meaningGeneral": "Kupa Beşlisi, kayıp, yas, pişmanlık ve odağı yanlış yere vermek kartıdır. Dökülenlerin acısı gerçektir, ama arkanda hâlâ dik duran iki kadeh vardır. Kart yasa izin verir; ama bakış yönünü değiştirmenin mümkün olduğunu da hatırlatır. Gölge yönü, geçmişte takılı kalmaktır.",
+    "meaningLove": "Bir ilişkinin kaybı, hayal kırıklığı ya da pişmanlık. Yas dönemi. Elde kalan sevgileri fark etmek şifanın başlangıcıdır.",
+    "meaningCareer": "İşte kayıp, hayal kırıklığı ya da kaçan fırsat. Yeniden planlama için geride kalanlara bakmak önerilir.",
+    "message": "Döküleni yasla; ama arkanda dik duran iki kadehi görmeyi unutma.",
+    "keywords": [
+      "Kayıp",
+      "Yas",
+      "Pişmanlık",
+      "Hayal Kırıklığı",
+      "Perspektif"
+    ],
+    "waite": {
+      "upright": "Kayıp, miras (patrimony), devir; evlilik, ama bazı okumalarda acılık ya da hayal kırıklığıyla.",
+      "reversed": "Haber, ittifaklar, yakınlık, akrabalık, soy, dönüş, yanlış projeler."
+    },
+    "symbolism": [
+      {
+        "symbol": "Üç devrilmiş kadeh",
+        "meaning": "Kaybedilenler, dökülen duygular."
+      },
+      {
+        "symbol": "Arkadaki iki dik kadeh",
+        "meaning": "Geriye kalan imkânlar (yaygın yorum)."
+      },
+      {
+        "symbol": "Köprü ve küçük kale",
+        "meaning": "Geçiş ve sığınak; iyileşmenin yolu (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Beşlisi Akrep'te Mars'tır; unvanı 'Hazda Kaybın Efendisi'dir. Thoth'ta adı 'Hayal Kırıklığı'dır.",
+    "inReading": "Waite'in listesindeki 'miras' ve 'evlilik' anlamları şaşırtıcıdır; bunlar eski Fransız falcılık geleneğinden gelir. Kartın temel mesajı yas ve bakış açısıdır.",
+    "pairings": [
+      "Kupa Beşlisi + Ölüm: Derin kayıp ve dönüşüm.",
+      "Kupa Beşlisi + Yıldız: Yasın ardından şifa."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kartın 'miras' anlamı nereden geliyor?",
+        "reality": "Waite'in kehanet listesindeki bu anlam, eski falcılık geleneklerinden derlenmiştir; görselde miras temasına dair bir ipucu yoktur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Beşlisi ne anlama gelir?",
+        "a": "Kayıp, yas ve pişmanlık; ama geride kalanlara bakma çağrısı."
+      },
+      {
+        "q": "Kupa Beşlisi geçmişte takılmak mı demek?",
+        "a": "Gölge yönünde evet; kart bakış yönünü değiştirmeyi önerir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 6,
+    "name": "Kupa Altılısı",
+    "slug": "kupa-altilisi",
+    "story": "Eski bir bahçede, bir çocuk diğerine çiçek dolu bir kadeh uzatır. Çevrede çiçek dolu başka kadehler vardır; arka planda bir bekçi ve eski bir ev görünür. Sahne nostaljik, masum ve güvenlidir.",
+    "meaningGeneral": "Kupa Altılısı, nostalji, çocukluk, geçmişten gelen sevgi ve masumiyet kartıdır. Geçmişten biri ya da bir anı hayatına dönebilir. Waite 'geçmişin ve anıların kartı' der. Gölge yönü, geçmişe takılıp bugünü kaçırmaktır.",
+    "meaningLove": "Eski bir sevgiliyle ya da arkadaşla yeniden karşılaşma, çocukluk aşkı, güvenli ve sıcak bir bağ. İlişkin yoksa, geçmişten gelen birine dikkat; romantik nostalji bugünü gölgeleyebilir.",
+    "meaningCareer": "Eski bir iş arkadaşı, geçmiş bir proje ya da aile işi. Deneyimin bugünkü işe yaraması.",
+    "message": "Geçmiş sana kök verir, ama yaşamak için bugünü seçmelisin.",
+    "keywords": [
+      "Nostalji",
+      "Çocukluk",
+      "Geçmiş",
+      "Masumiyet",
+      "Anılar"
+    ],
+    "waite": {
+      "upright": "Geçmişin ve anıların kartı; mutluluk, zevk; kaybolmuş şeyler.",
+      "reversed": "Gelecek, yenilenme, kısa süre içinde gerçekleşecek olan."
+    },
+    "symbolism": [
+      {
+        "symbol": "Çiçek dolu kadehler",
+        "meaning": "Geçmişin tatlı anıları ve masumiyet."
+      },
+      {
+        "symbol": "Çocuklar",
+        "meaning": "Saf ve karşılıksız verme."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Altılısı Akrep'te Güneş'tir; unvanı 'Hazzın Efendisi'dir. Thoth'ta adı 'Haz'dır.",
+    "inReading": "Waite'in ters anlamı 'gelecek ve yenilenme'dir: kart ters çıkınca bakış geçmişten ileriye döner.",
+    "pairings": [
+      "Kupa Altılısı + Deli: Çocuksu merakla yeni bir başlangıç.",
+      "Kupa Altılısı + Kupa Beşlisi: Kayıptan sonra geçmişin tesellisi."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Altılısı yalnızca çocukluk mu demektir?",
+        "reality": "Waite 'geçmiş ve anılar' der. Çocukluk figürleri çağrışım yaratır ama anlam geçmişle her türlü bağı kapsar."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Altılısı ne anlama gelir?",
+        "a": "Nostalji, geçmişten gelen sevgi ve masumiyet."
+      },
+      {
+        "q": "Kupa Altılısı eski sevgili demek midir?",
+        "a": "Olabilir; Waite'in 'geçmiş' anlamı bunu destekler, ama kesin bir işaret değildir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 7,
+    "name": "Kupa Yedilisi",
+    "slug": "kupa-yedilisi",
+    "story": "Bir figür siluet olarak durur ve bulutların üstünde yüzen yedi kadehe bakar. Kadehlerin içinde sırasıyla bir yüz, örtülü bir figür, bir yılan, bir kale, mücevherler, bir çelenk ve bir ejderha vardır. Hepsi çekici, ama hangisi gerçek?",
+    "meaningGeneral": "Kupa Yedilisi, hayaller, seçenek bolluğu, yanılsama ve kararsızlık kartıdır. Çok fazla ihtimal vardır; hangisinin gerçek, hangisinin hayal olduğu belirsizdir. Waite karta 'peri armağanları' der. Gölge yönü, hayale dalıp harekete geçmemektir.",
+    "meaningLove": "İdealize edilmiş bir ilişki, birçok seçenek arasında kararsızlık ya da gerçekçi olmayan beklenti. İlişkin yoksa, hayali kafanda yaşatmak yerine gerçek biriyle tanışmak gerekir.",
+    "meaningCareer": "Çok fazla seçenek, hangi işe odaklanacağını bilememek. Hayal ile planı ayırmak ve birini seçmek önerilir.",
+    "message": "Hepsini seçemezsin. Hangisinin gerçek, hangisinin hayal olduğunu sınamadan atlama.",
+    "keywords": [
+      "Hayaller",
+      "Seçenekler",
+      "Yanılsama",
+      "Kararsızlık",
+      "Fantezi"
+    ],
+    "waite": {
+      "upright": "Peri armağanları, yansıma görüntüleri, duygu, hayal gücü.",
+      "reversed": "Arzu, irade, karar, proje."
+    },
+    "symbolism": [
+      {
+        "symbol": "Yedi kadeh ve içindekiler",
+        "meaning": "Her biri farklı bir arzuyu temsil eder: yüz, örtülü figür, yılan, kale, mücevher, çelenk, ejderha. Hepsi cazip, bazıları tehlikelidir (yaygın yorum)."
+      },
+      {
+        "symbol": "Siluet figür",
+        "meaning": "Seçenekler önünde kararsız bir gözlemci."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Yedilisi Akrep'te Venüs'tür; unvanı 'Yanıltıcı Başarının Efendisi'dir. Thoth'ta adı 'Sefahat'tır.",
+    "inReading": "Ters konumda Waite 'arzu, irade, karar, proje' okur; yani kart ters çıkınca hayalden eyleme geçiş vurgulanır.",
+    "pairings": [
+      "Kupa Yedilisi + Büyücü: Hayali somut plana çevirme.",
+      "Kupa Yedilisi + Ay: Yanılsama ve belirsizlik katmanlaşır."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kadehlerdeki imgelerin kesin anlamları var mı?",
+        "reality": "Waite imgeleri ayrıntılandırmaz; yorumlar sonraki yazarlara aittir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Yedilisi ne anlama gelir?",
+        "a": "Hayaller, seçenek bolluğu ve yanılsama."
+      },
+      {
+        "q": "Kupa Yedilisi karar demek midir?",
+        "a": "Tam tersi; karar verilmesi gereken bir kararsızlık anlatır. Ters konumda eyleme geçiş vurgulanır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 8,
+    "name": "Kupa Sekizlisi",
+    "slug": "kupa-sekizlisi",
+    "story": "Kırmızı pelerinli bir figür, sekiz kadehi yığılmış hâlde geride bırakarak karanlık bir dağlık yolda ilerler; elinde bir asa vardır. Gökyüzünde hem dolunay hem hilal biçimli bir ay görünür. Figür kendi isteğiyle gitmektedir.",
+    "meaningGeneral": "Kupa Sekizlisi, bırakıp gitmek, hayal kırıklığı sonrası yeni arayış ve daha derin bir anlam için konforu terk etme kartıdır. Elindekiler kötü değildir ama yetmiyordur. Waite'in listesinde 'bir işin düşüşü' vardır. Gölge yönü, kaçmak, yarım bırakmak ve belirsizliğe atlamaktır.",
+    "meaningLove": "Doyuruculuğunu yitirmiş bir ilişkiden ayrılma ya da duygusal bir kapanışı kabul etme. İlişkin yoksa, geçmişteki bir bağı geride bırakma zamanı olabilir.",
+    "meaningCareer": "Anlamını yitirmiş bir işten ayrılma, kariyer değişikliği ya da yeni bir yön arayışı.",
+    "message": "Bazen en cesur şey, her şey yerindeyken yürümeye karar vermektir.",
+    "keywords": [
+      "Bırakmak",
+      "Arayış",
+      "Hayal Kırıklığı",
+      "Yolculuk",
+      "Derin Anlam"
+    ],
+    "waite": {
+      "upright": "Bir işin düşüşü; diğer okumalarda neşe, yumuşaklık, çekingenlik, onur, alçakgönüllülük.",
+      "reversed": "Büyük neşe, mutluluk, şölen."
+    },
+    "symbolism": [
+      {
+        "symbol": "Geride bırakılan kadehler",
+        "meaning": "Elde edilmiş ama yetmeyen şeyler."
+      },
+      {
+        "symbol": "Dolunay ve hilal biçimli ay",
+        "meaning": "Gece yolculuğu; sezgi ve bilinmeyene yürüyüş (yaygın yorum)."
+      },
+      {
+        "symbol": "Asa ve dağlık yol",
+        "meaning": "Uzun bir arayışın başlangıcı."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Sekizlisi Balık'ta Satürn'dür; unvanı 'Terk Edilmiş Başarının Efendisi'dir. Thoth'ta adı 'Tembellik'tir.",
+    "inReading": "Waite'in iki zıt okumasından dolayı kartın düz hâli ayrılık, ters hâli şölen olarak okunur; modern yorum ise genellikle bilinçli bırakıştan yana durur.",
+    "pairings": [
+      "Kupa Sekizlisi + Asılan Adam: Bilinçli bırakma ve bakış değiştirme.",
+      "Kupa Sekizlisi + Yıldız: Bırakıştan sonra umut."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Sekizlisi kaçış mı, olgunluk mu?",
+        "reality": "Waite'in iki zıt okuması (düşüş ve neşe) bu belirsizliği yansıtır; yorum bağlama bağlıdır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Sekizlisi ne anlama gelir?",
+        "a": "Bırakıp gitmek ve daha derin bir anlam arayışı."
+      },
+      {
+        "q": "Kupa Sekizlisi aşkta ayrılık demek midir?",
+        "a": "Olabilir; ilişki ya da bağın doyuruculuğunu yitirdiğini gösterebilir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 9,
+    "name": "Kupa Dokuzlusu",
+    "slug": "kupa-dokuzlusu",
+    "story": "Şişman, memnun bir adam, kollarını kavuşturmuş, bir sıra kadehin önünde bir sandalyede oturur. Arkasında yarım daire biçiminde bir rafta dokuz kadeh dizilidir. Başında kırmızı bir başlık vardır. Sahne sade, tok ve özgüvenlidir.",
+    "meaningGeneral": "Kupa Dokuzlusu, memnuniyet, dilek gerçekleşmesi, fiziksel ve duygusal doygunluk kartıdır. İstediğin bir şeye ulaşmışsındır. 'Dilek kartı' adı sonradan yerleşmiş modern bir lakaptır. Gölge yönü, tatminin gösteriş ya da şımarıklığa dönüşmesidir.",
+    "meaningLove": "İlişkide tatmin, doygunluk, kendinden memnuniyet. İlişkin yoksa, kendi başına tamam hissetmek ve dileklerin gerçekleşmesi.",
+    "meaningCareer": "Maddi rahatlık, hedefe ulaşma ve emeğin karşılığı. Başarı ve yeterlilik.",
+    "message": "Dilek tutmanın zamanı geldi. Elindekini fark et; yeter ki yetinmeyi bil.",
+    "keywords": [
+      "Dilek",
+      "Memnuniyet",
+      "Doygunluk",
+      "Başarı",
+      "Gönül Rahatlığı"
+    ],
+    "waite": {
+      "upright": "Uyum, memnuniyet, fiziksel esenlik; zafer, başarı, avantaj.",
+      "reversed": "Gerçek, sadakat, özgürlük; bazı okumalarda hatalar ve kusurlar."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kollarını kavuşturmuş adam",
+        "meaning": "Tatmin ve özgüven."
+      },
+      {
+        "symbol": "Raftaki dokuz kadeh",
+        "meaning": "Biriken kazanımlar."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Dokuzlusu Balık'ta Jüpiter'dir; unvanı 'Maddi Mutluluğun Efendisi'dir. Thoth'ta adı 'Mutluluk'tur.",
+    "inReading": "Waite'in ters anlamı 'gerçek, sadakat, özgürlük'tür; modern yorum ise sahte tatmin ve aşırılık uyarısı yapar.",
+    "pairings": [
+      "Kupa Dokuzlusu + Kupa Onlusu: Dileğin aileyle tamamlanması.",
+      "Kupa Dokuzlusu + Güneş: Parlayan başarı ve memnuniyet."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Dokuzlusu 'dilek kartı' mıdır?",
+        "reality": "Bu ad modern bir yakıştırmadır; Waite 'uyum, memnuniyet, fiziksel esenlik' gibi anlamlar verir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Dokuzlusu ne anlama gelir?",
+        "a": "Memnuniyet, dilek gerçekleşmesi ve doygunluk."
+      },
+      {
+        "q": "Kupa Dokuzlusu dilek kartı mıdır?",
+        "a": "Modern okumada öyle; Waite'in metnindeki karşılığı memnuniyet ve esenliktir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 10,
+    "name": "Kupa Onlusu",
+    "slug": "kupa-onlusu",
+    "story": "Gökyüzünde bir gökkuşağı, içinde on kadeh yay çizer. Altında bir çift kollarını kaldırmış, çocukları ellerini birbirine tutmuş dans eder. Arkalarında bir nehir, ağaçlar ve küçük bir ev vardır. Sahne mutlu bir aile ya da topluluğun huzurudur.",
+    "meaningGeneral": "Kupa Onlusu, duygusal tamamlanma, mutlu aile, huzur ve uyumlu bir topluluk kartıdır. Waite 'tüm kalbin dinlenmesi' der. Sevginin ve dostluğun yetkinliğidir. Gölge yönü, mükemmel aile idealine takılmak ve gerçek sorunları örtmektir.",
+    "meaningLove": "Mutlu ve uyumlu bir ilişki, aile huzuru, uzun vadeli bir bağın olgunlaşması. İlişkin yoksa, huzurlu bir yuva ya da ailevi bağ özlemi.",
+    "meaningCareer": "Uyumlu bir iş ortamı, ailevi bir işletme ya da değerleri paylaşan bir ekip. Maddi ve duygusal tatmin.",
+    "message": "Aradığın şey uzakta değil; sevdiklerinle dinlendiğin o an zaten burada.",
+    "keywords": [
+      "Aile",
+      "Huzur",
+      "Tamamlanma",
+      "Uyum",
+      "Mutluluk"
+    ],
+    "waite": {
+      "upright": "Memnuniyet, tüm kalbin dinlenmesi; insan sevgisinin ve dostluğun kusursuzluğu.",
+      "reversed": "Sahte kalbin dinlenmesi, öfke, şiddet."
+    },
+    "symbolism": [
+      {
+        "symbol": "Gökkuşağı ve on kadeh",
+        "meaning": "Bolluk ve ilahi vaadin tamamlanması (yaygın yorum)."
+      },
+      {
+        "symbol": "Çift ve çocuklar",
+        "meaning": "Aile bütünlüğü ve sevginin sürekliliği."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kupa Onlusu Balık'ta Mars'tır; unvanı 'Mükemmelleşmiş Başarının Efendisi'dir. Thoth'ta adı 'Doygunluk'tur.",
+    "inReading": "Ters konumda Waite 'sahte kalbin dinlenmesi, öfke, şiddet' okur; yani dışarıdan mükemmel görünen bir uyumun altındaki gerilim uyarısıdır.",
+    "pairings": [
+      "Kupa Onlusu + Kupa Ası: Sevginin zirvesi ve yeni döngü.",
+      "Kupa Onlusu + Dünya: Duygusal ve genel tamamlanma."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Onlusu yalnızca 'mutlu aile' mi demektir?",
+        "reality": "Waite 'insan sevgisinin kusursuzluğunu' söyler; kart aile ile sınırlı değil, her türlü derin duygusal tamamlanmayı kapsar."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Onlusu ne anlama gelir?",
+        "a": "Duygusal tamamlanma, mutlu aile ve huzur."
+      },
+      {
+        "q": "Kupa Onlusu ters çıkarsa?",
+        "a": "Waite sahte uyum, öfke ve şiddet okur; modern yorum yüzeysel mükemmeliyetçiliği uyarır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 11,
+    "name": "Kupa Uşağı",
+    "slug": "kupa-usagi",
+    "story": "Çiçek desenli tunik giymiş, başında bir başlık olan genç bir uşak, denizin kıyısında elinde bir kadeh tutar. Kadehten bir balık başını uzatır; genç ona bakar. Beklenmedik bir mesajın sakin ve şaşırtıcı gelişidir.",
+    "meaningGeneral": "Kupa Uşağı, duygusal haber, yaratıcı ilham, sezgisel merak ve hassas bir öğrenci kartıdır. Beklenmedik bir mesaj, davet ya da içgörü gelebilir. Gölge yönü, duygusal olgunsuzluk, hayalperestlik ve kolay incinmektir.",
+    "meaningLove": "Romantik bir mesaj, nazik bir davet ya da hassas, hayalperest biri. Duygusal olarak yeni bir şeye açılmak.",
+    "meaningCareer": "Yaratıcı bir fikir, ilham verici bir görev ya da sanatsal öğrenme. Beklenmedik bir iş teklifi ya da haber.",
+    "message": "Kadehten çıkan balığa şaşırma; ilham beklenmedik bir yerden gelir.",
+    "keywords": [
+      "Haber",
+      "İlham",
+      "Hassasiyet",
+      "Merak",
+      "Yaratıcılık"
+    ],
+    "waite": {
+      "upright": "Adil (açık tenli) genç, hizmet, çalışkan genç; haber, mesaj; dikkat, tefekkür, derin düşünce.",
+      "reversed": "Zevk, eğilim, bağlanma, baştan çıkarma, aldatma, hile."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kadehten çıkan balık",
+        "meaning": "Bilinçdışından gelen ilham ve duygu."
+      },
+      {
+        "symbol": "Çiçek desenli tunik",
+        "meaning": "Gençlik, taze duygu ve hassasiyet."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kupa Uşağı (Princess) Su'nun içinde Toprak'tır; yeni duygusal tohum.",
+    "inReading": "Kartın kişi olarak okunması (genç, hassas biri) ve haber olarak okunması mümkündür; bağlam belirler.",
+    "pairings": [
+      "Kupa Uşağı + Kupa Ası: Yeni duygusal bir mesaj ya da ilham.",
+      "Kupa Uşağı + Büyücü: Yaratıcı fikri hayata geçirme."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Uşağı kişi mi, haber mi?",
+        "reality": "Waite ikisini de sayar: 'genç' ve 'haber, mesaj'. Okuma bağlama göre yapılır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Uşağı ne anlama gelir?",
+        "a": "Duygusal haber, yaratıcı ilham ve hassas merak."
+      },
+      {
+        "q": "Kupa Uşağı bir kişiyi mi temsil eder?",
+        "a": "Evet olabilir: hassas, yaratıcı genç biri; ya da bir mesaj."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 12,
+    "name": "Kupa Şövalyesi",
+    "slug": "kupa-sovalyesi",
+    "story": "Kanatlı miğferli zarif bir şövalye, beyaz bir atın üstünde sakin bir hızla ilerler. Elinde bir kadeh tutar, gözleri kadehin üzerindedir. Waite şövalyeyi savaşa çıkmış biri olarak değil, hayalperest olarak betimler. Arkasında ırmak ve dağlar uzanır.",
+    "meaningGeneral": "Kupa Şövalyesi, romantik teklif, davet, yaratıcı ilham ve duygusal bir yaklaşım kartıdır. Kalbini önde taşıyan, nazik ve ilham verici biri ya da bir fırsat gelir. Gölge yönü, hayalperestlik, fazla duygusallık ve yüzeysel çekicilik ya da Waite'in belirttiği gibi hile ve aldatmadır.",
+    "meaningLove": "Romantik bir teklif, çiçek, mektup ya da hayranlık. Sevgi ve çekicilik dolu biri; ama gerçek niyeti zamanla görünür.",
+    "meaningCareer": "İlham verici bir fırsat, yaratıcı teklif ya da duygusal bağlılıkla yapılan iş. Gerçekçi planlamayı hayalle birleştirmek önerilir.",
+    "message": "Kalbini öne koy, ama ayaklarını da yere bas.",
+    "keywords": [
+      "Teklif",
+      "Romantizm",
+      "İlham",
+      "Davet",
+      "Hayalperestlik"
+    ],
+    "waite": {
+      "upright": "Varış, yaklaşma, haberci; ilerleme, öneri, tavır, davet, kışkırtma.",
+      "reversed": "Hile, ustalık, kurnazlık, dolandırıcılık, ikiyüzlülük, sahtekârlık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kanatlı miğfer",
+        "meaning": "Hermes'i çağrıştıran haberci niteliği (yaygın yorum)."
+      },
+      {
+        "symbol": "Beyaz at",
+        "meaning": "Saflık ve soylu niyet; sakin ilerleyiş."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Şövalye ile ilişkili ateş-su birleşimi, duygusal tutkuyu anlatır (kart adlandırmaları Waite ve Golden Dawn arasında farklıdır).",
+    "inReading": "Düz hâlde olumlu bir teklif, ters hâlde Waite'in sert 'hile ve ikiyüzlülük' uyarısı vardır; modern yorum ise genellikle yüzeysel çekicilik ve gerçekçi olmayan romantizm uyarısı yapar.",
+    "pairings": [
+      "Kupa Şövalyesi + Aşıklar: Romantik bir teklifin ciddi bir seçime dönüşmesi.",
+      "Kupa Şövalyesi + Kılıç Yedilisi: Güzel sözlerin arkasındaki gerçek niyet sorgusu."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Şövalyesi 'romantik' mi, 'hilekâr' mı?",
+        "reality": "Waite düz hâlde teklif ve davet, ters hâlde hile ve ikiyüzlülük sayar. Modern yorum genellikle düz hâli romantik okur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Şövalyesi ne anlama gelir?",
+        "a": "Romantik teklif, davet ve ilham."
+      },
+      {
+        "q": "Kupa Şövalyesi güvenilir midir?",
+        "a": "Düz hâlde genellikle olumlu; ters hâlde Waite hile ve ikiyüzlülük uyarısı yapar."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 13,
+    "name": "Kupa Kraliçesi",
+    "slug": "kupa-kralicesi",
+    "story": "Deniz kıyısındaki süslü bir tahtta oturan kraliçe, elinde kapaklı, ayrıntılı bir kadeh tutar ve ona dalgın bir bakışla bakar. Tahtın dibinde su kenarında taşlar ve çocuk figürleri oyulmuştur. Waite onu hayalperest ama aynı zamanda aktif biri olarak anlatır.",
+    "meaningGeneral": "Kupa Kraliçesi, şefkat, sezgi, duygusal bilgelik ve empati kartıdır. Başkalarının duygularını okur, ama kendi duygularına da yönelir. Gölge yönü, duygusal bağımlılık, aşırı hassasiyet ve sınırları kaybetmektir.",
+    "meaningLove": "Şefkatli, sezgisel ve sevgi dolu biri ya da sen böyle olabilirsin. Karşılıklı anlayışa dayalı bir bağ.",
+    "meaningCareer": "İnsan odaklı bir iş, danışmanlık, bakım ve sanat alanlarında başarı. Empatiyle yönetim.",
+    "message": "Duygularını yönet, ama onlardan kaçma; empati senin gücün.",
+    "keywords": [
+      "Şefkat",
+      "Sezgi",
+      "Empati",
+      "Duygusal Bilgelik",
+      "Bakım"
+    ],
+    "waite": {
+      "upright": "İyi, adil (güzel) kadın; sevgi dolu zekâ, vizyon yeteneği; başarı, mutluluk, zevk; bilgelik, erdem; kusursuz eş, iyi anne.",
+      "reversed": "Seçkin ama güvenilmez kadın; ters kadın; ahlaksızlık, onursuzluk, yozlaşma."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kapaklı kadeh",
+        "meaning": "Waite'in kartlarında en ayrıntılı kadeh; kutsal bir kaba benzer. Sezgisel ve ruhsal derinlik (yaygın yorum)."
+      },
+      {
+        "symbol": "Deniz kıyısı",
+        "meaning": "Duygusal dünya ile gerçeğin buluştuğu sınır."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kraliçe Su'nun saf özüdür (Water of Water); duygusal derinliği simgeler.",
+    "inReading": "Waite'in ters listesi sert ve cinsiyetçi bir dil taşır (ahlaksızlık, yozlaşma); modern yorum bunu duygusal sınırların kaybı ve manipülasyon olarak yeniden okur.",
+    "pairings": [
+      "Kupa Kraliçesi + Azize: Derin sezgi ve gizli bilgi.",
+      "Kupa Kraliçesi + Güç: Şefkatle yönetilen duygular."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Kraliçesi yalnızca kadınları mı temsil eder?",
+        "reality": "Hayır. Kartlar cinsiyetle değil, nitelikle okunur; kraliçe duygusal olgunluk ve sezgiyi temsil eder."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Kraliçesi ne anlama gelir?",
+        "a": "Şefkat, sezgi ve duygusal bilgelik."
+      },
+      {
+        "q": "Kupa Kraliçesi bir kişiyi mi temsil eder?",
+        "a": "Olabilir: empatik ve sezgisel biri; ya da bu niteliği geliştirme çağrısı."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kupa",
+    "rank": 14,
+    "name": "Kupa Kralı",
+    "slug": "kupa-krali",
+    "story": "Bir kral, açık denizin ortasında dalgalanan bir tahtta oturur; elinde bir kadeh ve kısa bir asa taşır. Yanında bir gemi yol alır, bir yunus suyun üzerine sıçrar. Kral dalgalı denizin ortasında sakin kalır. Duygular çalkalansa da yönetilir.",
+    "meaningGeneral": "Kupa Kralı, duygusal olgunluk, diplomasi, şefkatli otorite ve dengeli yönetim kartıdır. Hem sezgi hem akıl vardır; hem duygu hem sorumluluk. Gölge yönü, duygusal manipülasyon, duyguları bastırmak ve ikiyüzlülüktür.",
+    "meaningLove": "Sakin, destekleyici ve olgun bir partner; duygularını yönetebilen biri. Gölge yönde duygusal soğukluk ya da manipülasyon.",
+    "meaningCareer": "Danışmanlık, hukuk, sanat ya da insan odaklı işlerde liderlik. Dengeli ve diplomatik yönetim.",
+    "message": "Dalgalar yükseldiğinde sakin kal; duyguyu yönetmek onu bastırmak değildir.",
+    "keywords": [
+      "Olgunluk",
+      "Diplomasi",
+      "Şefkatli Otorite",
+      "Denge",
+      "Bilgelik"
+    ],
+    "waite": {
+      "upright": "Adil (açık tenli) adam; ticaret, hukuk ya da ilahiyat insanı; sorumlu; adalet, sanat ve bilim; yaratıcı zekâ.",
+      "reversed": "Namussuz, çift yüzlü adam; kabadayılık, zorbalık, haksızlık, ahlaksızlık, skandal, yağma, büyük kayıp."
+    },
+    "symbolism": [
+      {
+        "symbol": "Denizdeki tahtı",
+        "meaning": "Duygu denizinin ortasında dengede kalmak."
+      },
+      {
+        "symbol": "Yunus ve gemi",
+        "meaning": "Waite'in tanımında bulunan, duygusal dünyada gezinmeyi çağrıştıran öğeler (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kral Su'nun içinde Havadır (Air of Water): duyguyu akılla yönetmeyi simgeler.",
+    "inReading": "Waite'in ters listesi sert ve olumsuzdur; modern yorum duygusal soğukluk, manipülasyon ve bastırılmış öfke olarak okur.",
+    "pairings": [
+      "Kupa Kralı + Adalet: Duygu ile akıl arasında adil karar.",
+      "Kupa Kralı + Denge: Duygusal olgunluk ve ölçülülük."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kupa Kralı 'duygusuz' mudur?",
+        "reality": "Hayır. Duygularını bilir ve yönetir; bu bastırma değil, bilinçli egemenliktir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kupa Kralı ne anlama gelir?",
+        "a": "Duygusal olgunluk, diplomasi ve dengeli otorite."
+      },
+      {
+        "q": "Kupa Kralı bir kişi mi?",
+        "a": "Olgun, destekleyici ve duygusal zekâsı yüksek biri ya da bu niteliğin geliştirilmesi."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kupa, tarotun dört takımından biridir ve Su elementi, duygu ile ilişkileri temsil eder. İtalyan trionfi destelerinde takım işareti kadehtir (Latin takımı). Küçük Arkana kartlarını görsel sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. 1909'da Waite ve Pamela Colman Smith bu geleneği yeniden canlandırarak her sayı kartına bir sahne çizdi; kartın sahnesi bugünkü yorumların temelidir. Smith'in Sola Busca'yı British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 1,
+    "name": "Değnek Ası",
+    "slug": "degnek-asi",
+    "story": "Bulutlardan uzanan bir el, taze filizlenmiş yapraklarla dolu kalın bir değneği kavrar. Altta uzak bir kale, nehir ve tepeler uzanır. Değnek kuru bir sopa değil, hâlâ yeşeren canlı bir daldır. Kart, ateşin kıvılcımının, yaratıcı gücün ve başlangıç isteğinin ham hâlini gösterir.",
+    "meaningGeneral": "Değnek Ası, yeni bir başlangıç, yaratıcı kıvılcım, cesaret ve girişim gücü kartıdır. Waite'in listesinde yaratma, icat, girişim, başlangıç ve kaynak yer alır. Bir fikir, proje ya da tutku doğuyor demektir. Gölge yönü, kıvılcımın boşa gitmesi, erteleme ya da başlayıp bitirememektir.",
+    "meaningLove": "Tutkulu yeni bir başlangıç, güçlü çekim ya da ilişkide canlanma. Aile kurma ve doğum da kartın geleneksel anlamlarındandır. İlişkin yoksa, kendini heyecanla ifade etme ve yeni bir kıvılcıma açık olma zamanı.",
+    "meaningCareer": "Yeni bir proje, girişim ya da iş fikri. Yaratıcı enerji yüksek; bu fikre hemen yatırım yapmak önerilir.",
+    "message": "Kıvılcım sende. Beklemeden ilk adımı at, enerji kullanıldıkça çoğalır.",
+    "keywords": [
+      "Yeni Başlangıç",
+      "Yaratıcılık",
+      "Girişim",
+      "Tutku",
+      "Cesaret"
+    ],
+    "waite": {
+      "upright": "Yaratma, icat, girişim; ilke, başlangıç, kaynak; doğum, aile, köken.",
+      "reversed": "Düşüş, çöküş, yıkım, mahvolma."
+    },
+    "symbolism": [
+      {
+        "symbol": "Bulutlardan uzanan el",
+        "meaning": "Armağanın ve gücün dışarıdan, ilahi bir kaynaktan geldiği fikri (yaygın yorum)."
+      },
+      {
+        "symbol": "Yeşeren değnek",
+        "meaning": "Kuru bir silah değil, canlı bir büyüme gücüdür."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Ası kartları serinin kökü sayılır; Değnek Ası 'Ateşin Güçlerinin Kökü'dür. Değnek Ateş elementidir ve irade, enerji ve girişimi temsil eder.",
+    "inReading": "Ası genellikle yeni bir fırsatın tohumudur. Ters çıkınca Waite sert bir okuma verir (düşüş, yıkım); modern yorumda ise engellenmiş enerji, erteleme ve ilhamsızlık öne çıkar.",
+    "pairings": [
+      "Değnek Ası + Büyücü: Fikri somut eyleme çevirme gücü.",
+      "Değnek Ası + Güneş: Parlak ve cesur bir başlangıç."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Ası yalnızca iş mi anlatır?",
+        "reality": "Hayır. Waite'in 'doğum, aile, köken' anlamları kartın yalnızca iş değil, yaşamın her alanındaki başlangıcı kapsadığını gösterir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Ası ne anlama gelir?",
+        "a": "Yeni bir başlangıç, yaratıcı kıvılcım ve girişim gücü."
+      },
+      {
+        "q": "Değnek Ası ters çıkarsa ne olur?",
+        "a": "Engellenmiş enerji, erteleme ya da ilhamsızlık; Waite daha sert okur (düşüş, yıkım)."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 2,
+    "name": "Değnek İkilisi",
+    "slug": "degnek-ikilisi",
+    "story": "Yüksek bir surun üstünde duran zengin giyimli bir adam, elinde bir yerküre tutar. Diğer elinde bir değnek vardır; yanında ikinci değnek yere sabitlenmiştir. Önünde deniz ve kıyı uzanır, arka planda bahçeler ve kale görünür. Elinde dünya vardır ama gözü ufuktadır.",
+    "meaningGeneral": "Değnek İkilisi, planlama, karar verme anı, elde olanla yetinmeyip daha fazlasını görme kartıdır. Güvenli bir yerdesin ama ufuk seni çağırıyor. Waite'in kehanet listesi burada çelişkilidir: zenginlik ve görkem ya da fiziksel acı ve keder. Gölge yönü, kararsızlık ve konfor alanından çıkamamaktır.",
+    "meaningLove": "İlişkide ya da bekâr hayatta geleceğe dair karar anı. Birlikte planlama ya da uzak bir ilişki. İlişkin yoksa, başka şehir, başka ufuk ya da yeni fırsatlara açılmayı düşünebilirsin.",
+    "meaningCareer": "Genişleme planı, yeni pazar ya da uluslararası fırsat. Şu anki başarı yeterli mi diye sormak ve bir sonraki adımı planlamak önerilir.",
+    "message": "Elinde dünya var; şimdi hangi ufka yürüyeceğine karar ver.",
+    "keywords": [
+      "Planlama",
+      "Karar",
+      "Ufuk",
+      "Güç",
+      "Keşif"
+    ],
+    "waite": {
+      "upright": "Zenginlik, servet, ihtişam; ya da fiziksel acı, hastalık, hayal kırıklığı, keder. Waite bu okumaların bağdaştırılamayacağını belirtir.",
+      "reversed": "Sürpriz, hayret, büyülenme, heyecan, sıkıntı, korku."
+    },
+    "symbolism": [
+      {
+        "symbol": "Elindeki yerküre",
+        "meaning": "Dünya üzerindeki hâkimiyet ve görüş genişliği (yaygın yorum)."
+      },
+      {
+        "symbol": "Surun üstü ve ufuk",
+        "meaning": "Güvenli konumdan bakılan, henüz keşfedilmemiş dünya."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek İkilisi Koç'ta Mars'tır; unvanı 'Egemenliğin Efendisi'dir. Thoth'ta adı 'Egemenlik'tir.",
+    "inReading": "Waite'in iki çelişkili okuması (zenginlik ve acı) kartın bağlamına bırakılır; modern yorum genellikle planlama ve yön seçimi olarak okur.",
+    "pairings": [
+      "Değnek İkilisi + Deli: Büyük bir yolculuğun eşiği.",
+      "Değnek İkilisi + Kupa Sekizlisi: Konforu terk edip yeni yön arama."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek İkilisi zenginlik mi, acı mı demektir?",
+        "reality": "Waite bu çelişkili iki okumayı yan yana verir ve bunların bağdaştırılamayacağını söyler; yorum bağlama bağlıdır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek İkilisi ne anlama gelir?",
+        "a": "Planlama, karar anı ve yeni ufuklar."
+      },
+      {
+        "q": "Değnek İkilisi çelişkili midir?",
+        "a": "Waite'in listesi çelişkilidir (zenginlik ya da acı); modern yorum planlama ve yön seçimi üzerinde birleşir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 3,
+    "name": "Değnek Üçlüsü",
+    "slug": "degnek-uclusu",
+    "story": "Sırtı izleyiciye dönük bir figür, bir uçurumun kıyısında üç değnekten birine yaslanarak denizdeki gemileri izler. Gökyüzü sarı, deniz uzaktaki dağlara uzanır. Figürün girişimleri denize açılmıştır; şimdi sonuçları beklemektedir.",
+    "meaningGeneral": "Değnek Üçlüsü, ileriyi görme, genişleme, ticaret ve emeğin sonucunu bekleme kartıdır. Başlattığın işler artık yola çıkmıştır. Waite'in listesinde yerleşik güç, girişim, çaba, ticaret ve keşif vardır. Gölge yönü, sabırsızlık ya da dışarıdan gelecek sonuca bağımlı kalmaktır.",
+    "meaningLove": "Uzak mesafe ilişkisi, bekleyiş ya da ilişkide geleceğe dair ortak plan. İlişkin yoksa, sosyal ufkunu genişletmek yararlı.",
+    "meaningCareer": "Uluslararası iş, ihracat, ticaret ve ekip çalışmasında ilerleme. Emeğin meyvesini beklemek.",
+    "message": "Gemilerini saldın. Şimdi ufku izle ve sabırla beklemeyi bil.",
+    "keywords": [
+      "Ufuk",
+      "Genişleme",
+      "Ticaret",
+      "Öngörü",
+      "Sabır"
+    ],
+    "waite": {
+      "upright": "Yerleşik güç, girişim, çaba, ticaret, ticari ilişkiler, keşif.",
+      "reversed": "Sıkıntıların sonu, felaketin bitişi."
+    },
+    "symbolism": [
+      {
+        "symbol": "Sırtı dönük figür",
+        "meaning": "Gelecekten yana bakış ve öngörü."
+      },
+      {
+        "symbol": "Denizdeki gemiler",
+        "meaning": "Gönderilen girişimler ve ticaret yolları (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Üçlüsü Koç'ta Güneş'tir; unvanı 'Yerleşik Gücün Efendisi'dir. Thoth'ta adı 'Erdem'dir.",
+    "inReading": "Waite'in ters anlamı 'sıkıntıların sonu'dur; modern yorumda gecikme ve yetersiz öngörü de okunur.",
+    "pairings": [
+      "Değnek Üçlüsü + Dünya: Küresel ölçekte tamamlanma.",
+      "Değnek Üçlüsü + Kupa Altılısı: Geçmişten gelen fırsatlar."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kartın sırtı dönük figürü kim?",
+        "reality": "Waite figürü kişiselleştirmez; öngörü ve yerleşik güç temasına işaret eder."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Üçlüsü ne anlama gelir?",
+        "a": "Genişleme, ticaret ve emeğin sonucunu bekleme."
+      },
+      {
+        "q": "Değnek Üçlüsü uzak mesafe midir?",
+        "a": "Olabilir; denizdeki gemiler uzak bağlantıları çağrıştırır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 4,
+    "name": "Değnek Dörtlüsü",
+    "slug": "degnek-dortlusu",
+    "story": "Dört büyük değnek arasına çiçek ve meyve çelengi asılmıştır. İki kadın çiçek demetleri kaldırır; arkada bir köprü ve onun ötesinde bir malikâne vardır. Sahne kutlama, huzur ve güvenli bir yuvanın görüntüsüdür.",
+    "meaningGeneral": "Değnek Dörtlüsü, kutlama, yuva huzuru, istikrar ve ortak başarı kartıdır. Temel atılmış, güvenli bir yerdesin. Waite'in listesinde taşra yaşamı, sığınak, dinlenme, uyum, refah ve barış vardır. Gölge yönü, fazla rahatlık ve ilerleyememektir.",
+    "meaningLove": "Düğün, nişan, taşınma ya da yuva kurma. Uyumlu bir ilişki ve ailesel kutlama. İlişkin yoksa, topluluk içinde güvenli bir bağ.",
+    "meaningCareer": "İş yerinde kutlama, başarılı proje teslimi, güvenli bir iş yeri ya da gayrimenkul.",
+    "message": "Temelini kurdun. Şimdi dur, kutla ve huzurun tadını çıkar.",
+    "keywords": [
+      "Kutlama",
+      "Huzur",
+      "Yuva",
+      "İstikrar",
+      "Ortak Başarı"
+    ],
+    "waite": {
+      "upright": "Taşra yaşamı, sığınak, dinlenme, uyum, refah, barış.",
+      "reversed": "Refah, artış, mutluluk, güzellik, süsleme."
+    },
+    "symbolism": [
+      {
+        "symbol": "Çelenk ve dört değnek",
+        "meaning": "Eşik ve kutlama kapısı; ortak başarı (yaygın yorum)."
+      },
+      {
+        "symbol": "Köprü ve malikâne",
+        "meaning": "Geçiş ve güvenli yuva."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Dörtlüsü Koç'ta Venüs'tür; unvanı 'Tamamlanmış İşin Efendisi'dir. Thoth'ta adı 'Tamamlanma'dır.",
+    "inReading": "Waite hem düz hem ters için olumlu anlamlar verir; kart genellikle olumlu bir kart olarak okunur, ters yön modern yorumda geçici kutlama aksaması anlamına gelir.",
+    "pairings": [
+      "Değnek Dörtlüsü + Kupa Onlusu: Mutlu aile ve yuva.",
+      "Değnek Dörtlüsü + Dünya: Başarının tam kutlaması."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Dörtlüsü sadece düğün müdür?",
+        "reality": "Hayır. Kutlama ve yuva huzuru; düğün yalnızca bir örnektir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Dörtlüsü ne anlama gelir?",
+        "a": "Kutlama, huzurlu yuva ve istikrar."
+      },
+      {
+        "q": "Değnek Dörtlüsü ters çıkarsa kötü müdür?",
+        "a": "Waite ters için de olumlu anlamlar verir; modern yorum kutlama aksamasını okur."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 5,
+    "name": "Değnek Beşlisi",
+    "slug": "degnek-beslisi",
+    "story": "Beş genç, ellerinde değneklerle açık bir alanda birbirine saldırır gibidir; kimi savunur, kimi vurur. Gerçek bir savaş mı, bir oyun mu belli değildir. Karmaşa vardır ama kan yoktur.",
+    "meaningGeneral": "Değnek Beşlisi, rekabet, çekişme, fikir çatışması ve enerjik mücadele kartıdır. Waite'in listesinde taklit, sahte savaş, güçlü rekabet ve zenginlik arayışı geçer. Kart gerçek bir çatışmadan çok yaratıcı bir gerilimi anlatabilir. Gölge yönü, boş kavga, anlaşmazlık ve enerji israfıdır.",
+    "meaningLove": "İlişkide fikir ayrılıkları, tartışmalar ya da çekişmeli bir flört. Tartışma tutkulu olabilir; ama gerçek sorun çözülmezse yorar.",
+    "meaningCareer": "İş yerinde rekabet, beyin fırtınası ya da çatışmalı bir ekip. Yapıcı rekabetle yönetmek önerilir.",
+    "message": "Herkes bağırıyor, kimse dinlemiyor. Mücadeleyi yapıcı bir yönetime çevir.",
+    "keywords": [
+      "Rekabet",
+      "Çekişme",
+      "Çatışma",
+      "Enerji",
+      "Mücadele"
+    ],
+    "waite": {
+      "upright": "Taklit, sahte savaş, güçlü rekabet, zenginlik arayışı.",
+      "reversed": "Dava, anlaşmazlık, hile, çelişki."
+    },
+    "symbolism": [
+      {
+        "symbol": "Beş değnek",
+        "meaning": "Beş farklı irade ve fikir çatışması."
+      },
+      {
+        "symbol": "Açık alan",
+        "meaning": "Çatışmanın alanı; sahnede çoğu zaman bir oyun havası vardır."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Beşlisi Aslan'da Satürn'dür; unvanı 'Çekişmenin Efendisi'dir. Thoth'ta adı 'Çekişme'dir.",
+    "inReading": "Waite'in 'sahte savaş' okuması, kartın her zaman ciddi bir kavga olmadığını gösterir; ters konumda ise gerçek bir anlaşmazlık ya da dava vurgulanır.",
+    "pairings": [
+      "Değnek Beşlisi + Kılıç Beşlisi: Çatışma ve sonuçları.",
+      "Değnek Beşlisi + Adalet: Çekişmenin hakemlikle çözülmesi."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Beşlisi gerçek bir kavga mı, oyun mu?",
+        "reality": "Waite 'sahte savaş' ve 'güçlü rekabet' der; sahne çoğu yorumda oyun ile kavga arasında bırakılır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Beşlisi ne anlama gelir?",
+        "a": "Rekabet, çekişme ve fikir çatışması."
+      },
+      {
+        "q": "Değnek Beşlisi kötü müdür?",
+        "a": "Her zaman değil; yapıcı rekabet olabilir. Boş kavgaya dönüştüğünde gölge yönü baskın olur."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 6,
+    "name": "Değnek Altılısı",
+    "slug": "degnek-altilisi",
+    "story": "Defne çelengi takmış bir süvari, beyaz bir atın üstünde, tepesinde defne çelenk olan bir değnek taşıyarak yürüyen halkın arasından geçer. Yanında yaya taraftarlar değneklerini kaldırır. Zafer ve tanınma sahnesidir.",
+    "meaningGeneral": "Değnek Altılısı, zafer, tanınma, başarı ve halkın önünde alkışlanma kartıdır. Waite'in listesinde zafer kazanan, büyük haber ve umudun tacı vardır. Gölge yönü, kibir, onay bağımlılığı ve başarının geçici olmasıdır.",
+    "meaningLove": "İlişkide gurur duyma, ilişkinin dışarıdan takdir görmesi ya da güçlü bir çekim. İlişkin yoksa, kendine güveni artıran bir başarı.",
+    "meaningCareer": "Terfi, ödül ya da proje başarısı. Çabanın görünür hâle gelmesi.",
+    "message": "Zaferini hak ettin. Alkışı kabul et, ama tacı kafana değil, yola ver.",
+    "keywords": [
+      "Zafer",
+      "Tanınma",
+      "Başarı",
+      "Gurur",
+      "Takdir"
+    ],
+    "waite": {
+      "upright": "Zafer kazanan, büyük haber, umudun tacı.",
+      "reversed": "Korku, endişe; ihanet, vefasızlık; belirsiz gecikme."
+    },
+    "symbolism": [
+      {
+        "symbol": "Defne çelenk",
+        "meaning": "Antik zafer simgesi."
+      },
+      {
+        "symbol": "Beyaz at ve yürüyen halk",
+        "meaning": "Soylu başarı ve toplumsal tanınma."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Altılısı Aslan'da Jüpiter'dir; unvanı 'Zaferin Efendisi'dir. Thoth'ta adı 'Zafer'dir.",
+    "inReading": "Ters konumda Waite'in sert okuması (ihanet, vefasızlık) modern yorumda dışsal onay kaybı, gecikme ve özgüven eksikliği olarak okunur.",
+    "pairings": [
+      "Değnek Altılısı + Savaş Arabası: Disiplinle kazanılmış zafer.",
+      "Değnek Altılısı + Güç: İçsel zafer."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Altılısı zaferin dışarıdan mı içeriden mi geldiğini söyler?",
+        "reality": "Görsel dışsal tanınmayı vurgular; modern yorumlar bunun içsel özgüvenle desteklenmesi gerektiğini ekler."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Altılısı ne anlama gelir?",
+        "a": "Zafer, tanınma ve takdir."
+      },
+      {
+        "q": "Değnek Altılısı ters çıkarsa?",
+        "a": "Waite ihanet ve gecikme okur; modern yorum onay kaybı ve özgüven eksikliğini vurgular."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 7,
+    "name": "Değnek Yedilisi",
+    "slug": "degnek-yedilisi",
+    "story": "Bir genç, kayalık bir tepenin üstünde, altından uzanan altı değneğe karşı elindeki tek değnekle yerini savunur. Ayaklarındaki iki ayakkabı birbirine uymaz. O yüksektedir, saldıranlar aşağıdadır.",
+    "meaningGeneral": "Değnek Yedilisi, yerini savunma, cesaret, meydan okuma ve avantajı koruma kartıdır. Konumun yüksektir ama baskı altındasın. Waite'in listesinde yiğitlik, tartışma, sözlü mücadele, müzakere ve başarı vardır. Gölge yönü, savunmacı olmak, paranoya ve kuşatılmışlık hissidir.",
+    "meaningLove": "İlişkinde haklı çıkmak için savunma ya da dışarıdan gelen baskıya karşı birlikte durmak. İlişkin yoksa, sınırlarını güçlü tutmak.",
+    "meaningCareer": "Rekabetçi bir ortamda konumunu savunma, tartışmalı müzakere ya da terfi sonrası baskı.",
+    "message": "Yüksekte duruyorsun. Yerini savunmaya değer görüyorsan, geri adım atma.",
+    "keywords": [
+      "Savunma",
+      "Cesaret",
+      "Meydan Okuma",
+      "Direnç",
+      "Kararlılık"
+    ],
+    "waite": {
+      "upright": "Yiğitlik, tartışma, sözlü mücadele, müzakere, başarı.",
+      "reversed": "Şaşkınlık, utanç, endişe."
+    },
+    "symbolism": [
+      {
+        "symbol": "Yüksek zemin",
+        "meaning": "Avantajlı konum; başlangıçtaki cesaret."
+      },
+      {
+        "symbol": "Uyumsuz ayakkabılar",
+        "meaning": "Aceleyle hazırlanmış ya da hazırlıksız yakalanmışlık (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Yedilisi Aslan'da Mars'tır; unvanı 'Yiğitliğin Efendisi'dir. Thoth'ta adı 'Yiğitlik'tir.",
+    "inReading": "Waite'in 'başarı' anlamı, savunmanın sonuçta kazanılabileceğini gösterir; ters konumda şaşkınlık ve endişe öne çıkar.",
+    "pairings": [
+      "Değnek Yedilisi + Güç: Cesaret ve içsel kararlılık.",
+      "Değnek Yedilisi + Kılıç Yedilisi: Savunma ile strateji."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Genç savaşıyor mu, savunuyor mu?",
+        "reality": "Waite 'yiğitlik' ve 'müzakere' der; sahne saldırıdan çok savunmadır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Yedilisi ne anlama gelir?",
+        "a": "Yerini savunma, cesaret ve meydan okuma."
+      },
+      {
+        "q": "Değnek Yedilisi savaş mı demektir?",
+        "a": "Sözlü mücadele ve müzakere de dahil; her zaman fiziksel çatışma değil."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 8,
+    "name": "Değnek Sekizlisi",
+    "slug": "degnek-sekizlisi",
+    "story": "Sekiz değnek, açık ve yeşil bir kırda, mavi bir gökyüzünde hızla yan yana uçar. Altlarında bir nehir ve uzakta bir kale ya da tepeler vardır. Kartta insan yoktur; yalnızca hız, yön ve yaklaşan varış vardır.",
+    "meaningGeneral": "Değnek Sekizlisi, hız, haber, hızlı gelişmeler ve yaklaşan sonuç kartıdır. Beklenen şey nihayet gelir ya da bir süreç hızlanır. Waite'in listesinde etkinlik, çabukluk, büyük acele, büyük umut ve aşk okları vardır. Gölge yönü, aceleyle hata yapmak ve kontrolü kaybetmektir.",
+    "meaningLove": "Hızlı gelişen bir ilişki, mesaj ve aşk okları. İlişkin yoksa, hızlı bir çekim ya da beklenmedik bir mesaj.",
+    "meaningCareer": "Hızlanan projeler, hızlı iletişim, seyahat ve teslimat. Acele ederken ayrıntıları kontrol etmek önerilir.",
+    "message": "Her şey hızlanıyor. Yönünü bil, ama frene basmayı da unutma.",
+    "keywords": [
+      "Hız",
+      "Haber",
+      "Hareket",
+      "Aşk Okları",
+      "Yaklaşan Sonuç"
+    ],
+    "waite": {
+      "upright": "Etkinlik, çabukluk, büyük acele, büyük umut, aşk okları.",
+      "reversed": "Kıskançlık okları, iç anlaşmazlık, kavga."
+    },
+    "symbolism": [
+      {
+        "symbol": "Uçan değnekler",
+        "meaning": "Hız ve ortak yönelim; havada bir amacı hedefleyen enerji."
+      },
+      {
+        "symbol": "Açık manzara",
+        "meaning": "Engelsizlik; yolun açık olması."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Sekizlisi Yay'da Merkür'dür; unvanı 'Hızın Efendisi'dir. Thoth'ta adı 'Hız'dır.",
+    "inReading": "Ters konumda Waite 'kıskançlık okları' ve 'kavga' der; modern yorum gecikme, engellenme ve iletişim aksaması anlamında da okur.",
+    "pairings": [
+      "Değnek Sekizlisi + Kılıç Ası: Hızlı ve net karar.",
+      "Değnek Sekizlisi + Aşıklar: Hızlı gelişen bir aşk."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Sekizlisi her zaman olumlu mudur?",
+        "reality": "Hız her zaman olumlu değildir; Waite'in ters okuması aceleyle gelen kıskançlık ve anlaşmazlığı da içerir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Sekizlisi ne anlama gelir?",
+        "a": "Hız, haber ve yaklaşan sonuç."
+      },
+      {
+        "q": "Değnek Sekizlisi aşkta ne anlama gelir?",
+        "a": "Hızlı gelişen bir çekim; Waite'in 'aşk okları' ifadesi buna işaret eder."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 9,
+    "name": "Değnek Dokuzlusu",
+    "slug": "degnek-dokuzlusu",
+    "story": "Başı sargılı, yaralı görünen bir figür, elindeki değneğe yaslanarak durur ve bir şeyin gelişini bekliyor gibidir. Arkasında sekiz değnek bir çit gibi dizilidir. Yorgun ama pes etmemiştir.",
+    "meaningGeneral": "Değnek Dokuzlusu, direnç, son güç ve savaş sonrası temkin kartıdır. Çok mücadele ettin, ama hâlâ ayaktasın. Waite'in listesinde muhalefete karşı güç, gecikme, askıya alma ve erteleme vardır. Gölge yönü, aşırı savunmacılık, güvensizlik ve yorgunluktur.",
+    "meaningLove": "Geçmiş yaralar nedeniyle ilişkide temkinlilik. Güven kurmak zaman alır; savunmayı bırakmak ancak güvenle olur.",
+    "meaningCareer": "Uzun bir projenin son aşaması, tükenmişlik riski ve yine de devam etme gücü.",
+    "message": "Son bir adım kaldı. Yorgunsun ama yenilmedin.",
+    "keywords": [
+      "Direnç",
+      "Dayanıklılık",
+      "Temkin",
+      "Yorgunluk",
+      "Son Güç"
+    ],
+    "waite": {
+      "upright": "Muhalefete karşı güç, gecikme, askıya alma, erteleme.",
+      "reversed": "Engeller, sıkıntı, felaket."
+    },
+    "symbolism": [
+      {
+        "symbol": "Sargılı baş",
+        "meaning": "Geçmiş yaralar ve deneyim."
+      },
+      {
+        "symbol": "Arkadaki değnek çiti",
+        "meaning": "Biriken engeller ya da korunma duvarı."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Dokuzlusu Yay'da Ay'dır; unvanı 'Büyük Gücün Efendisi'dir. Thoth'ta adı 'Güç'tür.",
+    "inReading": "Waite'in ters okuması (engeller, felaket) sertir; modern yorum tükenmişlik, aşırı savunma ve yaralanmışlık olarak okur.",
+    "pairings": [
+      "Değnek Dokuzlusu + Güç: Sabır ve içsel dayanıklılık.",
+      "Değnek Dokuzlusu + Kılıç Dokuzlusu: Zihinsel yorgunluk ve dayanıklılık."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Dokuzlusu yaralı mı, hazırlıklı mı?",
+        "reality": "Sargı yara, çit hazırlık işareti olarak okunur; kart ikisini birleştirir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Dokuzlusu ne anlama gelir?",
+        "a": "Direnç, son güç ve temkin."
+      },
+      {
+        "q": "Değnek Dokuzlusu tükenmişlik mi demektir?",
+        "a": "Yorgunluk vurgulanır, ama kart aynı zamanda pes etmemeyi anlatır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 10,
+    "name": "Değnek Onlusu",
+    "slug": "degnek-onlusu",
+    "story": "Bir adam, sırtında on değnekten oluşan bir yükü taşıyarak uzaktaki bir köye doğru yürür. Değnekler görüş alanını kapatacak kadar çok ve ağırdır. Hedefi yakındır ama yük ağırdır.",
+    "meaningGeneral": "Değnek Onlusu, aşırı yük, sorumluluk, baskı ve bitişe yakın yorgunluk kartıdır. Çok fazla şeyi tek başına taşıyorsun. Waite'in listesinde baskı, kazanç ve başarı ile birlikte sahte görünüm, gizleme ve hainlik de geçer. Gölge yönü, başkalarından yardım istememek ve kendini tüketmektir.",
+    "meaningLove": "İlişkide tek başına yük taşıma, aşırı sorumluluk ya da ilişkiyi besleyen emeğin görünmemesi. Yükü paylaşmak şarttır.",
+    "meaningCareer": "Aşırı iş yükü, çok fazla sorumluluk ya da başarı sonrası ağır beklentiler. Görev devri ve önceliklendirme önerilir.",
+    "message": "Yük ağır, ama köy yakın. Tek başına taşımak zorunda değilsin.",
+    "keywords": [
+      "Yük",
+      "Sorumluluk",
+      "Baskı",
+      "Yorgunluk",
+      "Bitişe Yakınlık"
+    ],
+    "waite": {
+      "upright": "Baskı, kazanç, servet, başarı; sahte görünüm, gizleme, hainlik.",
+      "reversed": "Çelişkiler, zorluklar, entrikalar."
+    },
+    "symbolism": [
+      {
+        "symbol": "Sırtta on değnek",
+        "meaning": "Biriken sorumluluklar ve görevler."
+      },
+      {
+        "symbol": "Uzaktaki köy",
+        "meaning": "Hedefin yakınlığı; yükün sonu."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Değnek Onlusu Yay'da Satürn'dür; unvanı 'Baskının Efendisi'dir. Thoth'ta adı 'Baskı'dır.",
+    "inReading": "Waite'in listesi karışıktır (baskı ve kazanç); modern yorum aşırı yük ve görevi devretme ihtiyacı üzerinde birleşir.",
+    "pairings": [
+      "Değnek Onlusu + Güç: Yükü sabır ve içsel güçle taşımak.",
+      "Değnek Onlusu + Kılıç Onlusu: Ağırlığın sonu ve bırakma zamanı."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Onlusu başarının gölgesi mi?",
+        "reality": "Waite 'kazanç ve başarı' ile 'baskı' sözcüklerini yan yana kullanır; yük çoğu zaman başarıyla gelir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Onlusu ne anlama gelir?",
+        "a": "Aşırı yük, sorumluluk ve baskı."
+      },
+      {
+        "q": "Değnek Onlusu kötü müdür?",
+        "a": "Yük kötü değil; tek başına taşımak gölge yönüdür. Hedef yakındır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 11,
+    "name": "Değnek Uşağı",
+    "slug": "degnek-usagi",
+    "story": "Kum rengi bir manzarada, üzerinde salamandır (ateş yaratığı) motifleri olan sarı bir tunik giymiş genç, filizlenmiş bir değneğe bakar. Arkasında piramit biçiminde dağlar vardır. Merak ve haberin kartıdır.",
+    "meaningGeneral": "Değnek Uşağı, heyecanlı haber, keşif isteği, genç enerji ve cesur bir başlangıç kartıdır. Yeni bir fikir ya da haber ateşi tutuşturur. Gölge yönü, sabırsızlık, dikkatsizlik ve gösterişe kaçmaktır.",
+    "meaningLove": "Heyecan verici bir mesaj, flört ya da samimi bir aşk teklifi. Genç, enerjik ve cesur biri.",
+    "meaningCareer": "Yeni bir iş haberi, staj, yaratıcı bir fikrin ortaya atılması. Hevesle ama dikkatle başlamak önerilir.",
+    "message": "Merakın yol açıcı; kıvılcımı sabırla besle.",
+    "keywords": [
+      "Haber",
+      "Merak",
+      "Heyecan",
+      "Keşif",
+      "Genç Enerji"
+    ],
+    "waite": {
+      "upright": "Esmer genç, sadık, âşık, elçi, postacı.",
+      "reversed": "Anekdotlar, duyurular, kötü haber."
+    },
+    "symbolism": [
+      {
+        "symbol": "Salamandır motifi",
+        "meaning": "Ateş elementinin simgesi; tutku ve dönüşüm (yaygın yorum)."
+      },
+      {
+        "symbol": "Filizlenen değnek",
+        "meaning": "Yeni potansiyel ve gelişen bir fikir."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Değnek Uşağı (Princess) Ateş'in içinde Toprak'tır; ateşin somutlaşan tohumu.",
+    "inReading": "Kart bir kişi ya da haber olarak okunur; ters konumda Waite 'kötü haber' der, modern yorum ise sabırsızlık ve dikkatsizliktir.",
+    "pairings": [
+      "Değnek Uşağı + Değnek Ası: Yeni bir fikrin haberi.",
+      "Değnek Uşağı + Büyücü: İlhamın eyleme dönüşmesi."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Uşağı kişi mi, haber mi?",
+        "reality": "Waite hem 'genç ve sadık âşık' hem 'haber ve elçi' der; okuma bağlama bırakılır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Uşağı ne anlama gelir?",
+        "a": "Heyecanlı haber, merak ve genç enerji."
+      },
+      {
+        "q": "Değnek Uşağı bir kişiyi mi temsil eder?",
+        "a": "Olabilir: cesur, meraklı bir genç; ya da bir haber."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 12,
+    "name": "Değnek Şövalyesi",
+    "slug": "degnek-sovalyesi",
+    "story": "Zırhlı bir şövalye, sıçrayan bir atın üstünde, filizlenmiş bir değnek taşıyarak çölde ilerler. Arkasında piramitler vardır. Waite onu savaş için değil, yolculuk için yola çıkmış biri olarak betimler.",
+    "meaningGeneral": "Değnek Şövalyesi, atılganlık, yolculuk, tutku ve hızlı kararlar kartıdır. Enerjik, maceraperest ve cesurdur. Waite'in listesinde ayrılış, yokluk, kaçış, göç ve yer değişikliği vardır. Gölge yönü, düşüncesizlik, sabırsızlık ve yarım bırakmaktır.",
+    "meaningLove": "Tutkulu ama gelip geçici bir ilişki ya da ani bir ayrılık. Macera arayan, çekici ama sebatı zayıf biri.",
+    "meaningCareer": "Yeni bir göreve atılma, seyahat ve değişim. Hızlı ilerlerken planı unutmamak önerilir.",
+    "message": "Atılımın güçlü; yönünü bil, yoksa enerjin dağılır.",
+    "keywords": [
+      "Atılganlık",
+      "Yolculuk",
+      "Tutku",
+      "Macera",
+      "Değişim"
+    ],
+    "waite": {
+      "upright": "Ayrılış, yokluk, kaçış, göç, ikamet değişikliği.",
+      "reversed": "Kopma, bölünme, kesinti, anlaşmazlık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Sıçrayan at",
+        "meaning": "Hız ve istek; kontrol zorluğu."
+      },
+      {
+        "symbol": "Piramitler",
+        "meaning": "Uzaklık ve kadim hedef (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ın Ateş ile ilişkili şövalye niteliği, enerjik ve girişimci karakterle örtüşür (kart adları Waite ve Golden Dawn arasında farklıdır).",
+    "inReading": "Ters konumda Waite 'kopma, bölünme' der; modern yorum sabırsızlık ve dağınık enerjiyi vurgular.",
+    "pairings": [
+      "Değnek Şövalyesi + Deli: Cesur bir yola çıkış.",
+      "Değnek Şövalyesi + Savaş Arabası: Disiplinli atılım."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Şövalyesi sadık mıdır?",
+        "reality": "Kartın enerjisi hareketliliktir; sadakat kartın doğrudan anlamı değildir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Şövalyesi ne anlama gelir?",
+        "a": "Atılganlık, yolculuk ve tutku."
+      },
+      {
+        "q": "Değnek Şövalyesi ayrılık mı demektir?",
+        "a": "Waite 'ayrılış' der; bu çoğunlukla yer değişikliği ya da yola çıkıştır, ilişkinin sonu değil."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 13,
+    "name": "Değnek Kraliçesi",
+    "slug": "degnek-kralicesi",
+    "story": "Tahtında oturan kraliçe, bir elinde ayçiçeği, diğerinde bir değnek tutar. Tahtın kollarında aslan oyulmuştur; ayaklarının yanında siyah bir kedi durur. Waite onun 'takımının her zaman yeşil kalan' niteliğini taşıdığını söyler.",
+    "meaningGeneral": "Değnek Kraliçesi, özgüven, sıcaklık, çekicilik ve tutkulu liderlik kartıdır. Etrafına enerji ve cesaret yayar. Waite'in listesinde dostane, iffetli, sevgi dolu ve onurlu olmak vardır. Gölge yönü, kıskançlık, dominantlık ve ilgi odağı olma ihtiyacıdır.",
+    "meaningLove": "Çekici, sıcak ve kendinden emin bir partner; açık yüreklilik ve sadakat. İlişkin yoksa, kendi parlaklığını fark etmek.",
+    "meaningCareer": "Karizmatik liderlik, girişimcilik ve ilham veren yönetim. İnsanları motive etme.",
+    "message": "Kendi ışığına inan. Ateşin başkalarını ısıtsın, yakmasın.",
+    "keywords": [
+      "Özgüven",
+      "Sıcaklık",
+      "Karizma",
+      "Cesaret",
+      "Liderlik"
+    ],
+    "waite": {
+      "upright": "Esmer kadın, taşralı kadın, dostane, iffetli, sevgi dolu, onurlu.",
+      "reversed": "İyi, tutumlu, yardımsever, hizmet eden."
+    },
+    "symbolism": [
+      {
+        "symbol": "Ayçiçeği",
+        "meaning": "Güneşe dönük yaşam enerjisi ve sadakat (yaygın yorum)."
+      },
+      {
+        "symbol": "Aslan ve siyah kedi",
+        "meaning": "Aslan gücü ve cesareti, kedi sezgiyi ve bağımsızlığı çağrıştırır (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kraliçe, Ateş'in içinde Su'dur; sıcaklık ve duygusal tutkuyu birleştirir (kart adları farklılık gösterir).",
+    "inReading": "Waite'in listesinde fiziksel tanımlamalar (esmer kadın) yer alır; modern yorum bunu bir kişilik niteliği olarak okur.",
+    "pairings": [
+      "Değnek Kraliçesi + Güç: Cesaret ve şefkatle liderlik.",
+      "Değnek Kraliçesi + Güneş: Parlak, sıcak bir enerji."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Kraliçesi yalnızca kadınları mı temsil eder?",
+        "reality": "Hayır. Kart cinsiyetle değil, tutkulu ve sıcak liderlik niteliğiyle okunur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Kraliçesi ne anlama gelir?",
+        "a": "Özgüven, sıcaklık ve tutkulu liderlik."
+      },
+      {
+        "q": "Değnek Kraliçesi kıskanç mıdır?",
+        "a": "Gölge yönünde evet; dominantlık ve kıskançlık riskidir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "degnek",
+    "rank": 14,
+    "name": "Değnek Kralı",
+    "slug": "degnek-krali",
+    "story": "Tahtında oturan koyu tenli bir kral, çiçek açan bir değnek tutar. Başında kral tacının altında bir başlık, tahtında bir aslan vardır. Arkasında kırmızı perdeye karşı salamandır motifleri görünür. Güçlü ama sakin bir ateş ustasıdır.",
+    "meaningGeneral": "Değnek Kralı, vizyoner liderlik, cesaret, girişim ve tutkulu olgunluk kartıdır. Vizyonu eyleme çevirir ve başkalarına ilham verir. Waite'in listesinde dostane, taşralı, çoğunlukla evli, dürüst ve vicdanlı olmak vardır. Gölge yönü, otoriter, öfkeli ve kibirli olmaktır.",
+    "meaningLove": "Sıcak, güvenilir ve koruyucu bir partner; ilişkide liderlik. İlişkin yoksa, güvenli ve kararlı biriyle karşılaşma.",
+    "meaningCareer": "Girişimci ve vizyoner liderlik, işi ileri taşıyan yönetici. Büyük resmi görüp ekibi harekete geçirme.",
+    "message": "Ateşi yönet; ilham ver ama ezme.",
+    "keywords": [
+      "Vizyon",
+      "Liderlik",
+      "Cesaret",
+      "Girişim",
+      "Olgunluk"
+    ],
+    "waite": {
+      "upright": "Esmer adam, dostane, taşralı, genellikle evli, dürüst, vicdanlı.",
+      "reversed": "İyi ama sert, ciddi ama hoşgörülü."
+    },
+    "symbolism": [
+      {
+        "symbol": "Çiçek açan değnek",
+        "meaning": "Yaşayan ve verimli güç."
+      },
+      {
+        "symbol": "Aslan ve salamandır",
+        "meaning": "Cesaret ve ateş elementinin ustalığı (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kral, Ateş'in içinde Havadır; vizyon ve iradenin birleşimi (kart adları farklılık gösterir).",
+    "inReading": "Waite'in listesi fiziksel ve toplumsal tanımlamalar içerir; modern yorum bunu cinsiyetten bağımsız bir liderlik niteliği olarak okur.",
+    "pairings": [
+      "Değnek Kralı + İmparator: Vizyon ve düzenli güç.",
+      "Değnek Kralı + Adalet: Adil ve cesur liderlik."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Değnek Kralı otoriter mi, ilham verici mi?",
+        "reality": "İkisi de olabilir; kartın gölge yönü otoriterlik, olumlu yönü ilham vericiliktir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Değnek Kralı ne anlama gelir?",
+        "a": "Vizyoner liderlik, cesaret ve girişim."
+      },
+      {
+        "q": "Değnek Kralı ters çıkarsa?",
+        "a": "Waite 'iyi ama sert' der; modern yorum otoriterlik, öfke ve kibir uyarısı yapar."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Değnek, tarotun Ateş takımıdır ve irade, girişim ile tutkuyu temsil eder. İtalyan trionfi destelerinde takım işareti 'bastoni' yani değnektir (Latin takımı). Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; değneklerin çoğunlukla yeşeren, canlı dallar olarak çizilmesi bu takımın yaşam ve büyüme niteliğini vurgular (Waite Kraliçe için 'takımı her zaman yeşil' der). Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir; Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 1,
+    "name": "Kılıç Ası",
+    "slug": "kilic-asi",
+    "story": "Bulutlardan uzanan bir el, ucunda taç ve defne dalları bulunan bir kılıcı tutar. Altta karlı, sarp dağlar uzanır. Kılıç zihnin keskinliğini ve hakikatin gücünü simgeler.",
+    "meaningGeneral": "Kılıç Ası, netlik, hakikat, atılım ve zihinsel güç kartıdır. Bir sorunu keskin bir kavrayışla kesebilirsin. Waite'in listesinde zafer, fazlalık, fetih ve gücün zaferi vardır; yani bu güç dikkatle kullanılmalıdır. Gölge yönü, sert sözler, aşırı eleştiri ve acımasızlıktır.",
+    "meaningLove": "İlişkide açık ve dürüst bir konuşma, gerçeklerle yüzleşme. Netlik ilişkiyi güçlendirir ya da bir yanılsamayı bitirir.",
+    "meaningCareer": "Net bir karar, yeni bir fikir ya da zihinsel atılım. Hukuki ya da analitik konularda başarı.",
+    "message": "Hakikat keskindir. Kullan ama yaralama.",
+    "keywords": [
+      "Netlik",
+      "Hakikat",
+      "Atılım",
+      "Zihinsel Güç",
+      "Karar"
+    ],
+    "waite": {
+      "upright": "Zafer, aşırılık, fetih, gücün zaferi.",
+      "reversed": "Aynısı, ama felaketle sonuçlanan; ya da gebelik, doğum, çoğalma."
+    },
+    "symbolism": [
+      {
+        "symbol": "Taçlı kılıç",
+        "meaning": "Zihnin ve adaletin zaferi; defne ve taç başarı simgesi (yaygın yorum)."
+      },
+      {
+        "symbol": "Karlı dağlar",
+        "meaning": "Yüksek, soğuk ve berrak bir bakış."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Ası 'Havanın Güçlerinin Kökü'dür. Kılıç Hava elementidir ve zihni, iletişimi, çatışmayı temsil eder.",
+    "inReading": "Waite'in ters okuması iki zıt anlam taşır: aynı gücün felaketle sonuçlanması ya da doğum ve çoğalma. Bağlama bırakılır.",
+    "pairings": [
+      "Kılıç Ası + Adalet: Dürüst ve net bir hüküm.",
+      "Kılıç Ası + Büyücü: Zihinsel gücü eyleme çevirmek."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Ası yalnızca olumlu mudur?",
+        "reality": "Waite'in 'aşırılık' ve 'gücün zaferi' sözcükleri, gücün kontrolsüz kullanıldığında zarar verebileceğini de içerir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Ası ne anlama gelir?",
+        "a": "Netlik, hakikat ve zihinsel atılım."
+      },
+      {
+        "q": "Kılıç Ası kötü müdür?",
+        "a": "Hayır, ama keskin bir güçtür; sert kullanılırsa yaralar."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 2,
+    "name": "Kılıç İkilisi",
+    "slug": "kilic-ikilisi",
+    "story": "Gözleri bağlı bir kadın, omuzlarının hizasında çapraz iki kılıcı dengede tutar. Arkasında ay ışığında bir deniz ve kayalar vardır. Karar vermeyi reddeden, ama dengede duran bir bekleyiştir.",
+    "meaningGeneral": "Kılıç İkilisi, kararsızlık, ikilem, çıkmaz ve dengede bekleme kartıdır. İki seçenek arasında kalmışsın ve bakmak istemiyorsun. Waite'in listesinde uyum, denge, cesaret, dostluk ve ahenk ile birlikte şefkat ve yakınlık da vardır. Gölge yönü, bilgiden kaçmak ve karar vermeyi ertelemektir.",
+    "meaningLove": "İlişkide duygular ile aklın çatışması, kararsızlık ve savunmada kalmış kalp. İlişkin yoksa, yeni bir bağa açılmaktan kaçınmak.",
+    "meaningCareer": "İki iş teklifi arasında karar bekleyen durum, anlaşmazlıkta tarafsız kalma.",
+    "message": "Gözündeki bağı çıkar. Karar vermemek de bir karardır.",
+    "keywords": [
+      "Kararsızlık",
+      "İkilem",
+      "Denge",
+      "Çıkmaz",
+      "Kaçınma"
+    ],
+    "waite": {
+      "upright": "Uyum, denge, cesaret, dostluk, ahenk; şefkat, sevgi, yakınlık.",
+      "reversed": "Sahtekârlık, yalan, ikiyüzlülük, vefasızlık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Gözleri bağlı kadın",
+        "meaning": "Bilgiden ya da duygudan kaçınma, içe dönüklük."
+      },
+      {
+        "symbol": "Çapraz kılıçlar",
+        "meaning": "Dengede bekleyen iki seçenek veya zıt güç."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç İkilisi Terazi'de Ay'dır; unvanı 'Yeniden Kurulan Barışın Efendisi'dir. Thoth'ta adı 'Barış'tır.",
+    "inReading": "Waite'in ters okuması (yalan, ikiyüzlülük) sertir; modern yorum bilgiyi görmezden gelmenin sonuçlarını ve çözülen kararsızlığı da okur.",
+    "pairings": [
+      "Kılıç İkilisi + Adalet: Dengeli karar.",
+      "Kılıç İkilisi + Aşıklar: Seçim anında çıkmaz."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç İkilisi barış mı, çıkmaz mı?",
+        "reality": "Altın Şafak'ın 'Yeniden Kurulan Barış' adı ile modern 'çıkmaz' okuması çelişir; sahne bu belirsizliği taşır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç İkilisi ne anlama gelir?",
+        "a": "Kararsızlık, ikilem ve dengede bekleme."
+      },
+      {
+        "q": "Kılıç İkilisi barış demek midir?",
+        "a": "Altın Şafak'ta evet; modern okuma çoğunlukla kararsızlıktır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 3,
+    "name": "Kılıç Üçlüsü",
+    "slug": "kilic-uclusu",
+    "story": "Yağmurlu, bulutlu bir gökyüzünün önünde üç kılıç bir kalbi deler. Sahne sade ve doğrudandır: tarotun kalp kırıklığını anlatan en bilinen imgesi.",
+    "meaningGeneral": "Kılıç Üçlüsü, kalp kırıklığı, acı, ayrılık ve acı gerçeğin kabulü kartıdır. Sert ama dürüst bir acıdır. Waite'in listesinde ayrılma, yokluk, gecikme, bölünme, kopma ve dağılma vardır. Gölge yönü, acıya takılıp kalmak ve kırgınlığı büyütmektir.",
+    "meaningLove": "Bir ihanet, ayrılık ya da kalp kırıklığı. Acı gerçektir ve yaşanmasına izin vermek şifanın ilk adımıdır.",
+    "meaningCareer": "Sert bir geri bildirim, ekipten ayrılma ya da hayal kırıklığı. Duygusal bağlılıkla yürütülen bir işte sarsıntı.",
+    "message": "Acı gerçektir. Kabul etmek, şifa bulmanın ilk kapısıdır.",
+    "keywords": [
+      "Kalp Kırıklığı",
+      "Acı",
+      "Ayrılık",
+      "Üzüntü",
+      "Yüzleşme"
+    ],
+    "waite": {
+      "upright": "Ayrılma, yokluk, gecikme, bölünme, kopma, dağılma.",
+      "reversed": "Zihinsel yabancılaşma, hata, kayıp, dikkat dağınıklığı, düzensizlik, karışıklık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kılıçlarla delinmiş kalp",
+        "meaning": "Doğrudan duygusal acı."
+      },
+      {
+        "symbol": "Yağmur ve bulut",
+        "meaning": "Yas ve boşalma; acının arınma yönü (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Üçlüsü Terazi'de Satürn'dür; unvanı 'Üzüntünün Efendisi'dir. Thoth'ta adı 'Keder'dir.",
+    "inReading": "Waite'in ters okuması (zihinsel yabancılaşma, karışıklık) acının bilişsel yanıdır; modern yorum yaranın iyileşmeye başladığını da okur.",
+    "pairings": [
+      "Kılıç Üçlüsü + Yıldız: Acıdan sonra şifa.",
+      "Kılıç Üçlüsü + Kupa Beşlisi: Yas ve kayıp."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Üçlüsü her zaman ayrılık mı demektir?",
+        "reality": "Hayır; Waite 'gecikme, yokluk' sözcüklerini de kullanır. Kart duygusal acıyı genel olarak anlatır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Üçlüsü ne anlama gelir?",
+        "a": "Kalp kırıklığı, acı ve ayrılık."
+      },
+      {
+        "q": "Kılıç Üçlüsü aşkta ne demektir?",
+        "a": "Bir ihanet, kopuş ya da acı gerçekle yüzleşme."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 4,
+    "name": "Kılıç Dörtlüsü",
+    "slug": "kilic-dortlusu",
+    "story": "Bir kilisede, şövalye heykeli bir mezar taşı üzerinde eller dua için kavuşmuş uzanır. Duvarda üç kılıç asılıdır, dördüncüsü mezarın yanındadır. Vitray bir pencere ışık verir. Savaştan sonraki sessiz bir dinlenmedir.",
+    "meaningGeneral": "Kılıç Dörtlüsü, dinlenme, geri çekilme, toparlanma ve sessiz zihin kartıdır. Dünya biraz uzakta kalmalıdır. Waite'in listesinde uyanıklık, geri çekilme, yalnızlık, sürgün, mezar ve tabut vardır. Gölge yönü, kaçınma, çok uzun çekilme ve depresif içe kapanmadır.",
+    "meaningLove": "İlişkide mola, bir süre uzak kalma ya da yaralı kalbi dinlendirme. İlişkin yoksa, yeni bir bağdan önce iyileşmek.",
+    "meaningCareer": "Tükenmişlik sonrası mola, izin ya da strateji düşünme. Zihnin dinlenmesi yararlıdır.",
+    "message": "Savaştan sonra sessizlik gerekir. Dinlen, sonra dön.",
+    "keywords": [
+      "Dinlenme",
+      "Geri Çekilme",
+      "Toparlanma",
+      "Sessizlik",
+      "Meditasyon"
+    ],
+    "waite": {
+      "upright": "Uyanıklık, geri çekilme, yalnızlık, sürgün, mezar ve tabut.",
+      "reversed": "Akıllı yönetim, tedbir, tutumluluk, cimrilik, önlem, vasiyet."
+    },
+    "symbolism": [
+      {
+        "symbol": "Mezar üzerindeki şövalye",
+        "meaning": "Ölümün sembolik sakinliği; geçici ölüm gibi dinlenme (yaygın yorum)."
+      },
+      {
+        "symbol": "Duvardaki kılıçlar",
+        "meaning": "Dinlenen mücadele; silahlar kenara bırakılmıştır."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Dörtlüsü Terazi'de Jüpiter'dir; unvanı 'Çekişmeden Dinlenmenin Efendisi'dir. Thoth'ta adı 'Ateşkes'tir.",
+    "inReading": "Waite'in 'mezar ve tabut' okuması şaşırtıcıdır; modern yorum kartı genellikle dinlenme olarak okur.",
+    "pairings": [
+      "Kılıç Dörtlüsü + Kılıç Onlusu: Acının ardından toparlanma.",
+      "Kılıç Dörtlüsü + Ermiş: İçe dönüş ve derin düşünme."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Dörtlüsü ölüm mü, dinlenme mi?",
+        "reality": "Waite 'mezar ve tabut' der, ama sahnenin sakinliği ve modern yorum dinlenmeyi vurgular."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Dörtlüsü ne anlama gelir?",
+        "a": "Dinlenme, geri çekilme ve toparlanma."
+      },
+      {
+        "q": "Kılıç Dörtlüsü ölüm demek midir?",
+        "a": "Hayır; mezar imgesi sembolik bir sessizliği anlatır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 5,
+    "name": "Kılıç Beşlisi",
+    "slug": "kilic-beslisi",
+    "story": "Önde, kılıçları toplamış zafer kazanmış bir adam gülümser; arkasında iki figür başı eğik, yenik ayrılır. Gökyüzü parçalı bir bulutlu havada, yerde bir kılıç daha yatar. Kazanç var, ama bir bedelle.",
+    "meaningGeneral": "Kılıç Beşlisi, hileli zafer, çatışma, aşağılanma ve yüzleşmenin bedeli kartıdır. Kazanılan şey kimin pahasına? Waite'in listesinde alçalma, yıkım, iptal, rezalet, onursuzluk ve kayıp vardır. Gölge yönü, her zaman kazanmak zorunda hissetmek ve ilişkileri harcamaktır.",
+    "meaningLove": "İlişkide kazanma uğruna kırılan bağ, bencil bir zafer ya da aşağılayıcı bir tartışma.",
+    "meaningCareer": "İş yerinde rekabet, sert bir çatışma ya da başkalarını geride bırakma. Kazanmanın bedelini hesaplamak önerilir.",
+    "message": "Bir tartışmayı kazanabilirsin; ama kimin pahasına?",
+    "keywords": [
+      "Çatışma",
+      "Aşağılanma",
+      "Hileli Zafer",
+      "Rekabet",
+      "Bedel"
+    ],
+    "waite": {
+      "upright": "Alçalma, yıkım, iptal, rezalet, onursuzluk, kayıp.",
+      "reversed": "Aynı; ayrıca gömü ve cenaze törenleri."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kılıçları toplayan adam",
+        "meaning": "Kazançla gelen kibir."
+      },
+      {
+        "symbol": "Uzaklaşan figürler",
+        "meaning": "Yenilgi ve kırgınlık."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Beşlisi Kova'da Venüs'tür; unvanı 'Yenilginin Efendisi'dir. Thoth'ta adı 'Yenilgi'dir.",
+    "inReading": "Waite'in listesi çok olumsuzdur; modern yorum bunu kazananın da kaybettiği bir çatışma olarak okur.",
+    "pairings": [
+      "Kılıç Beşlisi + Kılıç Üçlüsü: Çatışmadan doğan acı.",
+      "Kılıç Beşlisi + Değnek Beşlisi: Fikir çatışmasının kavgaya dönüşmesi."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kazanan kim?",
+        "reality": "Sahne zafer gibi görünür, ama figürlerin duruşu kazancın bedelli olduğunu gösterir; yorum bağlama bırakılır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Beşlisi ne anlama gelir?",
+        "a": "Hileli zafer, çatışma ve aşağılanma."
+      },
+      {
+        "q": "Kılıç Beşlisi kimi gösterir?",
+        "a": "Hem kazananı hem kaybedeni; kazanmanın bedelini sorgulatır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 6,
+    "name": "Kılıç Altılısı",
+    "slug": "kilic-altilisi",
+    "story": "Bir kayıkçı, kadın ve çocuğu taşıyan bir kayığı sakin bir suyun üzerinde sürer. Kayığın içinde altı kılıç dik durur; ileri kıyıya doğru su sakinleşir. Zor bir yerden daha sakin bir yere yolculuk.",
+    "meaningGeneral": "Kılıç Altılısı, geçiş, yolculuk, zorluktan uzaklaşma ve iyileşmeye giden yol kartıdır. Sorunlar bir süre seninle gelir ama su sakinleşiyor. Waite'in listesinde su yolculuğu, rota, elçi ve çare vardır. Gölge yönü, sorunu yanında taşımak ve yüzleşmeden kaçmaktır.",
+    "meaningLove": "İlişkide zor bir dönemden çıkış, uzak bir yere seyahat ya da kayıplardan sonra sakinleşme.",
+    "meaningCareer": "Zor bir projeden çıkış, yeni bir ortama geçiş ya da uzak bir iş fırsatı.",
+    "message": "Sular sakinleşiyor. Yük seninle gelir, ama yön iyiye.",
+    "keywords": [
+      "Geçiş",
+      "Yolculuk",
+      "İyileşme",
+      "Sakinleşme",
+      "Uzaklaşma"
+    ],
+    "waite": {
+      "upright": "Su yolculuğu, rota, elçi, çare.",
+      "reversed": "Beyan, itiraf, açıklık; ya da aşk teklifi."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kayıktaki kılıçlar",
+        "meaning": "Taşınan sorunlar ve geçmiş."
+      },
+      {
+        "symbol": "Sakin su",
+        "meaning": "İyileşmeye giden yol."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Altılısı Kova'da Merkür'dür; unvanı 'Kazanılmış Başarının Efendisi'dir. Thoth'ta adı 'Bilim'dir.",
+    "inReading": "Waite'in ters okuması (beyan, itiraf, açıklık) kartın açık konuşma yönüdür; modern yorum duraksama ve kaçışta başarısızlığı da okur.",
+    "pairings": [
+      "Kılıç Altılısı + Kılıç Üçlüsü: Acıdan çıkış yolu.",
+      "Kılıç Altılısı + Kupa Altılısı: Geçmişin yükünü hafifletmek."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kayıktaki kişiler kimdir?",
+        "reality": "Waite kişileri ayrıntılandırmaz; kadın ve çocuk korunması gereken yükleri çağrıştırır (yaygın yorum)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Altılısı ne anlama gelir?",
+        "a": "Zorluktan uzaklaşma, geçiş ve iyileşme."
+      },
+      {
+        "q": "Kılıç Altılısı yolculuk mu demektir?",
+        "a": "Evet, hem fiziksel hem sembolik; Waite su yolculuğunu açıkça sayar."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 7,
+    "name": "Kılıç Yedilisi",
+    "slug": "kilic-yedilisi",
+    "story": "Bir adam, bir kampın yanından beş kılıcı kollarında taşıyarak sinsice uzaklaşır; yerde iki kılıç bırakmıştır. Geriye bakar, güler gibi görünür. Kampta insanlar arkasında vardır ve gün ağarmak üzeredir.",
+    "meaningGeneral": "Kılıç Yedilisi, strateji, kurnazlık, gizlilik ve kaçış kartıdır. Ya akıllıca bir plan yapıyorsun ya da biri aldatıyor. Waite'in listesinde plan, girişim, dilek, umut, güven; ama aynı zamanda tartışma, başarısız olabilecek plan ve sıkıntı vardır. Gölge yönü, aldatma, hırsızlık ve güvensizliktir.",
+    "meaningLove": "İlişkide gizlilik, söylenmeyen bir şey ya da güven sorunu. Stratejik davranış.",
+    "meaningCareer": "Rakiplerden önde olmak için strateji; ya da iş yerinde hile ve ihanet uyarısı.",
+    "message": "Kurnazlık iki yönlü bir kılıçtır. Planın sana mı yoksa başkasına mı hizmet ediyor?",
+    "keywords": [
+      "Strateji",
+      "Kurnazlık",
+      "Gizlilik",
+      "Aldatma",
+      "Kaçış"
+    ],
+    "waite": {
+      "upright": "Plan, girişim, dilek, umut, güven; ayrıca kavga, başarısız olabilecek plan, sıkıntı.",
+      "reversed": "İyi öğüt, danışma, öğretim; iftira, boş konuşma."
+    },
+    "symbolism": [
+      {
+        "symbol": "Taşınan beş kılıç",
+        "meaning": "Alınan sorumluluk ve risk."
+      },
+      {
+        "symbol": "Geride kalan iki kılıç",
+        "meaning": "Alınamayan ya da bırakılan kısım."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Yedilisi Kova'da Ay'dır; unvanı 'Kararsız Çabanın Efendisi'dir. Thoth'ta adı 'Boşluk'tur.",
+    "inReading": "Waite'in ters okuması 'iyi öğüt' gibi olumlu bir anlam içerir; modern yorumda kartın hile ve strateji ayrımı bağlama bırakılır.",
+    "pairings": [
+      "Kılıç Yedilisi + Büyücü: Zekâ ve strateji.",
+      "Kılıç Yedilisi + Şeytan: Gizli bağımlılıklar."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Yedilisi hırsızlık mı, strateji mi?",
+        "reality": "Waite hem 'plan, umut' hem 'sıkıntı' der; sahne ikiliği korur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Yedilisi ne anlama gelir?",
+        "a": "Strateji, kurnazlık ve gizlilik."
+      },
+      {
+        "q": "Kılıç Yedilisi aldatma mı demektir?",
+        "a": "Olabilir; ya da akıllı bir plan. Bağlam belirler."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 8,
+    "name": "Kılıç Sekizlisi",
+    "slug": "kilic-sekizlisi",
+    "story": "Gözleri bağlı ve bedeni bağlı bir kadın, çevresinde dikilmiş sekiz kılıçla çevrilidir. Ayakları suda, arkasında bir kale vardır. Bağları gevşektir ve çevresindeki kılıçlar tam bir hapis değildir.",
+    "meaningGeneral": "Kılıç Sekizlisi, kendi kendini kısıtlama, çaresizlik hissi ve zihinsel hapis kartıdır. Çıkışın var ama görmüyorsun. Waite'in listesinde kötü haber, hayal kırıklığı, kriz, eleştiri, çatışma ve iftira vardır. Gölge yönü, kurban rolünde kalmaktır.",
+    "meaningLove": "İlişkide sıkışmışlık hissi, korkuyla kalma ya da dış baskıların etkisi.",
+    "meaningCareer": "İşte baskı, kısıtlanmış hissetme ya da özgüvensizlik.",
+    "message": "Bağlar gevşek, kılıçlar çit değil. Gözündeki bağı çıkar.",
+    "keywords": [
+      "Sıkışmışlık",
+      "Kısıtlama",
+      "Korku",
+      "Çaresizlik",
+      "Perspektif"
+    ],
+    "waite": {
+      "upright": "Kötü haber, hayal kırıklığı, kriz, eleştiri, çatışma, iftira; hastalık.",
+      "reversed": "Huzursuzluk, zorluk, muhalefet, kaza, hıyanet, ölümcüllük."
+    },
+    "symbolism": [
+      {
+        "symbol": "Bağlı ve gözü kapalı kadın",
+        "meaning": "Zihinsel ve duygusal hapis."
+      },
+      {
+        "symbol": "Çevredeki kılıçlar",
+        "meaning": "Kendi kendine yarattığımız sınırlar."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Sekizlisi İkizler'de Jüpiter'dir; unvanı 'Kısaltılmış Gücün Efendisi'dir. Thoth'ta adı 'Müdahale'dir.",
+    "inReading": "Waite'in listesi çok sertir; modern yorum, kendi kendini sınırlayan düşünceyi ve çıkış yolunun var olduğunu vurgular.",
+    "pairings": [
+      "Kılıç Sekizlisi + Şeytan: Gönüllü tutsaklık.",
+      "Kılıç Sekizlisi + Yıldız: Umutla çıkış."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kadın gerçekten hapiste mi?",
+        "reality": "Bağlar gevşek ve yol açık; bu, tutsaklığın bir dereceye kadar kendi yarattığımız bir hâl olduğunu düşündürür (yaygın yorum)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Sekizlisi ne anlama gelir?",
+        "a": "Kendi kendini kısıtlama ve çaresizlik hissi."
+      },
+      {
+        "q": "Kılıç Sekizlisi çıkış var mı diyor?",
+        "a": "Evet; bağlar gevşektir ve yol açıktır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 9,
+    "name": "Kılıç Dokuzlusu",
+    "slug": "kilic-dokuzlusu",
+    "story": "Bir kadın, gecenin karanlığında yatağında oturmuş, yüzünü ellerine gömmüştür. Duvarda dokuz kılıç asılıdır. Yorganında güller ve burçlar işlenmiş, yatağın başında oyma bir sahne vardır. Kâbus, endişe ve uykusuzluğun sahnesidir.",
+    "meaningGeneral": "Kılıç Dokuzlusu, endişe, kâbus, suçluluk ve zihinsel ıstırap kartıdır. Korkuların çoğu kafanda büyür. Waite'in listesinde ölüm, başarısızlık, düşük, gecikme, aldatma ve umutsuzluk vardır; bu sert anlamlar kartın gölge yönünü gösterir. Gölge yönü, aşırı düşünme ve kendini suçlamaktır.",
+    "meaningLove": "Gece boyu süren kaygılar, suçluluk ya da bir yas. İlişkideki sorunlar zihinde büyümüş olabilir.",
+    "meaningCareer": "Aşırı stres, işte kaygı ve uykusuzluk. Sorunu paylaşmak ve destek istemek önerilir.",
+    "message": "Gece her şeyi büyütür. Sabah bakınca korkunun boyutu değişir.",
+    "keywords": [
+      "Endişe",
+      "Kâbus",
+      "Suçluluk",
+      "Uykusuzluk",
+      "Zihinsel Acı"
+    ],
+    "waite": {
+      "upright": "Ölüm, başarısızlık, düşük, gecikme, aldatma, umutsuzluk.",
+      "reversed": "Hapis, şüphe, kuşku, makul korku, utanç."
+    },
+    "symbolism": [
+      {
+        "symbol": "Yüzünü örten kadın",
+        "meaning": "Çaresizlik ve acı."
+      },
+      {
+        "symbol": "Duvardaki kılıçlar",
+        "meaning": "Zihnin korkuları; gerçek tehdit değil, düşünce (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Dokuzlusu İkizler'de Mars'tır; unvanı 'Umutsuzluk ve Zalimliğin Efendisi'dir. Thoth'ta adı 'Zalimlik'tir.",
+    "inReading": "Waite'in sert listesi (ölüm, başarısızlık) fiziksel değil, zihinsel bir ıstırabı gösterir; modern yorum kartı kaygı ve zihinsel sağlık bağlamında okur.",
+    "pairings": [
+      "Kılıç Dokuzlusu + Kılıç Onlusu: Acının doruğu.",
+      "Kılıç Dokuzlusu + Yıldız: Karanlıktan sonra umut."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Dokuzlusu ölüm mü haber verir?",
+        "reality": "Waite'in listesinde 'ölüm' geçer, ama modern yorum kartı zihinsel ıstırap olarak okur; ölüm kesin değildir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Dokuzlusu ne anlama gelir?",
+        "a": "Endişe, kâbus ve zihinsel ıstırap."
+      },
+      {
+        "q": "Kılıç Dokuzlusu ölüm mü demektir?",
+        "a": "Hayır; çoğunlukla zihinsel ıstırabı anlatır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 10,
+    "name": "Kılıç Onlusu",
+    "slug": "kilic-onlusu",
+    "story": "Yüzüstü yatan bir figür, sırtına saplanmış on kılıçla yerdedir. Arkasında karanlık bir gökyüzü var; ama ufukta bir şafak yükselir. Sahne kesin bir son gibidir, ama arkada ışık vardır.",
+    "meaningGeneral": "Kılıç Onlusu, son, ihanet, dibe vurma ve bitişle gelen rahatlama kartıdır. Daha kötüsü olamaz; artık yalnızca yukarı yol vardır. Waite'in listesinde acı, dert, gözyaşı, üzüntü ve ıssızlık vardır. Gölge yönü, mağdurluğa takılıp kalmak ve dramatize etmektir.",
+    "meaningLove": "Bir ilişkinin kesin sonu, ihanet ya da ağır bir yas. Ardından yeni bir şafak gelir.",
+    "meaningCareer": "İşte çöküş, işten çıkarılma ya da bir projenin sonu; yeniden başlama imkânı da vardır.",
+    "message": "En karanlık an şafaktan öncedir. Bu bitişin ardında bir başlangıç var.",
+    "keywords": [
+      "Son",
+      "İhanet",
+      "Dibe Vurma",
+      "Acı",
+      "Yeniden Başlama"
+    ],
+    "waite": {
+      "upright": "Acı, dert, gözyaşı, üzüntü, ıssızlık.",
+      "reversed": "Avantaj, kâr, başarı, lütuf (kalıcı değil); ayrıca güç ve otorite."
+    },
+    "symbolism": [
+      {
+        "symbol": "Sırtta on kılıç",
+        "meaning": "Dayanılmaz yük ve kaçınılmaz son."
+      },
+      {
+        "symbol": "Ufuktaki şafak",
+        "meaning": "Umut ve yeni başlangıç (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Kılıç Onlusu İkizler'de Güneş'tir; unvanı 'Yıkımın Efendisi'dir. Thoth'ta adı 'Yıkım'dır.",
+    "inReading": "Waite'in ters okuması olumludur (avantaj, başarı, güç); yani kartın ağırlığı geçmekte olabilir.",
+    "pairings": [
+      "Kılıç Onlusu + Güneş: Karanlıktan ışığa.",
+      "Kılıç Onlusu + Ölüm: Kesin bitiş ve dönüşüm."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Onlusu ölüm mü?",
+        "reality": "Waite 'acı, dert, gözyaşı' der; ölüm anlamı yoktur. Kart bir son ve sonrasındaki rahatlama anlamına gelir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Onlusu ne anlama gelir?",
+        "a": "Son, ihanet ve dibe vurma; ardından şafak."
+      },
+      {
+        "q": "Kılıç Onlusu ters çıkarsa?",
+        "a": "Waite avantaj ve başarı okur; kartın ağırlığı hafifleyebilir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 11,
+    "name": "Kılıç Uşağı",
+    "slug": "kilic-usagi",
+    "story": "Rüzgârlı, engebeli bir arazide genç bir figür, kılıcını iki eliyle dik tutar. Bulutlar hızla ilerler, kuşlar uçar. Uyanık ve tetiktedir.",
+    "meaningGeneral": "Kılıç Uşağı, merak, zekâ, gözlem ve haber kartıdır. Yeni fikirlere açık, gözlemleyen ve soru soran bir enerji. Waite'in listesinde otorite, gözetim, gizli hizmet, uyanıklık, casusluk ve inceleme vardır. Gölge yönü, dedikodu, sivri dil ve fazla şüphecilik.",
+    "meaningLove": "İlişkide merak, çok soru sormak ya da bir mesaj. Zihinsel çekim.",
+    "meaningCareer": "Öğrenme isteği, araştırma, haber ve yeni bir görev. Dikkatli gözlem gerektiren işler.",
+    "message": "Merakın keskin. Soru sor ama yaralama.",
+    "keywords": [
+      "Merak",
+      "Zekâ",
+      "Gözlem",
+      "Haber",
+      "Uyanıklık"
+    ],
+    "waite": {
+      "upright": "Otorite, gözetim, gizli hizmet, uyanıklık, casusluk, inceleme.",
+      "reversed": "Bunların kötü yönü; öngörülemeyen, hazırlıksız hâl; hastalık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Dik tutulan kılıç",
+        "meaning": "Zihinsel hazırlık."
+      },
+      {
+        "symbol": "Rüzgârlı gökyüzü",
+        "meaning": "Zihin hızı ve kaygı."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kılıç Uşağı (Princess) Hava'nın içinde Toprak'tır.",
+    "inReading": "Kart bir kişi ya da haber olarak okunur; ters konumda Waite hazırlıksızlığı vurgular.",
+    "pairings": [
+      "Kılıç Uşağı + Kılıç Ası: Yeni zihinsel atılım.",
+      "Kılıç Uşağı + Büyücü: İletişim ve beceri."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Uşağı casus mu?",
+        "reality": "Waite 'casusluk, gizli hizmet' sözcüklerini kullanır; modern yorum bunu gözlemci merak olarak okur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Uşağı ne anlama gelir?",
+        "a": "Merak, zekâ ve gözlem."
+      },
+      {
+        "q": "Kılıç Uşağı kötü müdür?",
+        "a": "Hayır; gölge yönü dedikodu ve şüphecilik."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 12,
+    "name": "Kılıç Şövalyesi",
+    "slug": "kilic-sovalyesi",
+    "story": "Bir şövalye, rüzgârlı bir manzarada, düşmanı dağıtırcasına dörtnala saldırır. Ağaçlar rüzgârla eğilmiş, bulutlar yırtılmıştır. Hızlı, kararlı ve kontrolsüz bir güçtür.",
+    "meaningGeneral": "Kılıç Şövalyesi, hız, kararlılık, atılgan zekâ ve çatışma kartıdır. Hedefe doğru dümdüz gidersin; ama yan etkileri düşünmeyebilirsin. Waite'in listesinde beceri, cesaret, savunma, düşmanlık, savaş, yıkım, muhalefet ve harabe vardır. Gölge yönü, acelecilik, sert sözler ve düşüncesizlik.",
+    "meaningLove": "Hızlı gelişen bir ilişki, atılgan bir flört ya da sert bir tartışma. Cesur ama dikkatsiz bir iletişim.",
+    "meaningCareer": "Hızlı karar, atak bir proje ya da rekabetçi ortam. Hedefe odaklı çalışma.",
+    "message": "Hızın güçlü; frenleri de unutma.",
+    "keywords": [
+      "Atılganlık",
+      "Hız",
+      "Kararlılık",
+      "Çatışma",
+      "Aceleci Zekâ"
+    ],
+    "waite": {
+      "upright": "Beceri, cesaret, savunma, düşmanlık, savaş, yıkım, muhalefet, harabe.",
+      "reversed": "Düşüncesizlik, yetersizlik, savurganlık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Dörtnala at",
+        "meaning": "Hız ve kontrol zorluğu."
+      },
+      {
+        "symbol": "Rüzgâr",
+        "meaning": "Zihin hızı ve saldırganlık (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Şövalye, Hava'nın hızlı ve değişken niteliğini taşır (kart adları farklılık gösterir).",
+    "inReading": "Waite'in listesi savaş ve yıkımla doludur; modern yorum bunu hızlı, atılgan ama dikkatsiz bir zekâ olarak okur.",
+    "pairings": [
+      "Kılıç Şövalyesi + Savaş Arabası: Kararlı ilerleme.",
+      "Kılıç Şövalyesi + Adalet: Hızlı ve net bir karar."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Şövalyesi kötü mü?",
+        "reality": "Hayır; cesur ve etkili, ama dikkatsiz olabilir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Şövalyesi ne anlama gelir?",
+        "a": "Hız, kararlılık ve atılgan zekâ."
+      },
+      {
+        "q": "Kılıç Şövalyesi saldırgan mı?",
+        "a": "Gölge yönünde evet; sert sözler ve düşüncesizlik."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 13,
+    "name": "Kılıç Kraliçesi",
+    "slug": "kilic-kralicesi",
+    "story": "Bir kraliçe, bulutlu bir gökyüzünün altında yüksek bir taht üzerinde oturur; sağ elinde dik bir kılıç, sol eli açıktır. Taçında kelebek motifi vardır. Sert ama adil bir bakışı vardır.",
+    "meaningGeneral": "Kılıç Kraliçesi, açık sözlülük, bağımsızlık, zekâ ve acı deneyimden doğan bilgelik kartıdır. Yaşadıklarından ders çıkarmış, net konuşur. Waite'in listesinde dulluk, üzüntü, yokluk, kısırlık, yas ve yoksunluk vardır; bu, kartın acı deneyim yönüdür. Gölge yönü, soğukluk, acımasız eleştiri ve kırgınlıktır.",
+    "meaningLove": "Dürüst, açık ve bağımsız bir partner ya da geçmiş acıdan öğrenilmiş net sınırlar.",
+    "meaningCareer": "Analitik düşünme, dürüst geri bildirim ve profesyonel ciddiyet.",
+    "message": "Acı seni sert değil, net yaptı. Sözlerinle yaralama, aydınlat.",
+    "keywords": [
+      "Açık Sözlülük",
+      "Bağımsızlık",
+      "Zekâ",
+      "Bilgelik",
+      "Net Sınırlar"
+    ],
+    "waite": {
+      "upright": "Dulluk, üzüntü, yokluk, kısırlık, yas, yoksunluk, ayrılık.",
+      "reversed": "Kötü niyet, bağnazlık, sahtekârlık, aşırı titizlik, hile."
+    },
+    "symbolism": [
+      {
+        "symbol": "Dik kılıç",
+        "meaning": "Netlik ve adalet."
+      },
+      {
+        "symbol": "Açık el",
+        "meaning": "Kabul ve alıcılık; acıyı kabul eden."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kraliçe, Hava'nın içinde Su'dur; zekâ ile duygunun birleşimi (kart adları farklılık gösterir).",
+    "inReading": "Waite'in listesi sert ve dil yönünden eskidir; modern yorum acıdan beslenen netlik ve açık sözlülük olarak okur.",
+    "pairings": [
+      "Kılıç Kraliçesi + Adalet: Adil ve net yargı.",
+      "Kılıç Kraliçesi + Azize: Zekâ ve sezgi."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Kraliçesi soğuk mudur?",
+        "reality": "Gölge yönünde evet; ama kartın özü acıdan doğmuş netlik ve bağımsızlıktır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Kraliçesi ne anlama gelir?",
+        "a": "Açık sözlülük, bağımsızlık ve zekâ."
+      },
+      {
+        "q": "Kılıç Kraliçesi yalnız mıdır?",
+        "a": "Waite 'dulluk, yokluk' der; ama bu kartın bağımsız ve olgun yanıyla da okunur."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "kilic",
+    "rank": 14,
+    "name": "Kılıç Kralı",
+    "slug": "kilic-krali",
+    "story": "Tahtında oturan kral, elinde çıplak bir kılıç tutar. Bulutlu bir gökyüzü, tahtında ve taçında kelebek motifleri vardır. Hüküm veren bir akıl.",
+    "meaningGeneral": "Kılıç Kralı, akıl, adalet, otorite ve zihinsel liderlik kartıdır. Duygulara değil ilkelere göre karar verir. Waite'in listesinde güç, komuta, otorite, savaşçı zekâ, hukuk ve kraliyet makamları vardır. Gölge yönü, soğukluk, zalimlik ve otoriteyi kötüye kullanmaktır.",
+    "meaningLove": "Dürüst, ilkeli ve net bir partner; duygu paylaşımında zorluk olabilir. Adil ama mesafeli.",
+    "meaningCareer": "Hukuk, analitik liderlik ve strateji. Adil ama katı yönetim.",
+    "message": "Aklın adaleti yönetsin; kalbini de kapıdan dışarı bırakma.",
+    "keywords": [
+      "Akıl",
+      "Adalet",
+      "Otorite",
+      "Strateji",
+      "Zihinsel Liderlik"
+    ],
+    "waite": {
+      "upright": "Güç, komuta, otorite, savaşçı zekâ, hukuk, kraliyet makamları.",
+      "reversed": "Zalimlik, sapkınlık, barbarlık, hıyanet, kötü niyet."
+    },
+    "symbolism": [
+      {
+        "symbol": "Çıplak kılıç",
+        "meaning": "Hüküm ve adaletin keskinliği."
+      },
+      {
+        "symbol": "Bulutlu gökyüzü",
+        "meaning": "Zihin ve hava elementi."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kral, Hava'nın içinde Havadır (Air of Air).",
+    "inReading": "Waite'in ters listesi çok sert ve olumsuzdur (zalimlik, barbarlık); modern yorum bunu otoritenin kötüye kullanımı olarak okur.",
+    "pairings": [
+      "Kılıç Kralı + Adalet: Hukuki ve etik akıl.",
+      "Kılıç Kralı + İmparator: Yapı ve otorite."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kılıç Kralı soğuk mudur?",
+        "reality": "Duygudan çok akılla karar verir; bu soğukluk değil, ilke odaklılıktır. Ama gölge yönü zalimliktir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kılıç Kralı ne anlama gelir?",
+        "a": "Akıl, adalet ve zihinsel otorite."
+      },
+      {
+        "q": "Kılıç Kralı ters çıkarsa?",
+        "a": "Waite zalimlik ve kötü niyet okur; modern yorum otoritenin kötüye kullanılmasıdır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Kılıç, tarotun Hava takımıdır ve zihin, iletişim, hakikat ve çatışmayı temsil eder. İtalyan trionfi destelerinde takım işareti 'spade' (kılıç) olarak geçer. Kılıç sayı kartlarının, özellikle üçlü, beşli, sekizli, dokuzlu ve onlunun, olumsuz sahneleri Waite ve Pamela Colman Smith'in 1909 tasarımının tipik özelliğidir; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 1,
+    "name": "Tılsım Ası",
+    "slug": "tilsim-asi",
+    "story": "Bulutlardan uzanan bir el, bir tılsımı (altın para) tutar. Altta çiçekli, bakımlı bir bahçe ve yeşil bir kemer geçidi uzar; uzakta dağlar görünür. Madde alemindeki tohumun, maddi bir fırsatın ve elde edilebilir bir armağanın kartıdır.",
+    "meaningGeneral": "Tılsım Ası, yeni maddi fırsat, bereket, güvenlik ve somut bir başlangıç kartıdır. Elde edilebilir bir şey sunuluyor: iş, para, sağlık ya da bir yuva. Waite'in listesinde mükemmel memnuniyet, mutluluk, coşku, hızlı haber ve altın vardır. Gölge yönü, fırsatı kaçırmak, açgözlülük ve maddiyata aşırı odaklanmaktır.",
+    "meaningLove": "İlişkide somut bir yuva kurma temeli, güvenli bir başlangıç. İlişkin yoksa, sağlam bir bağ için zemin hazır.",
+    "meaningCareer": "Yeni bir iş teklifi, yatırım fırsatı ya da maddi başlangıç. Somut ve uygulanabilir bir fırsat.",
+    "message": "Elinde somut bir fırsat var. Tut ve toprağa ek.",
+    "keywords": [
+      "Maddi Fırsat",
+      "Bereket",
+      "Güvenlik",
+      "Başlangıç",
+      "Refah"
+    ],
+    "waite": {
+      "upright": "Mükemmel memnuniyet, mutluluk, coşku; hızlı haber; altın.",
+      "reversed": "Zenginliğin kötü yanı, kötü haber; büyük zenginlik."
+    },
+    "symbolism": [
+      {
+        "symbol": "Bulutlardan uzanan el",
+        "meaning": "Armağanın ilahi bir kaynaktan geldiği fikri (yaygın yorum)."
+      },
+      {
+        "symbol": "Bahçe ve kemer geçidi",
+        "meaning": "Bakımlı, verimli bir yaşam ve yeni bir yola açılan kapı."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Ası 'Toprağın Güçlerinin Kökü'dür. Tılsım Toprak elementidir ve maddi dünya, beden, para ve emeği temsil eder.",
+    "inReading": "Waite'in ters okuması 'zenginliğin kötü yanı'dır ama 'büyük zenginlik' de aynı yerde geçer; ikili bir okumadır.",
+    "pairings": [
+      "Tılsım Ası + İmparator: Sağlam bir yapı ve temel.",
+      "Tılsım Ası + Değnek Ası: Eylemle desteklenen maddi fırsat."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Ası yalnızca para mı demektir?",
+        "reality": "Hayır; Waite 'memnuniyet, mutluluk, coşku' gibi sözcükler de kullanır. Maddi bolluk bir yönüdür."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Ası ne anlama gelir?",
+        "a": "Yeni maddi fırsat, bereket ve güvenlik."
+      },
+      {
+        "q": "Tılsım Ası para mı demektir?",
+        "a": "Maddi bolluk bir yönüdür; Waite memnuniyet ve mutluluk gibi anlamlar da verir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 2,
+    "name": "Tılsım İkilisi",
+    "slug": "tilsim-ikilisi",
+    "story": "Genç bir adam, iki elinde birer tılsım tutarak dans eder; tılsımlar sonsuzluk işareti biçiminde bir kuşakla bağlıdır. Arkada dalgalı bir deniz ve iki gemi vardır. Denge, hareket ve esneklik sahnesidir.",
+    "meaningGeneral": "Tılsım İkilisi, denge, esneklik, çok görevlilik ve değişimi yönetme kartıdır. Birden fazla yükü aynı anda taşıyorsun ve dans edebiliyorsun. Waite'in listesinde neşe, eğlence, yazılı haberler ve mesajlar ile birlikte engeller, sıkıntı ve karışıklık da vardır. Gölge yönü, fazla yük almak ve dengeyi kaybetmektir.",
+    "meaningLove": "İlişki ile diğer yaşam alanları arasında denge kurma. Esnek ve oyunbaz bir yaklaşım.",
+    "meaningCareer": "İki işi dengeleme, mali esneklik ve hızlı değişimlere uyum. Zaman ve bütçe yönetimi.",
+    "message": "Dengeyi dans ederek koru; katı olursan düşersin.",
+    "keywords": [
+      "Denge",
+      "Esneklik",
+      "Çok Görev",
+      "Değişim",
+      "Neşe"
+    ],
+    "waite": {
+      "upright": "Neşe, eğlence; yazılı haberler ve mesajlar; engeller, huzursuzluk, sıkıntı.",
+      "reversed": "Zoraki neşe, sahte eğlence, el yazısı, bono ve senetler."
+    },
+    "symbolism": [
+      {
+        "symbol": "Sonsuzluk işareti kuşağı",
+        "meaning": "İki yük arasındaki sürekli akış ve denge (yaygın yorum)."
+      },
+      {
+        "symbol": "Dalgalı deniz ve gemiler",
+        "meaning": "Hayatın iniş çıkışları; değişim."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım İkilisi Oğlak'ta Jüpiter'dir; unvanı 'Uyumlu Değişimin Efendisi'dir. Thoth'ta adı 'Değişim'dir.",
+    "inReading": "Waite'in ters okuması 'zoraki neşe' ve yazılı belgelerle ilgilidir; modern yorumda dengesizlik ve aşırı yük öne çıkar.",
+    "pairings": [
+      "Tılsım İkilisi + Denge: Ölçülü ve esnek yönetim.",
+      "Tılsım İkilisi + Büyücü: Beceriyle çok yönlülük."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım İkilisi neşe mi, sıkıntı mı?",
+        "reality": "Waite'in listesi neşeyi ve engelleri yan yana verir; kart, ikisini birlikte yönetmenin dansıdır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım İkilisi ne anlama gelir?",
+        "a": "Denge, esneklik ve değişimi yönetme."
+      },
+      {
+        "q": "Tılsım İkilisi para mıdır?",
+        "a": "Maddi dengeyle ilgilidir; ama zaman ve enerji dengesini de kapsar."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 3,
+    "name": "Tılsım Üçlüsü",
+    "slug": "tilsim-uclusu",
+    "story": "Bir manastırda, bir heykeltıraş taş bir oyma üzerinde çalışır; iki figür ona plan ve çizimler gösterir. Üç tılsım kemerin üstünde oyulmuştur. Ustalık ve iş birliğinin sahnesidir.",
+    "meaningGeneral": "Tılsım Üçlüsü, ustalık, ekip çalışması, kalite ve emeğin tanınması kartıdır. Uzmanlıkla çalışan bir ekibe benzer. Waite'in listesinde meslek, zanaat, kalifiye iş, soyluluk, şöhret ve zafer vardır. Gölge yönü, vasatlık, ekip uyumsuzluğu ve ilgisizliktir.",
+    "meaningLove": "İlişkide ortak emek, birlikte kurulan sağlam bir temel.",
+    "meaningCareer": "Ekip çalışması, uzmanlık ve beceri gösterisi; iş birliğiyle ilerleme. Kalite önceliklidir.",
+    "message": "Ustalık ekip ister; birlikte çalış, birlikte kur.",
+    "keywords": [
+      "Ustalık",
+      "Ekip Çalışması",
+      "Kalite",
+      "Uzmanlık",
+      "Tanınma"
+    ],
+    "waite": {
+      "upright": "Meslek, zanaat, kalifiye iş; soyluluk, aristokrasi, şöhret, zafer.",
+      "reversed": "Vasatlık, çocukluk, küçüklük, zayıflık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Heykeltıraş",
+        "meaning": "Zanaat ve ustalık."
+      },
+      {
+        "symbol": "Plan çizen figürler",
+        "meaning": "İş birliği ve tasarım."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Üçlüsü Oğlak'ta Mars'tır; unvanı 'Maddi İşlerin Efendisi'dir. Thoth'ta adı 'İşler'dir.",
+    "inReading": "Waite'in ters okuması (vasatlık, zayıflık) iş kalitesinin düşmesidir; modern yorumda ekip uyumsuzluğu eklenir.",
+    "pairings": [
+      "Tılsım Üçlüsü + Büyücü: Beceri ve uzmanlık.",
+      "Tılsım Üçlüsü + Kupa Üçlüsü: Neşeli ekip çalışması."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Üçlüsü yalnızca iş mi anlatır?",
+        "reality": "Waite 'soyluluk, şöhret' de sayar; kart yalnızca iş değil, emeğin kamuya yansımasıdır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Üçlüsü ne anlama gelir?",
+        "a": "Ustalık, ekip çalışması ve kalite."
+      },
+      {
+        "q": "Tılsım Üçlüsü ters çıkarsa?",
+        "a": "Vasatlık, zayıflık ve ekip uyumsuzluğu."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 4,
+    "name": "Tılsım Dörtlüsü",
+    "slug": "tilsim-dortlusu",
+    "story": "Taçlı bir figür, bir tılsımı göğsüne bastırır, bir tılsım başının üstünde durur, ikisi ayaklarının altındadır. Arkasında bir şehir görünür. Kontrol, güvenlik ve sahiplenmenin sahnesidir.",
+    "meaningGeneral": "Tılsım Dörtlüsü, güvenlik, sahiplenme, kontrol ve elde tutma kartıdır. Elindekini korumak isteyen biri. Waite'in listesinde mülk güvencesi, armağan, miras ve intikal vardır. Gölge yönü, cimrilik, kıskançlık ve paylaşamamaktır.",
+    "meaningLove": "İlişkide sahiplenme, kontrol ya da duygusal mesafe. İlişkin yoksa, korumacı tavır nedeniyle bağ kuramamak.",
+    "meaningCareer": "Birikim, tasarruf ve maddi güvenlik. Ama kontrol ve cimrilik risk olabilir.",
+    "message": "Güvenlik ister; ama sıkı tutarsan hiçbir şey akmaz.",
+    "keywords": [
+      "Güvenlik",
+      "Sahiplenme",
+      "Kontrol",
+      "Birikim",
+      "Cimrilik"
+    ],
+    "waite": {
+      "upright": "Mülk güvencesi, armağan, miras, intikal.",
+      "reversed": "Gerilim, gecikme, muhalefet."
+    },
+    "symbolism": [
+      {
+        "symbol": "Göğse bastırılan tılsım",
+        "meaning": "Koruma ve sıkı tutma."
+      },
+      {
+        "symbol": "Başın üstündeki ve ayaktaki tılsımlar",
+        "meaning": "Zihni ve eylemi sınırlayan maddiyat (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Dörtlüsü Oğlak'ta Güneş'tir; unvanı 'Dünyevi Gücün Efendisi'dir. Thoth'ta adı 'Güç'tür.",
+    "inReading": "Waite'in ters okuması gecikme ve muhalefettir; modern yorum cimrilik ve elde tutma korkusunu vurgular.",
+    "pairings": [
+      "Tılsım Dörtlüsü + Şeytan: Maddi bağımlılık.",
+      "Tılsım Dörtlüsü + Tılsım Altılısı: Verme ve alma dengesi."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Dörtlüsü cimri mi, güvenli mi?",
+        "reality": "İkisi de olabilir; sahne güvenlik arayışını ve kontrolü birlikte gösterir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Dörtlüsü ne anlama gelir?",
+        "a": "Güvenlik, sahiplenme ve elde tutma."
+      },
+      {
+        "q": "Tılsım Dörtlüsü cimrilik mi demektir?",
+        "a": "Gölge yönünde evet; olumlu yönü maddi güvenliktir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 5,
+    "name": "Tılsım Beşlisi",
+    "slug": "tilsim-beslisi",
+    "story": "Karlı bir gecede, iki yoksul figür, biri koltuk değneğiyle, kilisenin vitray penceresinin önünden geçer. Pencerede beş tılsım gözükür. Kapıya dikkat etmezler. Yoksunluk ve gözden kaçan yardımın sahnesidir.",
+    "meaningGeneral": "Tılsım Beşlisi, maddi sıkıntı, yoksunluk, dışlanma ve yardımı görememek kartıdır. Zor zamanlar; ama yakında bir ışık, bir kapı vardır. Waite'in listesinde maddi sıkıntı ve yoksulluk (bazı okuyucularda aşk ve âşıklar) geçer. Gölge yönü, kendini yalnız hissetmek ve yardım istememektir.",
+    "meaningLove": "İlişkide duygusal yoksunluk, dışlanmışlık ya da maddi baskı altında bağ. Yardım istemek önerilir.",
+    "meaningCareer": "Maddi sıkıntı, iş kaybı ya da sağlık kaygısı. Destek aramak önemli.",
+    "message": "Soğuk gecede pencere hep ışıklı. Kapıyı çalmaktan çekinme.",
+    "keywords": [
+      "Yoksunluk",
+      "Dışlanma",
+      "Sıkıntı",
+      "Yardım",
+      "Dayanışma"
+    ],
+    "waite": {
+      "upright": "Maddi sıkıntı, yoksulluk; bazı okuyuculara göre aşk ve âşıklar.",
+      "reversed": "Düzensizlik, kaos, yıkım, anlaşmazlık, savurganlık."
+    },
+    "symbolism": [
+      {
+        "symbol": "Işıklı vitray",
+        "meaning": "Yardım ve sığınak; ama figürler fark etmez."
+      },
+      {
+        "symbol": "Kar ve koltuk değneği",
+        "meaning": "Yoksunluk ve dayanıklılık."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Beşlisi Boğa'da Merkür'dür; unvanı 'Maddi Sıkıntının Efendisi'dir. Thoth'ta adı 'Kaygı'dır.",
+    "inReading": "Waite'in 'aşk ve âşıklar' okuması şaşırtıcıdır; eski gelenek kartı bazı okuyucularda bu şekilde yorumlamıştır.",
+    "pairings": [
+      "Tılsım Beşlisi + Kupa Beşlisi: Maddi ve duygusal yoksunluk.",
+      "Tılsım Beşlisi + Yıldız: Zor zamandan sonra umut."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Kartın 'aşk' anlamı nereden geliyor?",
+        "reality": "Waite bunu 'bazı okuyuculara göre' diye belirtir; görselde böyle bir ipucu yoktur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Beşlisi ne anlama gelir?",
+        "a": "Maddi sıkıntı, yoksunluk ve yardımı görememek."
+      },
+      {
+        "q": "Tılsım Beşlisi sürekli mi?",
+        "a": "Hayır; ışıklı pencere yardımın yakın olduğunu gösterir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 6,
+    "name": "Tılsım Altılısı",
+    "slug": "tilsim-altilisi",
+    "story": "Zengin bir tüccar, bir elinde terazi tutarken diğer eliyle yere diz çökmüş iki yoksula para verir. Üstte altı tılsım vardır. Veren ve alan arasındaki denge ve güç ilişkisinin sahnesidir.",
+    "meaningGeneral": "Tılsım Altılısı, cömertlik, yardım, adil paylaşım ve güç ilişkileri kartıdır. Veren ve alan rolleri değişebilir. Waite'in listesinde armağanlar, memnuniyet, dikkat, uyanıklık ve mevcut refah vardır. Gölge yönü, yardımın üstünlük aracına dönüşmesi, borç ve bağımlılıktır.",
+    "meaningLove": "İlişkide veren ve alan dengesi, karşılıklı cömertlik ya da eşitsiz bir güç dinamiği.",
+    "meaningCareer": "Maaş, yardım, borç ve ödüllendirme; ya da hayırseverlik. Adil dağıtım.",
+    "message": "Verirken de alırken de eşit durabil.",
+    "keywords": [
+      "Cömertlik",
+      "Paylaşım",
+      "Denge",
+      "Yardım",
+      "Adalet"
+    ],
+    "waite": {
+      "upright": "Armağanlar, memnuniyet; dikkat, uyanıklık; mevcut refah.",
+      "reversed": "Arzu, açgözlülük, haset, kıskançlık, yanılsama."
+    },
+    "symbolism": [
+      {
+        "symbol": "Terazi",
+        "meaning": "Adil ölçü ve dağıtım."
+      },
+      {
+        "symbol": "Veren ve alanlar",
+        "meaning": "Güç ve eşitsizlik dinamiği."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Altılısı Boğa'da Ay'dır; unvanı 'Maddi Başarının Efendisi'dir. Thoth'ta adı 'Başarı'dır.",
+    "inReading": "Waite'in ters okuması açgözlülük ve haset gibi gölge yönleri vurgular; modern yorum yardımın bağımlılığa dönüşmesini de ekler.",
+    "pairings": [
+      "Tılsım Altılısı + Adalet: Adil paylaşım.",
+      "Tılsım Altılısı + Güç: Şefkatle yardım."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Altılısı cömertlik mi, güç gösterisi mi?",
+        "reality": "İkisi de olabilir; terazi adaleti, ama yukarıdan veren figür güç ilişkisini de gösterir."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Altılısı ne anlama gelir?",
+        "a": "Cömertlik, adil paylaşım ve güç ilişkileri."
+      },
+      {
+        "q": "Tılsım Altılısı borç demek midir?",
+        "a": "Olabilir; gölge yönü yardımın bağımlılığa dönüşmesidir."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 7,
+    "name": "Tılsım Yedilisi",
+    "slug": "tilsim-yedilisi",
+    "story": "Bir genç, kazma sapına yaslanarak, çalılıkta büyüyen yedi tılsıma bakar; üzerinde düşünür. Emeğinin meyvesi önündedir ama henüz hasat zamanı gelmemiştir. Sabırlı bekleyişin ve değerlendirmenin sahnesidir.",
+    "meaningGeneral": "Tılsım Yedilisi, emeğin değerlendirilmesi, sabır, uzun vadeli yatırım ve hasat öncesi duraklama kartıdır. Çok çalıştın; şimdi sonuçlara bakıyorsun ve devam edip etmeyeceğine karar veriyorsun. Waite'in listesinde para, ticaret, takas, kavga, masumiyet ve ustalık vardır. Gölge yönü, sabırsızlık ve kaygı, yanlış yatırım.",
+    "meaningLove": "İlişkiye yapılan emeğin değerlendirilmesi, 'ne kadar yatırım yaptım?' sorusu.",
+    "meaningCareer": "Uzun vadeli proje ya da yatırımın sonucunu değerlendirme. Hasat öncesi sabır.",
+    "message": "Ektiğin şey büyüyor. Beklemek de çalışmaktır.",
+    "keywords": [
+      "Sabır",
+      "Değerlendirme",
+      "Yatırım",
+      "Hasat Öncesi",
+      "Emek"
+    ],
+    "waite": {
+      "upright": "Para, ticaret, takas; başka okumalarda kavga, masumiyet, ustalık.",
+      "reversed": "Para konusunda kaygı; borç teklif edilebilir."
+    },
+    "symbolism": [
+      {
+        "symbol": "Çalıdaki tılsımlar",
+        "meaning": "Büyümekte olan emek ve yatırım."
+      },
+      {
+        "symbol": "Yaslanan genç",
+        "meaning": "Duraklama ve değerlendirme."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Yedilisi Boğa'da Satürn'dür; unvanı 'Gerçekleşmemiş Başarının Efendisi'dir. Thoth'ta adı 'Başarısızlık'tır.",
+    "inReading": "Altın Şafak ve Thoth adları olumsuzdur; modern RWS yorumu ise kartı genellikle değerlendirme ve sabırla okur.",
+    "pairings": [
+      "Tılsım Yedilisi + Tılsım Sekizlisi: Emek ve beceri.",
+      "Tılsım Yedilisi + Kader Çarkı: Hasat zamanını bekleme."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Yedilisi başarısızlık mı, sabır mı?",
+        "reality": "Altın Şafak ve Thoth başarısızlık adını verir; RWS yorumu sabır ve değerlendirmeyi vurgular."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Yedilisi ne anlama gelir?",
+        "a": "Emeğin değerlendirilmesi, sabır ve hasat öncesi duraklama."
+      },
+      {
+        "q": "Tılsım Yedilisi başarısızlık mı?",
+        "a": "Altın Şafak öyle adlandırır; RWS yorumu daha çok sabır ve değerlendirme."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 8,
+    "name": "Tılsım Sekizlisi",
+    "slug": "tilsim-sekizlisi",
+    "story": "Bir zanaatkâr, bir tezgâhın başında oturup tılsımlara bir desen oyar. Yanında bitmiş altı tılsım diziliyken sekizincisi üzerinde çalışmaktadır. Uzakta bir kasaba vardır. Çalışmaya odaklanmış ustalığın sahnesidir.",
+    "meaningGeneral": "Tılsım Sekizlisi, çalışkanlık, beceri geliştirme, adanmışlık ve çıraklık kartıdır. Sabırla öğrenip yeteneğini geliştiriyorsun. Waite'in listesinde iş, istihdam, sipariş, zanaat ve beceri vardır. Gölge yönü, mükemmeliyetçilik, tekrar ve fazla çalışmadır.",
+    "meaningLove": "İlişkiye zaman ve emek verme; ilişki yoksa kendine yatırım yapma.",
+    "meaningCareer": "Beceri geliştirme, çıraklık ve uzmanlaşma. Nitelikli, tekrar gerektiren işler.",
+    "message": "Ustalık, tekrar eden dikkatli çalışmadır. Bugünkü tılsımı en iyi şekilde yap.",
+    "keywords": [
+      "Ustalık",
+      "Çalışkanlık",
+      "Beceri",
+      "Adanmışlık",
+      "Çıraklık"
+    ],
+    "waite": {
+      "upright": "İş, istihdam, sipariş, zanaat, beceri; hazırlık aşaması olabilir.",
+      "reversed": "Boşa çıkan hırs, kibir, açgözlülük, gasp, tefecilik."
+    },
+    "symbolism": [
+      {
+        "symbol": "Tılsım oyan zanaatkâr",
+        "meaning": "Beceri ve sabır."
+      },
+      {
+        "symbol": "Dizilmiş tılsımlar",
+        "meaning": "Biriken emek ve ustalık."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Sekizlisi Başak'ta Güneş'tir; unvanı 'Sağduyunun Efendisi'dir. Thoth'ta adı 'Sağduyu'dur.",
+    "inReading": "Waite'in ters okuması hırs, kibir ve haksız kazanç içerir; modern yorum mükemmeliyetçilik ve boşa emek olarak okur.",
+    "pairings": [
+      "Tılsım Sekizlisi + Büyücü: Ustalıkla uygulama.",
+      "Tılsım Sekizlisi + Tılsım Üçlüsü: Ekip ve zanaat."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Sekizlisi tek başına mı çalışır?",
+        "reality": "Sahne yalnız bir ustayı gösterir; Üçlü'nün ekip çalışması ile karşıtlık oluşturur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Sekizlisi ne anlama gelir?",
+        "a": "Çalışkanlık, beceri geliştirme ve adanmışlık."
+      },
+      {
+        "q": "Tılsım Sekizlisi işte ne demektir?",
+        "a": "Emek, uzmanlaşma ve zanaat; Waite 'iş, sipariş' sözcüklerini kullanır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 9,
+    "name": "Tılsım Dokuzlusu",
+    "slug": "tilsim-dokuzlusu",
+    "story": "Şık giyimli bir kadın, bir kuşu eldivenli elinde taşıyarak, asma ve tılsımlarla dolu bir malikâne bahçesinde durur. Sakin ve kendine yeter görünür. Emeğin güvenli bir karşılığı vardır.",
+    "meaningGeneral": "Tılsım Dokuzlusu, bağımsızlık, rahatlık, kendi emeğiyle kazanılan refah ve zarafet kartıdır. Güvenli bir noktaya geldin. Waite'in listesinde sağduyu, güvenlik, başarı, tamamlanma, kesinlik ve ayrım gücü vardır. Gölge yönü, yalnızlık, gösteriş ve maddi bağımlılıktır.",
+    "meaningLove": "Kendine yeterli ve bağımsız biri; ilişkide denge ve özgürlük.",
+    "meaningCareer": "Maddi bağımsızlık, uzun vadeli yatırımın karşılığı. Kendi hâlinde başarı.",
+    "message": "Emeğinin meyvesini zarafetle topla; bağımsızlık bir ödüldür.",
+    "keywords": [
+      "Bağımsızlık",
+      "Refah",
+      "Zarafet",
+      "Kendine Yeterlilik",
+      "Başarı"
+    ],
+    "waite": {
+      "upright": "Sağduyu, güvenlik, başarı, tamamlanma, kesinlik, ayrım gücü.",
+      "reversed": "Hile, aldatma, boşa çıkan proje, kötü niyet."
+    },
+    "symbolism": [
+      {
+        "symbol": "Eldivenli elde kuş",
+        "meaning": "Eğitilmiş doğa; disiplin ve kontrol (yaygın yorum)."
+      },
+      {
+        "symbol": "Asma bahçesi",
+        "meaning": "Bereket ve emeğin ürünü."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Dokuzlusu Başak'ta Venüs'tür; unvanı 'Maddi Kazancın Efendisi'dir. Thoth'ta adı 'Kazanç'tır.",
+    "inReading": "Waite'in ters okuması hile ve boşa çıkan proje; modern yorum bağımsızlığın yalnızlığa dönüşmesini de okur.",
+    "pairings": [
+      "Tılsım Dokuzlusu + İmparatoriçe: Doğa ve bereketle refah.",
+      "Tılsım Dokuzlusu + Güç: Kendi gücüne güven."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Dokuzlusu yalnızlık mı, özgürlük mü?",
+        "reality": "Sahne yalnız bir kadını gösterir; olumlu okuma bağımsızlık, gölge okuma yalnızlıktır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Dokuzlusu ne anlama gelir?",
+        "a": "Bağımsızlık, refah ve zarafet."
+      },
+      {
+        "q": "Tılsım Dokuzlusu yalnızlık mı?",
+        "a": "Gölge yönünde olabilir; ama genellikle seçilmiş bir bağımsızlıktır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 10,
+    "name": "Tılsım Onlusu",
+    "slug": "tilsim-onlusu",
+    "story": "Bir kemerin altında yaşlı bir adam, iki köpekle birlikte oturur; kemerin içinde bir çift ve çocuk durur. Kemerin üstünde on tılsım bir Hayat Ağacı düzeninde dizilidir. Arkada bir şato vardır. Kuşaklar boyu bereketin sahnesidir.",
+    "meaningGeneral": "Tılsım Onlusu, miras, aile refahı, kuşaklar arası bereket ve kalıcı güvenlik kartıdır. Maddi ve ailevi tamamlanma. Waite'in listesinde kazanç, servet, aile işleri, arşivler, aile yuvası vardır. Gölge yönü, miras anlaşmazlığı, maddi baskı ve gelenek yükü.",
+    "meaningLove": "Aile kurma, kalıcı bağlar, evlilik ve miras. Uzun vadeli, köklü bir birliktelik.",
+    "meaningCareer": "Aile işletmesi, uzun vadeli yatırım ve kurumsal güvenlik. Köklü bir yapı.",
+    "message": "Kökün sağlam; sevdiklerinle paylaştığın bereket kuşaklara taşınır.",
+    "keywords": [
+      "Miras",
+      "Aile",
+      "Kalıcı Refah",
+      "Güvenlik",
+      "Gelenek"
+    ],
+    "waite": {
+      "upright": "Kazanç, servet; aile işleri, arşivler, aile yuvası.",
+      "reversed": "Şans, kader, kayıp, hırsızlık, kumar; bazen armağan, çeyiz, emekli maaşı."
+    },
+    "symbolism": [
+      {
+        "symbol": "Kemer ve on tılsım",
+        "meaning": "Hayat Ağacı düzenlemesi ve kalıcılık (yaygın yorum)."
+      },
+      {
+        "symbol": "Yaşlı adam, çift, çocuk ve köpekler",
+        "meaning": "Kuşaklar ve aile bütünlüğü."
+      }
+    ],
+    "esoteric": "Altın Şafak'ta Tılsım Onlusu Başak'ta Merkür'dür; unvanı 'Servetin Efendisi'dir. Thoth'ta adı 'Servet'tir.",
+    "inReading": "Waite'in ters okuması kayıp ve kumar gibi anlamlar içerir, ama aynı zamanda armağan ve çeyiz de geçer; ikili bir okumadır.",
+    "pairings": [
+      "Tılsım Onlusu + Kupa Onlusu: Maddi ve duygusal tamamlanma.",
+      "Tılsım Onlusu + Dünya: Kalıcı başarı."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Onlusu yalnızca zenginlik mi?",
+        "reality": "Hayır; Waite 'aile işleri, arşivler, aile yuvası' sayar. Kart köklü bir bütünlüğü anlatır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Onlusu ne anlama gelir?",
+        "a": "Miras, aile refahı ve kalıcı güvenlik."
+      },
+      {
+        "q": "Tılsım Onlusu aile mi demektir?",
+        "a": "Evet; aile yuvası ve kuşaklar boyu bereket temasıdır."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 11,
+    "name": "Tılsım Uşağı",
+    "slug": "tilsim-usagi",
+    "story": "Genç bir figür, yeşil bir tarlada, ellerinin üzerinde süzülen bir tılsıma dikkatle bakar. Yavaş yürür ve çevresindeki dünyadan habersizdir. Öğrenmeye ve gözlemlemeye adanmış bir öğrencidir.",
+    "meaningGeneral": "Tılsım Uşağı, öğrenme, merak, planlama ve somut bir başlangıç kartıdır. Yeni bir beceri ya da maddi bir fikir üzerinde çalışırsın. Waite'in listesinde uygulama, çalışma, bilgi, düşünce, haber ve yönetim vardır. Gölge yönü, savurganlık, dikkatsizlik ve hayal ile gerçeği karıştırmak.",
+    "meaningLove": "İlişkide temkinli ve ciddi bir başlangıç. Sağlam bir temel kurmaya istekli biri.",
+    "meaningCareer": "Staj, öğrenme, bütçe planlama ya da maddi bir fikir üzerinde çalışma.",
+    "message": "Küçük adımlarla öğren; sağlam bir temel kur.",
+    "keywords": [
+      "Öğrenme",
+      "Merak",
+      "Planlama",
+      "Çalışkanlık",
+      "Somut Başlangıç"
+    ],
+    "waite": {
+      "upright": "Uygulama, çalışma, bilgi, düşünce; haber, mesaj; yönetim.",
+      "reversed": "Savurganlık, dağınıklık, cömertlik, lüks; olumsuz haber."
+    },
+    "symbolism": [
+      {
+        "symbol": "Süzülen tılsım",
+        "meaning": "Odaklanılan hedef ve potansiyel."
+      },
+      {
+        "symbol": "Yeşil tarla",
+        "meaning": "Büyüme ve verimlilik."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Tılsım Uşağı (Princess) Toprak'ın içinde Toprak'tır; maddi dünyanın tohumu.",
+    "inReading": "Kart bir kişi ya da haber olarak okunur; ters konumda Waite savurganlığı vurgular.",
+    "pairings": [
+      "Tılsım Uşağı + Tılsım Ası: Somut fırsatın öğrenilmesi.",
+      "Tılsım Uşağı + Büyücü: Beceri geliştirme."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Uşağı öğrenci mi, haber mi?",
+        "reality": "Waite hem 'çalışma, bilgi' hem 'haber, mesaj' der; okuma bağlama bırakılır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Uşağı ne anlama gelir?",
+        "a": "Öğrenme, merak ve somut başlangıç."
+      },
+      {
+        "q": "Tılsım Uşağı bir kişi mi?",
+        "a": "Olabilir: çalışkan ve meraklı bir genç; ya da bir haber."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 12,
+    "name": "Tılsım Şövalyesi",
+    "slug": "tilsim-sovalyesi",
+    "story": "Zırhlı bir şövalye, ağır, yavaş bir at üzerinde, tılsımını bakmadan tutar. Tarlalar sürülmüş, ufuk sakindir. Sabırlı, güvenilir ve yavaş ilerleyen bir koruyucudur.",
+    "meaningGeneral": "Tılsım Şövalyesi, güvenilirlik, sabır, sorumluluk ve yavaş ama istikrarlı ilerleme kartıdır. İşi tamamlar; acele etmez. Waite'in listesinde fayda, hizmet, ilgi, sorumluluk ve doğruluk vardır. Gölge yönü, tembellik, durgunluk ve cesaret eksikliğidir.",
+    "meaningLove": "Sadık, sakin ve güvenilir bir bağ; yavaş ama sağlam bir ilişki gelişimi.",
+    "meaningCareer": "Planlı, istikrarlı çalışma, sorumluluk ve uzun vadeli hedefler.",
+    "message": "Hızlı değil, kararlı ol. İşi bitirenin zamanı gelir.",
+    "keywords": [
+      "Güvenilirlik",
+      "Sabır",
+      "Sorumluluk",
+      "İstikrar",
+      "Doğruluk"
+    ],
+    "waite": {
+      "upright": "Fayda, hizmet, ilgi, sorumluluk, doğruluk.",
+      "reversed": "Hareketsizlik, tembellik, durgunluk, sakinlik, cesaretsizlik, dikkatsizlik."
+    },
+    "symbolism": [
+      {
+        "symbol": "Ağır at",
+        "meaning": "Yavaş ve sağlam ilerleme."
+      },
+      {
+        "symbol": "Bakılmayan tılsım",
+        "meaning": "Odak ve görev bilinci."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Şövalye, Toprak'ın sağlam ve sabırlı niteliğini taşır (kart adları farklılık gösterir).",
+    "inReading": "Waite'in ters okuması hareketsizlik ve tembelliktir; modern yorum aşırı temkin ve ilerleyememeyi vurgular.",
+    "pairings": [
+      "Tılsım Şövalyesi + İmparator: Yapı ve düzen.",
+      "Tılsım Şövalyesi + Savaş Arabası: Kararlı ilerleme."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Şövalyesi sıkıcı mı?",
+        "reality": "Hız yoktur, ama güvenilirlik ve sebat kartın değeridir; gölge yönü durgunluktur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Şövalyesi ne anlama gelir?",
+        "a": "Güvenilirlik, sabır ve istikrarlı ilerleme."
+      },
+      {
+        "q": "Tılsım Şövalyesi yavaş mı?",
+        "a": "Evet; ama işi tamamlar."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 13,
+    "name": "Tılsım Kraliçesi",
+    "slug": "tilsim-kralicesi",
+    "story": "Çiçekli bir bahçe içinde, süslü bir taht üzerinde oturan kraliçe, kucağındaki tılsıma bakar. Yanında bir tavşan yer alır. Bereketli, sıcak ve koruyucu bir ev sahibesi.",
+    "meaningGeneral": "Tılsım Kraliçesi, bakım, cömertlik, güvenlik ve pratik bilgelik kartıdır. Hem maddi hem duygusal olarak besler. Waite'in listesinde bolluk, cömertlik, görkem, güvenlik ve özgürlük vardır. Gölge yönü, aşırı koruyuculuk, maddiyata odaklanmak ve mülkiyet duygusudur.",
+    "meaningLove": "Besleyici, sıcak ve güvenli bir partner; yuvayı güzelleştiren biri.",
+    "meaningCareer": "Pratik yönetim, bakım ve finansal güvenlik. Çalışanları gözeten bir yönetici.",
+    "message": "Bereket, paylaşıldıkça çoğalır. Önce kendini besle.",
+    "keywords": [
+      "Bakım",
+      "Cömertlik",
+      "Güvenlik",
+      "Pratiklik",
+      "Bereket"
+    ],
+    "waite": {
+      "upright": "Bolluk, cömertlik, görkem, güvenlik, özgürlük.",
+      "reversed": "Kötülük, şüphe, belirsizlik, korku, güvensizlik."
+    },
+    "symbolism": [
+      {
+        "symbol": "Çiçekli bahçe",
+        "meaning": "Bereket ve doğayla uyum."
+      },
+      {
+        "symbol": "Tavşan",
+        "meaning": "Verimlilik ve bolluk (yaygın yorum)."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kraliçe, Toprak'ın içinde Su'dur; maddi dünyayı besleyen duygu.",
+    "inReading": "Waite'in ters okuması şüphe ve güvensizliktir; modern yorum aşırı koruyuculuk ve maddiyata takılmayı da ekler.",
+    "pairings": [
+      "Tılsım Kraliçesi + İmparatoriçe: Besleyici bereket.",
+      "Tılsım Kraliçesi + Kupa Kraliçesi: Şefkat ve bakım."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Kraliçesi yalnızca anne figürü mü?",
+        "reality": "Hayır; bakım ve cömertlik niteliğidir, cinsiyetten bağımsızdır."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Kraliçesi ne anlama gelir?",
+        "a": "Bakım, cömertlik ve pratik bilgelik."
+      },
+      {
+        "q": "Tılsım Kraliçesi güvenli midir?",
+        "a": "Evet, güvenlik ve bolluk kartıdır; gölge yönü aşırı koruyuculuktur."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  },
+  {
+    "arcana": "minor",
+    "suit": "tilsim",
+    "rank": 14,
+    "name": "Tılsım Kralı",
+    "slug": "tilsim-krali",
+    "story": "Boğa başı motifli bir tahtta oturan kral, elinde bir tılsım ve bir asa tutar. Arkasında asmalı bir şato vardır. Zengin, güvenli ve kendinden emin bir yönetici.",
+    "meaningGeneral": "Tılsım Kralı, maddi başarı, istikrarlı liderlik, güvenilirlik ve iş becerisi kartıdır. Kaynakları yönetir ve sonuç alır. Waite'in listesinde yiğitlik, gerçekleştirici zekâ, ticaret ve matematiksel yetenek vardır. Gölge yönü, maddiyatçılık, inatçılık ve kontrolcülüktür.",
+    "meaningLove": "Güvenilir, istikrarlı ve cömert bir partner; maddi güvence sağlayan biri.",
+    "meaningCareer": "Girişimcilik, finans yönetimi ve uzun vadeli başarı. Sağlam iş kurma.",
+    "message": "Başarı, sabırla kurulur. Kaynaklarını bilge yönet.",
+    "keywords": [
+      "Başarı",
+      "Liderlik",
+      "Güvenilirlik",
+      "Finansal Zekâ",
+      "İstikrar"
+    ],
+    "waite": {
+      "upright": "Yiğitlik, gerçekleştirici zekâ, ticaret, matematiksel yetenek; bu alanlarda başarı.",
+      "reversed": "Kötü alışkanlık, zayıflık, çirkinlik, sapkınlık, yozlaşma, tehlike."
+    },
+    "symbolism": [
+      {
+        "symbol": "Boğa başlı taht",
+        "meaning": "Toprak ve güç; Boğa burcu (yaygın yorum)."
+      },
+      {
+        "symbol": "Asmalı şato",
+        "meaning": "Zenginlik ve bereket."
+      }
+    ],
+    "esoteric": "Altın Şafak sisteminde Kral, Toprak'ın içinde Havadır (Air of Earth); zekâ ile maddi dünyanın birleşimi.",
+    "inReading": "Waite'in ters listesi çok olumsuzdur (yozlaşma, çirkinlik); modern yorum kontrolcülük ve maddiyatçılığı vurgular.",
+    "pairings": [
+      "Tılsım Kralı + İmparator: Yapı ve güç.",
+      "Tılsım Kralı + Tılsım Onlusu: Kalıcı refah."
+    ],
+    "legends": [
+      {
+        "type": "tartışma",
+        "claim": "Tılsım Kralı maddiyatçı mıdır?",
+        "reality": "Maddi başarıyı yönetir; gölge yönü maddiyatçılık ve kontrolcülüktür."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tılsım Kralı ne anlama gelir?",
+        "a": "Maddi başarı, istikrarlı liderlik ve iş becerisi."
+      },
+      {
+        "q": "Tılsım Kralı ters çıkarsa?",
+        "a": "Waite sert bir olumsuzluk listesi verir; modern yorum kontrolcülük ve maddiyatçılığı okur."
+      }
+    ],
+    "sources": [
+      "Arthur Edward Waite, The Pictorial Key to the Tarot (1910)",
+      "Mathers ve Felkin, Book T / Liber LXXVIII (Altın Şafak)",
+      "Aleister Crowley, The Book of Thoth (1944)"
+    ],
+    "origin": "Tılsım, tarotun Toprak takımıdır ve beden, para, iş ve yuva gibi somut yaşam alanlarını temsil eder. İtalyan trionfi destelerinde bu takım 'denari' (altın para) olarak geçer, İngilizcede 'Pentacles' ya da 'Coins' diye anılır. Waite ve Pamela Colman Smith 1909'da her sayı kartına bir sahne çizdi; Küçük Arkana'yı sahnelerle gösteren ilk büyük örnek 15. yüzyıl sonu Sola Busca destesidir. Smith'in bu desteyi British Museum'da görmüş olması yaygın bir görüştür, ama kesin belge değildir."
+  }
+]

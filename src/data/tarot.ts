@@ -1,9 +1,6 @@
-import type { Card, CardContent, CardDetail } from "./types";
+import type { Card, CardDetail } from "./types";
 import majorJson from "./buyuk-arkana.json";
-import { cupsContent } from "./raw/tarot-cups";
-import { wandsContent } from "./raw/tarot-wands";
-import { swordsContent } from "./raw/tarot-swords";
-import { pentaclesContent } from "./raw/tarot-pentacles";
+import minorJson from "./kucuk-arkana.json";
 
 // Görsel dosya adları public/cards/tarot altında. Netlify büyük/küçük harfe duyarlıdır: DEĞİŞTİRME.
 const majorImages = [
@@ -31,22 +28,15 @@ const majorImages = [
   "21-TheWorld.jpg",
 ];
 
-const rankNames = [
-  "Ası", "İkilisi", "Üçlüsü", "Dörtlüsü", "Beşlisi", "Altılısı", "Yedilisi",
-  "Sekizlisi", "Dokuzlusu", "Onlusu", "Prensi", "Şövalyesi", "Kraliçesi", "Kralı",
-];
-const rankSlugs = [
-  "asi", "ikilisi", "uclusu", "dortlusu", "beslisi", "altilisi", "yedilisi",
-  "sekizlisi", "dokuzlusu", "onlusu", "prensi", "sovalyesi", "kralicesi", "krali",
-];
+/** Takım anahtarı (JSON) -> görünen ad ve görsel dosya öneki */
+const suits: Record<string, { name: string; file: string }> = {
+  kupa: { name: "Kupa", file: "Cups" },
+  degnek: { name: "Değnek", file: "Wands" },
+  kilic: { name: "Kılıç", file: "Swords" },
+  tilsim: { name: "Tılsım", file: "Pentacles" },
+};
 
-const minorSuits: { slug: string; name: string; file: string; content: CardContent[] }[] = [
-  { slug: "kupa", name: "Kupa", file: "Cups", content: cupsContent },
-  { slug: "degnek", name: "Değnek", file: "Wands", content: wandsContent },
-  { slug: "kilic", name: "Kılıç", file: "Swords", content: swordsContent },
-  { slug: "tilsim", name: "Tılsım", file: "Pentacles", content: pentaclesContent },
-];
-
+/** Büyük Arkana: buyuk-arkana.json, Küçük Arkana: kucuk-arkana.json (alanlar aynen kullanılır) */
 const major: Card[] = majorJson.map((c) => ({
   deck: "TAROT",
   arcana: "major",
@@ -76,21 +66,35 @@ const major: Card[] = majorJson.map((c) => ({
   },
 }));
 
-const minor: Card[] = minorSuits.flatMap((suit) =>
-  suit.content.map((c, i) => ({
+const minor: Card[] = minorJson.map((c) => {
+  const suit = suits[c.suit];
+  return {
     deck: "TAROT" as const,
     arcana: "minor" as const,
-    slug: `${suit.slug}-${rankSlugs[i]}`,
-    name: `${suit.name} ${rankNames[i]}`,
-    number: i + 1,
+    slug: c.slug,
+    name: c.name,
+    number: c.rank,
     suit: suit.name,
     keywords: c.keywords,
     meaningGeneral: c.meaningGeneral,
     meaningLove: c.meaningLove,
     meaningCareer: c.meaningCareer,
-    imageUrl: `/cards/tarot/${suit.file}${String(i + 1).padStart(2, "0")}.jpg`,
-  })),
-);
+    imageUrl: `/cards/tarot/${suit.file}${String(c.rank).padStart(2, "0")}.jpg`,
+    detail: {
+      story: c.story,
+      message: c.message,
+      origin: c.origin,
+      waite: c.waite,
+      symbolism: c.symbolism,
+      esoteric: c.esoteric,
+      inReading: c.inReading,
+      pairings: c.pairings,
+      legends: c.legends as CardDetail["legends"],
+      faq: c.faq,
+      sources: c.sources,
+    },
+  };
+});
 
 /** 78 tarot kartı: önce 22 Büyük Arkana, sonra Kupa, Değnek, Kılıç, Tılsım */
 export const tarotCards: Card[] = [...major, ...minor];

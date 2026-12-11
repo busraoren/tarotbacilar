@@ -22,6 +22,29 @@ export default function CardDetailBody({ card, detail }: { card: Card; detail: C
     { id: "ask", title: "Aşk ve İlişkilerde", body: <Para text={card.meaningLove} /> },
     { id: "kariyer", title: "Kariyerde", body: <Para text={card.meaningCareer} /> },
     { id: "kokeni", title: "Kökeni ve Tarihçe", body: <Para text={detail.origin} /> },
+    ...(detail.waite
+      ? [
+          {
+            id: "waite",
+            title: "Waite’in Kehanet Anlamları",
+            body: (
+              <div className="grid gap-3">
+                <p className="text-lg leading-relaxed text-sand-200">
+                  <strong className="font-display text-gold-400">Düz: </strong>
+                  {detail.waite.upright}
+                </p>
+                <p className="text-lg leading-relaxed text-sand-200">
+                  <strong className="font-display text-gold-400">Ters: </strong>
+                  {detail.waite.reversed}
+                </p>
+                <p className="text-base text-sand-300">
+                  Sitedeki yorumlar düz (ters olmayan) okumaya göredir; ters anlamlar tarihsel bilgi olarak verilmiştir.
+                </p>
+              </div>
+            ),
+          },
+        ]
+      : []),
     {
       id: "semboller",
       title: "Kartın Sembolleri",
@@ -36,7 +59,7 @@ export default function CardDetailBody({ card, detail }: { card: Card; detail: C
         </dl>
       ),
     },
-    { id: "mitoloji", title: "Mitoloji", body: <Para text={detail.mythology} /> },
+    ...(detail.mythology ? [{ id: "mitoloji", title: "Mitoloji", body: <Para text={detail.mythology} /> }] : []),
     { id: "ezoterik", title: "Ezoterik Eşleştirmeler", body: <Para text={detail.esoteric} /> },
     { id: "okumada", title: "Okumada Nasıl Yorumlanır", body: <Para text={detail.inReading} /> },
     {
