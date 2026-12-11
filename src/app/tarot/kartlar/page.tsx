@@ -53,7 +53,11 @@ export default function TarotCardsPage() {
       {groups.map((g, gi) => {
         const cards = tarotCards.filter((c) => c.suit === g);
         return (
-          <section key={g} className="mt-12" aria-labelledby={`g-${gi}`}>
+          <section
+            key={g}
+            className={`mt-12 ${gi > 0 ? "[contain-intrinsic-size:auto_1500px] [content-visibility:auto]" : ""}`}
+            aria-labelledby={`g-${gi}`}
+          >
             <h2 id={`g-${gi}`} className="font-display text-2xl tracking-[0.06em] text-gold-400">
               {g === "Büyük Arkana" ? g : `${g} Takımı`} ({cards.length} kart)
             </h2>
@@ -65,6 +69,7 @@ export default function TarotCardsPage() {
                     <CardFace
                       card={c}
                       priority={gi === 0 && i < 6}
+                      high={gi === 0 && i < 2}
                     />
                     <span className="mt-2 block min-h-11 text-center text-base leading-tight text-sand-200">
                       {c.detail?.roman && <span className="block text-sm text-sand-300">{c.detail.roman}</span>}

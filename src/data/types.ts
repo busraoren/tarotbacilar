@@ -16,9 +16,10 @@ export type CardDetail = {
   mythology?: string;
   /** Küçük Arkana: Waite kehanet anlamları */
   waite?: { upright: string; reversed: string };
-  esoteric: string;
-  inReading: string;
-  pairings: string[];
+  /** Melek kartlarında yok */
+  esoteric?: string;
+  inReading?: string;
+  pairings?: string[];
   legends: { type: "söylence" | "batıl inanç" | "tartışma"; claim: string; reality: string }[];
   faq: { q: string; a: string }[];
   sources: string[];

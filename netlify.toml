@@ -120,7 +120,7 @@
   force = true
 
 
-# Kart görselleri dosya adıyla sabittir, uzun süre önbelleğe alınır
+# Kart görselleri dosya adındaki içerik hash'iyle sürümlenir (public/cards/tarot/opt)
 [[headers]]
   for = "/cards/*"
   [headers.values]
@@ -147,5 +147,24 @@
 [[redirects]]
   from = "/tarot/kartlar/tilsim-prensi"
   to = "/tarot/kartlar/tilsim-usagi"
+  status = 301
+  force = true
+
+# Next.js derleme çıktıları dosya adındaki hash ile sürümlenir
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Melek kartı adı düzeltmeleri
+[[redirects]]
+  from = "/melek/kartlar/rafail"
+  to = "/melek/kartlar/rafael"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/melek/kartlar/jofiel"
+  to = "/melek/kartlar/jophiel"
   status = 301
   force = true

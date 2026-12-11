@@ -141,7 +141,7 @@ export default function CardPage({ card }: { card: Card }) {
 
       <article className="grid gap-8 md:grid-cols-[260px_1fr] md:gap-10">
         <div className="mx-auto w-full max-w-[220px] md:max-w-none">
-          <CardFace card={card} priority variant="full" />
+          <CardFace card={card} priority high variant="full" />
         </div>
 
         <div>

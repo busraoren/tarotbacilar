@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Ücretsiz Melek Kartları Mesajı: Günün Melek Kartını Çek",
   description:
-    "Ücretsiz melek kartı falı: bir kart çek, günün melek mesajını oku. 22 melek kartının genel, aşk ve kariyer mesajları. Üyelik yok.",
+    "Ücretsiz melek kartı falı: bir kart çek, günün melek mesajını oku. 33 melek kartının genel, aşk ve kariyer mesajları. Üyelik yok.",
   path: "/melek",
 });
 
@@ -35,7 +35,7 @@ export default function AngelPage() {
 
       <section className="mt-14" aria-labelledby="tum-melek">
         <h2 id="tum-melek" className="font-display text-2xl tracking-[0.06em] text-gold-400">
-          22 Melek Kartının Mesajı
+          33 Melek Kartının Mesajı
         </h2>
         <ul className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
           {angelCards.map((c) => (

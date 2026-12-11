@@ -1,5 +1,6 @@
 import type { Card } from "@/data";
 import Art from "./egypt/Art";
+import images from "@/data/card-images.json";
 import { ANGEL_CARD } from "./egypt/artwork";
 
 const SUIT_GLYPH: Record<string, { glyph: string; color: string }> = {
@@ -9,41 +10,58 @@ const SUIT_GLYPH: Record<string, { glyph: string; color: string }> = {
   Sinek: { glyph: "♣", color: "#1f1209" },
 };
 
+type ImageEntry = { w: Record<number, { avif: string; webp: string }>; blur: string };
+const IMG_BASE = "/cards/tarot/opt";
+
 const RANK_LABEL: Record<string, string> = { As: "A", Vale: "J", Kız: "Q", Papaz: "K" };
 
 type Props = {
   card: Card;
   /** Aşağıdaki kartlarda true: tarayıcı tembel yüklesin */
+  /** İlk ekrandaki kartlar: loading="eager" */
   priority?: boolean;
-  /** thumb: liste önizlemesi (240px WebP). full: kart sayfası (300px WebP). Varsayılan thumb */
+  /** Yalnızca en önemli 1-2 görsel: fetchpriority="high" */
+  high?: boolean;
+  /** thumb: liste önizlemesi (160w öncelikli). full: kart sayfası (300w öncelikli). Varsayılan thumb */
   variant?: "thumb" | "full";
   className?: string;
 };
 
 /** Kartın yüzü: tarot için JPG, melek ve katina için orijinal SVG çizim. */
-export default function CardFace({ card, priority = false, variant = "thumb", className = "" }: Props) {
+export default function CardFace({ card, priority = false, high = false, variant = "thumb", className = "" }: Props) {
   if (card.imageUrl) {
-    // Görseller build öncesi scripts/optimize-images.mjs ile küçültülüp commit edilir; çalışma zamanında dönüşüm yok.
-    const full = variant === "full";
-    const at = (folder: string) => card.imageUrl!.replace("/cards/tarot/", `/cards/tarot/${folder}/`).replace(/\.jpg$/, ".webp");
-    const src = at(full ? "webp" : "thumb");
-    // Liste: 3-6 sütunlu ızgarada kart en fazla 160px görünür; 160w ve 240w seçenekleri
-    const srcSet = full ? undefined : `${at("thumb-160")} 160w, ${at("thumb")} 240w`;
-    return (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={src}
-        srcSet={srcSet}
-        sizes={full ? undefined : "(min-width: 768px) 160px, 30vw"}
-        alt={`${card.name} tarot kartı görseli`}
-        width={full ? 300 : 240}
-        height={full ? 527 : 421}
-        loading={priority ? "eager" : "lazy"}
-        decoding="async"
-        fetchPriority={priority ? "high" : "auto"}
-        className={`h-auto w-full rounded-md border-2 border-gold-700 shadow-[0_10px_24px_#000a] ${className}`}
-      />
-    );
+    // Görseller build öncesi scripts/optimize-images.mjs ile üretilir (AVIF + WebP, 160w/300w); çalışma zamanında dönüşüm yok.
+    const key = card.imageUrl.split("/").pop()!.replace(/\.jpg$/, "");
+    const img = (images as Record<string, ImageEntry>)[key];
+    if (img) {
+      const full = variant === "full";
+      const url = (n: string) => `${IMG_BASE}/${n}`;
+      const set = (ext: "avif" | "webp") => `${url(img.w[160][ext])} 160w, ${url(img.w[300][ext])} 300w`;
+      const sizes = full ? "(min-width: 768px) 260px, 220px" : "(min-width: 768px) 160px, 30vw";
+      return (
+        // Sabit en-boy oranlı kutu + çok küçük bulanık önizleme: görsel gelene kadar yer tutar, kayma olmaz
+        <span
+          className={`block aspect-[300/527] overflow-hidden rounded-md border-2 border-gold-700 bg-cover shadow-[0_10px_24px_#000a] ${className}`}
+          style={{ backgroundImage: `url(${img.blur})` }}
+        >
+          <picture>
+            <source type="image/avif" srcSet={set("avif")} sizes={sizes} />
+            <source type="image/webp" srcSet={set("webp")} sizes={sizes} />
+            <img
+              src={url(img.w[full ? 300 : 160].webp)}
+              alt={`${card.name} tarot kartı görseli`}
+              width={300}
+              height={527}
+              sizes={sizes}
+              loading={priority ? "eager" : "lazy"}
+              decoding="async"
+              fetchPriority={high ? "high" : undefined}
+              className="block h-full w-full"
+            />
+          </picture>
+        </span>
+      );
+    }
   }
 
   if (card.deck === "ANGEL") {

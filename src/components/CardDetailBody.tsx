@@ -60,21 +60,23 @@ export default function CardDetailBody({ card, detail }: { card: Card; detail: C
       ),
     },
     ...(detail.mythology ? [{ id: "mitoloji", title: "Mitoloji", body: <Para text={detail.mythology} /> }] : []),
-    { id: "ezoterik", title: "Ezoterik Eşleştirmeler", body: <Para text={detail.esoteric} /> },
-    { id: "okumada", title: "Okumada Nasıl Yorumlanır", body: <Para text={detail.inReading} /> },
-    {
+    ...(detail.esoteric ? [{ id: "ezoterik", title: "Ezoterik Eşleştirmeler", body: <Para text={detail.esoteric} /> }] : []),
+    ...(detail.inReading ? [{ id: "okumada", title: "Okumada Nasıl Yorumlanır", body: <Para text={detail.inReading} /> }] : []),
+    ...(detail.pairings
+      ? [{
       id: "eslesmeler",
       title: "Kartın Eşleşmeleri",
       body: (
         <ul className="grid list-disc gap-3 pl-6 marker:text-gold-500">
-          {detail.pairings.map((p) => (
+          {(detail.pairings ?? []).map((p) => (
             <li key={p} className="text-lg leading-relaxed text-sand-200">
               {p}
             </li>
           ))}
         </ul>
       ),
-    },
+    }]
+      : []),
     {
       id: "soylenceler",
       title: "Söylenceler ve Gerçekler",
@@ -108,6 +110,8 @@ export default function CardDetailBody({ card, detail }: { card: Card; detail: C
         </div>
       ),
     },
+    ...(detail.sources.length > 0
+      ? [
     {
       id: "kaynaklar",
       title: "Kaynaklar",
@@ -121,6 +125,9 @@ export default function CardDetailBody({ card, detail }: { card: Card; detail: C
         </ul>
       ),
     },
+
+        ]
+      : []),
   ];
 
   return (
